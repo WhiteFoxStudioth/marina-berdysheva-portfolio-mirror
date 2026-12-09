@@ -1,0 +1,3239 @@
+{
+  "translations": {
+    "RU": {
+      "menu": "МЕНЮ",
+      "portfolio": "ПОРТФОЛИО",
+      "about": "ОБО МНЕ",
+      "contacts": "КОНТАКТЫ",
+      "heroTop": "ТОЧНОСТЬ / ФАКТУРА / СВЕТ",
+      "heroTitle": "Искусство деталей.",
+      "heroSub": "ПРОФЕССИОНАЛЬНАЯ ПРЕДМЕТНАЯ РЕТУШЬ ДЛЯ БРЕНДОВ И ПРОИЗВОДИТЕЛЕЙ",
+      "statsKicker": "ОПЫТ И РЕЗУЛЬТАТЫ",
+      "statsTitle": "Точность, проверенная временем",
+      "statYears": "лет в фотографии и ретуши",
+      "statPhotos": "обработанных фотографий",
+      "comingData": "цифра будет добавлена позже",
+      "portfolioKicker": "ИЗБРАННЫЕ НАПРАВЛЕНИЯ",
+      "portfolioTitle": "Портфолио",
+      "portfolioDesc": "Каждое направление — отдельный мир фактур, форм, света и деталей.",
+      "viewWork": "СМОТРЕТЬ РАБОТЫ",
+      "cat_lighting": "Люстры и светильники",
+      "cat_fashion": "Одежда и аксессуары",
+      "cat_beauty": "Косметика и БАДы",
+      "cat_electronics": "Электроника и техника",
+      "cat_home": "Дом и декор",
+      "cat_industrial": "Инструменты и промышленные изделия",
+      "cat_lighting_desc": "Металл, стекло, свет и отражения",
+      "cat_fashion_desc": "Одежда, обувь, сумки, каталожная ретушь",
+      "cat_beauty_desc": "Бьюти-продукты, упаковка и детали",
+      "cat_electronics_desc": "От небольших гаджетов до бытовой техники",
+      "cat_home_desc": "Мебель, посуда, предметы интерьера",
+      "cat_industrial_desc": "Материалы, детали, конструкция",
+      "aboutKicker": "О МОЁМ ПОДХОДЕ",
+      "aboutHeadline": "Один контакт.<br>Единый стандарт.",
+      "aboutPara": "Вы работаете напрямую со мной — от обсуждения задачи до финального результата. Более 20 лет опыта в фотографии помогают мне понимать не только обработку, но и то, как изображение должно работать для бренда.",
+      "aboutFeature1": "Личная ответственность за каждый проект",
+      "aboutFeature2": "Единый визуальный стандарт для каталога",
+      "aboutFeature3": "Работа с крупными объёмами и масштабирование",
+      "aboutCta": "ОБСУДИТЬ СОТРУДНИЧЕСТВО",
+      "capKicker": "БОЛЬШЕ, ЧЕМ ОДНА ФОТОГРАФИЯ",
+      "capTitle": "Больше возможностей для вашего продукта",
+      "capSub": "Дополнительные форматы для каталогов, рекламы и маркетплейсов.",
+      "service_video": "Предметное видео",
+      "service_video_desc": "Товар в движении",
+      "service_videoGeneration": "Видеогенерация",
+      "service_videoGeneration_desc": "Новые сцены и движение",
+      "service_infographics": "Инфографика и карточки",
+      "service_infographics_desc": "Подача преимуществ товара",
+      "service_photoGeneration": "Фотогенерация",
+      "service_photoGeneration_desc": "Предмет в новых визуальных мирах",
+      "service_layout": "Вёрстка",
+      "service_layout_desc": "Альбомы, кружки, календари и полиграфия",
+      "contactKicker": "НАЧНЁМ ДИАЛОГ",
+      "contactTitle": "Расскажите<br>о вашем проекте.",
+      "contactDesc": "Расскажите немного о вашей задаче — обсудим подходящий формат сотрудничества.",
+      "contactNote": "Ваши контактные данные будут использованы для ответа на запрос.",
+      "formTask": "О проекте",
+      "formTaskPh": "Расскажите немного о вашей задаче...",
+      "formHint": "* Email и описание проекта обязательны.",
+      "formSend": "ОТПРАВИТЬ СООБЩЕНИЕ",
+      "formCopy": "СКОПИРОВАТЬ ТЕКСТ",
+      "other": "Другое",
+      "trustKicker": "ПОЧЕМУ СО МНОЙ РАБОТАЮТ",
+      "trustTitle": "За что меня ценят",
+      "trustLead": "Не только за красивую картинку. За внимание к задаче, предсказуемый результат и спокойный процесс работы.",
+      "trustOneTitle": "Понимаю изображение целиком",
+      "trustOneText": "20+ лет в фотографии помогают работать не только с пикселями, но и со светом, объёмом, отражениями и характером материала.",
+      "trustTwoTitle": "Всегда на связи лично",
+      "trustTwoText": "Мы обсуждаем задачи напрямую. Я отвечаю за решения, согласования и итоговый результат — без цепочки менеджеров.",
+      "trustThreeTitle": "Держу единый визуальный уровень",
+      "trustThreeText": "Для каталогов важна не одна эффектная фотография, а согласованность десятков и сотен кадров: цвет, фактура, фон и детализация.",
+      "trustFourTitle": "Работаю с разным масштабом",
+      "trustFourText": "От одного сложного рекламного изображения до объёмной товарной серии. Процесс и ресурсы подстраиваются под конкретный проект.",
+      "footerKicker": "ЕСТЬ ЗАДАЧА ПО РЕТУШИ?",
+      "footerTitle": "Давайте сделаем<br>её красивой.",
+      "footerCta": "ОБСУДИТЬ ПРОЕКТ",
+      "footerPersonLabel": "АВТОРСКАЯ РЕТУШЬ",
+      "footerFullName": "Марина Бердышева",
+      "footerRole": "Предметная ретушь для брендов и производителей по всему миру",
+      "footerPhoneLabel": "ТЕЛЕФОНЫ",
+      "footerRuPhone": "РОССИЯ · ЛИЧНЫЙ",
+      "footerThaiPhone": "ТАИЛАНД · НОМЕР УТОЧНЯЕТСЯ",
+      "footerSocialLabel": "СВЯЗАТЬСЯ",
+      "footerSocialHint": "Демонстрационная форма: только подготовка и копирование текста. Отправка сообщений пока не подключена.",
+      "copyrightLine": "© 2026 Марина Бердышева. Все права защищены.",
+      "legalNotice": "Любое использование, копирование или распространение фотографий, текстов, подборок работ и элементов оформления сайта допускается с разрешения правообладателя, кроме случаев, предусмотренных законом. При согласованном использовании обязательна ссылка на источник — этот сайт.",
+      "serviceKicker": "ДОПОЛНИТЕЛЬНЫЕ ВОЗМОЖНОСТИ",
+      "serviceGalleryDesc": "Подборка примеров оформления и форматов. Реальные работы будут добавлены после подготовки портфолио.",
+      "serviceGalleryDisclaimer": "Сейчас здесь демонстрационные материалы — не выполненные заказы. Заменим их настоящими работами, видеороликами и макетами.",
+      "serviceVideoPlaceholder": "Здесь будет видео — добавим после подготовки работ",
+      "serviceDemoLabel": "ДЕМОНСТРАЦИЯ РАСКЛАДКИ",
+      "galleryInquiry": "ОБСУДИТЬ ПРОЕКТ",
+      "galleryServicesBack": "← КО ВСЕМ ВОЗМОЖНОСТЯМ",
+      "galleryKicker": "ПРЕДМЕТНАЯ РЕТУШЬ",
+      "galleryBack": "← Все категории",
+      "galleryDesc": "Избранные коммерческие работы по ретуши.",
+      "galleryText": "Детали создают разницу.",
+      "toTop": "НАВЕРХ ↑",
+      "errorContact": "Укажите email, чтобы я могла ответить.",
+      "errorEmail": "Проверьте адрес электронной почты.",
+      "prepared": "Запрос подготовлен, но не отправлен: доставка пока не подключена.",
+      "copied": "Текст скопирован.",
+      "cat_jewelry": "Ювелирные изделия",
+      "cat_jewelry_desc": "Металл, камни и детали",
+      "cat_kids-dress": "Детская одежда",
+      "cat_kids-dress_desc": "Платья, комплекты и детали детской одежды",
+      "cat_underwear": "Нижнее бельё",
+      "cat_underwear_desc": "Фактура тканей, посадка и аккуратная ретушь",
+      "cat_shoes-bags": "Обувь и сумки",
+      "cat_shoes-bags_desc": "Кожа, фурнитура, материалы и форма",
+      "cat_wear": "Одежда",
+      "cat_wear_desc": "Одежда, ткани, силуэт и каталожная ретушь",
+      "heroPause": "Пауза",
+      "heroPlay": "Пуск",
+      "heroSlide": "Слайд",
+      "heroControls": "Управление слайд-шоу",
+      "formCompany": "Название компании (необязательно)",
+      "formCompanyPh": "Название компании",
+      "errorTask": "Расскажите немного о вашем проекте.",
+      "statQuality": "Персональный контроль качества",
+      "profileKicker": "ОБО МНЕ",
+      "profileName": "Марина Бердышева",
+      "profileRole": "Ретушёр коммерческой предметной фотографии",
+      "profileIntro": "Я профессиональный ретушёр с опытом более 20 лет в фотографии и ретуши. Работаю с брендами, производителями и продакшнами: от серийных каталожных кадров до рекламных и интерьерных фотографий.",
+      "profileSpecialty": "Моя особая специализация — ретушь люстр и светильников. Около восьми лет работаю со сложным стеклом, хрусталём, металлом, отражениями и светом, адаптируясь к меняющимся техническим заданиям и визуальным стандартам.",
+      "profileWorkflow": "Ретушь и финальный контроль качества выполняю лично. При больших объёмах мои помощники подключаются к обтравке и подготовительным операциям. Каждая сдаваемая фотография проходит мою проверку.",
+      "profilePortrait": "Портрет",
+      "profileSocial": "Профессиональные профили",
+      "directContact": "Связаться напрямую",
+      "directEmail": "Почта",
+      "footerContactLink": "СВЯЗАТЬСЯ СО МНОЙ ↗",
+      "heroContact": "ОБСУДИТЬ ПРОЕКТ",
+      "galleryMidTitle": "Готовите новую коллекцию?",
+      "galleryMidText": "От одного рекламного кадра до полного каталога.",
+      "galleryExplore": "Другие категории портфолио",
+      "galleryPrevious": "Предыдущее изображение",
+      "galleryNext": "Следующее изображение",
+      "galleryZoom": "Увеличить",
+      "contactDirect": "Или напишите мне напрямую",
+      "detail_lighting": "Специализированная ретушь хрусталя, стекла и металла: сложная обтравка, контроль отражений, реалистичное свечение и единый стандарт коллекций.",
+      "detail_kids-dress": "Деликатная ретушь детской одежды: фактура ткани, декоративные детали, естественная форма и согласованность цвета в коллекции.",
+      "detail_underwear": "Деликатная обработка тканей, кружева, швов и посадки с сохранением фактуры и естественных силуэтов.",
+      "detail_shoes-bags": "Предметная ретушь кожи, швов, фурнитуры и формы с точной цветопередачей и единым визуальным стандартом.",
+      "detail_wear": "Коммерческая ретушь одежды: фактура ткани, силуэт, складки, точная цветопередача и согласованность каталожных серий.",
+      "detail_jewelry": "Детальная ретушь металла, камней и тонких конструкций: контролируемые блики и сохранение характера материала.",
+      "detail_beauty": "Предметная ретушь косметики и упаковки: чистые отражения, плавные градиенты, точный цвет и читаемые детали.",
+      "detail_electronics": "Точная ретушь техники и электроники: геометрия, фактура поверхностей, металл, пластик и контролируемые отражения.",
+      "processTitle": "Как мы работаем",
+      "processKicker": "ОТ ЗАДАЧИ ДО РЕЗУЛЬТАТА",
+      "processStep1": "Обсуждение задачи",
+      "processStep1Text": "Исходные материалы, объём, техническое задание и сроки.",
+      "processStep2": "Согласование образца",
+      "processStep2Text": "Определяем визуальный стандарт и подход к ретуши.",
+      "processStep3": "Обработка",
+      "processStep3Text": "Ретушь, согласованность серии и соблюдение требований.",
+      "processStep4": "Сдача проекта",
+      "processStep4Text": "Личная проверка качества и передача готовых файлов.",
+      "portfolioInquiry": "Обсудить ваш проект"
+    },
+    "EN": {
+      "menu": "MENU",
+      "portfolio": "PORTFOLIO",
+      "about": "ABOUT",
+      "contacts": "CONTACT",
+      "heroTop": "PRECISION / TEXTURE / LIGHT",
+      "heroTitle": "The art of detail.",
+      "heroSub": "HIGH-END PRODUCT RETOUCHING FOR BRANDS AND MANUFACTURERS",
+      "statsKicker": "EXPERIENCE & RESULTS",
+      "statsTitle": "Precision built over time",
+      "statYears": "years in photography & retouching",
+      "statPhotos": "retouched photographs",
+      "comingData": "to be confirmed",
+      "portfolioKicker": "SELECTED CATEGORIES",
+      "portfolioTitle": "Portfolio",
+      "portfolioDesc": "Different objects, the same care for textures, lighting and detail.",
+      "viewWork": "VIEW PORTFOLIO ",
+      "cat_lighting": "Lighting & Chandeliers",
+      "cat_fashion": "Fashion & Accessories",
+      "cat_beauty": "Beauty & Wellness",
+      "cat_electronics": "Electronics & Appliances",
+      "cat_home": "Home & Living",
+      "cat_industrial": "Industrial & Tools",
+      "cat_lighting_desc": "Glass, metal, light and reflections",
+      "cat_fashion_desc": "Apparel, shoes, bags and lookbooks",
+      "cat_beauty_desc": "Skincare, packaging and wellness",
+      "cat_electronics_desc": "From small gadgets to appliances",
+      "cat_home_desc": "Furniture, tableware and décor",
+      "cat_industrial_desc": "Materials, construction and detail",
+      "aboutKicker": "HOW I WORK",
+      "aboutHeadline": "One contact.<br>One standard.",
+      "aboutPara": "Work directly with me from the first discussion to final delivery. Over 20 years of photographic experience informs every retouching decision — and how your images perform for your brand.",
+      "aboutFeature1": "Personal accountability for each project",
+      "aboutFeature2": "Consistent visual standards across catalogs",
+      "aboutFeature3": "Capacity for high-volume production",
+      "aboutCta": "DISCUSS A PROJECT ↗",
+      "capKicker": "BEYOND A SINGLE IMAGE",
+      "capTitle": "More ways to present your product",
+      "capSub": "Additional formats for e-commerce, campaigns and catalogs.",
+      "service_video": "Product Video",
+      "service_video_desc": "Bring the product into motion",
+      "service_videoGeneration": "AI Video Generation",
+      "service_videoGeneration_desc": "New scenes and movement",
+      "service_infographics": "Infographics & Product Cards",
+      "service_infographics_desc": "Communicate product benefits",
+      "service_photoGeneration": "AI Image Generation",
+      "service_photoGeneration_desc": "Creative environments for products",
+      "service_layout": "Layout & Print Design",
+      "service_layout_desc": "Albums, mugs, calendars & print",
+      "contactKicker": "GET IN TOUCH",
+      "contactTitle": "Tell me about<br>your project.",
+      "contactDesc": "Tell me a little about your project. We can find the right approach together.",
+      "contactNote": "Your contact details will be used to reply to your inquiry.",
+      "formTask": "About the project",
+      "formTaskPh": "Tell me a little about your project...",
+      "formHint": "* Email and project details are required.",
+      "formSend": "SEND MESSAGE",
+      "formCopy": "COPY MESSAGE",
+      "other": "Other",
+      "trustKicker": "WHY CLIENTS WORK WITH ME",
+      "trustTitle": "What clients value",
+      "trustLead": "Not just an attractive image, but careful attention to the brief, consistent results and an easy collaboration.",
+      "trustOneTitle": "I see the whole image",
+      "trustOneText": "Over 20 years in photography help me understand light, depth, reflections and materials — not just pixels.",
+      "trustTwoTitle": "Direct personal communication",
+      "trustTwoText": "You work with me directly. I remain responsible for decisions, feedback and final delivery.",
+      "trustThreeTitle": "Consistency across collections",
+      "trustThreeText": "A strong catalogue depends on coherent color, backgrounds, materials and finish — across every image.",
+      "trustFourTitle": "Flexible project capacity",
+      "trustFourText": "From one demanding hero image to a large product series, the workflow adapts to your project.",
+      "footerKicker": "HAVE A RETOUCHING PROJECT?",
+      "footerTitle": "Let’s make it<br>beautiful.",
+      "footerCta": "DISCUSS YOUR PROJECT",
+      "footerPersonLabel": "INDEPENDENT RETOUCHING",
+      "footerFullName": "Marina Berdysheva",
+      "footerRole": "High-end product retouching for brands and manufacturers worldwide",
+      "footerPhoneLabel": "PHONE",
+      "footerRuPhone": "RUSSIA · PERSONAL",
+      "footerThaiPhone": "THAILAND · NUMBER PENDING",
+      "footerSocialLabel": "CONNECT",
+      "footerSocialHint": "Demo form: prepare and copy a message only. Message delivery is not connected yet.",
+      "copyrightLine": "© 2026 Marina Berdysheva. All rights reserved.",
+      "legalNotice": "Use, copying or distribution of photographs, texts, portfolio selections or website design elements requires the copyright holder’s permission, except where permitted by law. Approved use must include a link to this website as the source.",
+      "serviceKicker": "ADDITIONAL CAPABILITIES",
+      "serviceGalleryDesc": "Preview of presentation formats. Actual portfolio pieces will be added as they are prepared.",
+      "serviceGalleryDisclaimer": "These are demonstration images, not completed client projects. They will be replaced with original work, videos and layouts.",
+      "serviceVideoPlaceholder": "Video preview will appear here once your work is ready",
+      "serviceDemoLabel": "LAYOUT PREVIEW",
+      "galleryInquiry": "DISCUSS A PROJECT",
+      "galleryServicesBack": "← ALL CAPABILITIES",
+      "galleryKicker": "PRODUCT RETOUCHING",
+      "galleryBack": "← All categories",
+      "galleryDesc": "Selected commercial retouching work.",
+      "galleryText": "The difference is in the details.",
+      "toTop": "BACK TO TOP ↑",
+      "errorContact": "Please enter your email so I can reply.",
+      "errorEmail": "Please check the email address.",
+      "prepared": "Request prepared, not sent: message delivery is not connected yet.",
+      "copied": "Message copied.",
+      "cat_jewelry": "Jewelry",
+      "cat_jewelry_desc": "Metals, gemstones and detail",
+      "cat_kids-dress": "Kidswear",
+      "cat_kids-dress_desc": "Children’s clothing, dresses and fine details",
+      "cat_underwear": "Underwear & Lingerie",
+      "cat_underwear_desc": "Fabric texture, fit and refined finishing",
+      "cat_shoes-bags": "Shoes & Bags",
+      "cat_shoes-bags_desc": "Leather, hardware, materials and shape",
+      "cat_wear": "Clothing",
+      "cat_wear_desc": "Garments, textiles, silhouette and retouching",
+      "heroPause": "Pause",
+      "heroPlay": "Play",
+      "heroSlide": "Slide",
+      "heroControls": "Slideshow controls",
+      "formCompany": "Company name (optional)",
+      "formCompanyPh": "Company name",
+      "errorTask": "Please tell me a little about your project.",
+      "statQuality": "Personal quality control",
+      "profileKicker": "ABOUT ME",
+      "profileName": "Marina Berdysheva",
+      "profileRole": "Commercial product retoucher",
+      "profileIntro": "I am a professional retoucher with over 20 years of experience in photography and retouching. I work with brands, manufacturers and production teams on commercial images — from catalogue series to advertising and interior photography.",
+      "profileSpecialty": "My particular area of expertise is lighting and chandeliers. For around eight years I have worked with complex glass, crystal, metal, reflections and light, adapting to evolving technical specifications and visual standards.",
+      "profileWorkflow": "I handle retouching and final quality control personally. When a project requires greater production capacity, my assistants help with clipping and other preparatory tasks. Every delivered image passes through my review.",
+      "profilePortrait": "Portrait",
+      "profileSocial": "Professional profiles",
+      "directContact": "Contact me directly",
+      "directEmail": "Email",
+      "footerContactLink": "CONTACT ME ↗",
+      "heroContact": "DISCUSS A PROJECT",
+      "galleryMidTitle": "Working on a new collection?",
+      "galleryMidText": "From a single campaign image to an entire catalogue.",
+      "galleryExplore": "Explore other categories",
+      "galleryPrevious": "Previous image",
+      "galleryNext": "Next image",
+      "galleryZoom": "Zoom",
+      "contactDirect": "Or contact me directly",
+      "detail_lighting": "Specialized retouching of crystal, glass and metal: complex masking, controlled reflections, realistic glow and consistent catalogue collections.",
+      "detail_kids-dress": "Careful garment retouching with attention to fabric, decorative details, natural shape and consistent colour across collections.",
+      "detail_underwear": "Refined retouching of delicate fabrics, lace, seams and fit, preserving texture and natural silhouettes.",
+      "detail_shoes-bags": "Product retouching for leather, stitching, hardware and structured silhouettes, with accurate colour and consistent finishing.",
+      "detail_wear": "Commercial garment retouching focused on fabric texture, silhouette, folds, colour accuracy and consistency across catalogue series.",
+      "detail_jewelry": "Detailed retouching of polished metals, gemstones and fine structures, with controlled highlights and preservation of material character.",
+      "detail_beauty": "Product retouching for cosmetics and packaging, with clean reflections, subtle gradients, accurate colour and legible details.",
+      "detail_electronics": "Precision retouching of appliances and electronics, preserving geometry, surface texture, metal, plastic and controlled reflections.",
+      "processTitle": "How we work",
+      "processKicker": "FROM BRIEF TO DELIVERY",
+      "processStep1": "Brief",
+      "processStep1Text": "Source materials, image volume, technical specifications and deadlines.",
+      "processStep2": "Sample",
+      "processStep2Text": "We agree on the visual standard and retouching approach.",
+      "processStep3": "Production",
+      "processStep3Text": "Retouching, consistency across the series and adherence to project requirements.",
+      "processStep4": "Delivery",
+      "processStep4Text": "Personal quality control and delivery of the finished files.",
+      "portfolioInquiry": "Discuss your project"
+    },
+    "TH": {
+      "menu": "เมนู",
+      "portfolio": "ผลงาน",
+      "about": "เกี่ยวกับฉัน",
+      "contacts": "ติดต่อ",
+      "heroTop": "ความแม่นยำ / พื้นผิว / แสง",
+      "heroTitle": "ศิลปะแห่งรายละเอียด",
+      "heroSub": "รีทัชภาพสินค้าระดับมืออาชีพ",
+      "statsKicker": "ประสบการณ์และผลงาน",
+      "statsTitle": "ความประณีตจากประสบการณ์",
+      "statYears": "ปีในงานถ่ายภาพและรีทัช",
+      "statPhotos": "ภาพที่รีทัช",
+      "comingData": "รอยืนยันข้อมูล",
+      "portfolioKicker": "หมวดหมู่ผลงาน",
+      "portfolioTitle": "ผลงาน",
+      "portfolioDesc": "ใส่ใจพื้นผิว แสง รูปทรง และรายละเอียดของสินค้าทุกประเภท",
+      "viewWork": "ชมผลงาน",
+      "cat_lighting": "โคมไฟและแชนเดอเลียร์",
+      "cat_fashion": "แฟชั่นและเครื่องประดับ",
+      "cat_beauty": "ความงามและสุขภาพ",
+      "cat_electronics": "อิเล็กทรอนิกส์และเครื่องใช้ไฟฟ้า",
+      "cat_home": "บ้านและของตกแต่ง",
+      "cat_industrial": "เครื่องมือและอุตสาหกรรม",
+      "cat_lighting_desc": "แก้ว โลหะ แสงและเงาสะท้อน",
+      "cat_fashion_desc": "เสื้อผ้า รองเท้า กระเป๋า",
+      "cat_beauty_desc": "เครื่องสำอางและบรรจุภัณฑ์",
+      "cat_electronics_desc": "อุปกรณ์และเครื่องใช้ไฟฟ้า",
+      "cat_home_desc": "เฟอร์นิเจอร์ ภาชนะ และของตกแต่ง",
+      "cat_industrial_desc": "วัสดุ โครงสร้าง และรายละเอียด",
+      "aboutKicker": "แนวทางการทำงาน",
+      "aboutHeadline": "ติดต่อคนเดียว<br>คุณภาพมาตรฐานเดียว",
+      "aboutPara": "ติดต่อและทำงานกับฉันโดยตรงตั้งแต่เริ่มต้นจนส่งมอบงาน ด้วยประสบการณ์ถ่ายภาพมากกว่า 20 ปี ฉันเข้าใจความสำคัญของภาพต่อแบรนด์ของคุณ",
+      "aboutFeature1": "รับผิดชอบงานแต่ละโปรเจกต์ด้วยตนเอง",
+      "aboutFeature2": "คุณภาพภาพที่สม่ำเสมอทั้งแคตตาล็อก",
+      "aboutFeature3": "รองรับงานจำนวนมาก",
+      "aboutCta": "พูดคุยเกี่ยวกับโปรเจกต์ ↗",
+      "capKicker": "มากกว่าภาพนิ่ง",
+      "capTitle": "มากกว่าภาพสินค้า",
+      "capSub": "รูปแบบเพิ่มเติมสำหรับโฆษณาและอีคอมเมิร์ซ",
+      "service_video": "วิดีโอสินค้า",
+      "service_video_desc": "สินค้าที่เคลื่อนไหว",
+      "service_videoGeneration": "สร้างวิดีโอด้วย AI",
+      "service_videoGeneration_desc": "ฉากและการเคลื่อนไหวใหม่",
+      "service_infographics": "อินโฟกราฟิกและการ์ดสินค้า",
+      "service_infographics_desc": "สื่อสารจุดเด่นของสินค้า",
+      "service_photoGeneration": "สร้างภาพด้วย AI",
+      "service_photoGeneration_desc": "ภาพสินค้าในฉากใหม่",
+      "service_layout": "ออกแบบเลย์เอาต์",
+      "service_layout_desc": "อัลบั้ม แก้ว ปฏิทิน และงานพิมพ์",
+      "contactKicker": "ติดต่อเรา",
+      "contactTitle": "เล่าให้ฟัง<br>เกี่ยวกับโปรเจกต์ของคุณ",
+      "contactDesc": "เล่าให้ฟังสั้น ๆ เกี่ยวกับโปรเจกต์ของคุณ เพื่อหาแนวทางการทำงานร่วมกัน",
+      "contactNote": "ยังไม่เชื่อมต่อระบบส่งข้อความ คุณสามารถเตรียมและคัดลอกข้อความได้",
+      "formTask": "เกี่ยวกับโปรเจกต์",
+      "formTaskPh": "เล่าให้ฟังสั้น ๆ เกี่ยวกับโปรเจกต์ของคุณ...",
+      "formHint": "* กรุณาระบุอีเมลและรายละเอียดโปรเจกต์",
+      "formSend": "เตรียมข้อความ",
+      "formCopy": "คัดลอกข้อความ",
+      "other": "อื่น ๆ",
+      "trustKicker": "เหตุผลที่ร่วมงานกับฉัน",
+      "trustTitle": "สิ่งที่ลูกค้าให้ความสำคัญ",
+      "trustLead": "ไม่ใช่แค่ภาพสวย แต่ยังรวมถึงความเข้าใจในงาน คุณภาพที่สม่ำเสมอ และการสื่อสารที่ง่าย",
+      "trustOneTitle": "เข้าใจภาพในทุกมิติ",
+      "trustOneText": "ประสบการณ์ถ่ายภาพกว่า 20 ปีช่วยให้เข้าใจแสง มิติ พื้นผิว และเงาสะท้อน",
+      "trustTwoTitle": "สื่อสารโดยตรงกับฉัน",
+      "trustTwoText": "คุณพูดคุยและติดตามงานกับฉันโดยตรง ฉันรับผิดชอบการตัดสินใจและผลงานสุดท้าย",
+      "trustThreeTitle": "คุณภาพสม่ำเสมอทั้งคอลเลกชัน",
+      "trustThreeText": "ภาพจำนวนมากต้องมีโทนสี พื้นหลัง และรายละเอียดที่สอดคล้องกัน",
+      "trustFourTitle": "ยืดหยุ่นตามขนาดงาน",
+      "trustFourText": "ตั้งแต่ภาพโฆษณาที่ต้องใส่ใจเป็นพิเศษจนถึงงานแคตตาล็อกจำนวนมาก",
+      "footerKicker": "มีโปรเจกต์รีทัชใช่ไหม?",
+      "footerTitle": "มาทำให้ภาพ<br>สวยยิ่งขึ้น",
+      "footerCta": "พูดคุยเกี่ยวกับงาน",
+      "footerPersonLabel": "รีทัชภาพสินค้าโดยผู้เชี่ยวชาญ",
+      "footerFullName": "Marina Berdysheva",
+      "footerRole": "รีทัชภาพสินค้าสำหรับแบรนด์และผู้ผลิตทั่วโลก",
+      "footerPhoneLabel": "โทรศัพท์",
+      "footerRuPhone": "รัสเซีย · ส่วนตัว",
+      "footerThaiPhone": "ไทย · รอเพิ่มหมายเลข",
+      "footerSocialLabel": "ติดต่อ",
+      "footerSocialHint": "แบบฟอร์มสาธิต: เตรียมและคัดลอกข้อความเท่านั้น ยังไม่เชื่อมต่อระบบส่งข้อความ",
+      "copyrightLine": "© 2026 Marina Berdysheva สงวนลิขสิทธิ์",
+      "legalNotice": "การใช้ คัดลอก หรือเผยแพร่ภาพ ข้อความ และองค์ประกอบการออกแบบต้องได้รับอนุญาตจากเจ้าของสิทธิ์ ยกเว้นที่กฎหมายอนุญาต และต้องระบุลิงก์อ้างอิงเว็บไซต์นี้เมื่อได้รับอนุญาต",
+      "serviceKicker": "บริการเพิ่มเติม",
+      "serviceGalleryDesc": "ตัวอย่างรูปแบบการนำเสนอผลงาน จะเพิ่มผลงานจริงในภายหลัง",
+      "serviceGalleryDisclaimer": "ภาพเหล่านี้เป็นเพียงตัวอย่าง ไม่ใช่ผลงานลูกค้า จะเพิ่มวิดีโอและภาพผลงานจริงภายหลัง",
+      "serviceVideoPlaceholder": "เพิ่มตัวอย่างวิดีโอได้ภายหลัง",
+      "serviceDemoLabel": "ตัวอย่างการจัดวาง",
+      "galleryInquiry": "พูดคุยเกี่ยวกับงาน ↗",
+      "galleryServicesBack": "← กลับสู่บริการอื่น ๆ",
+      "galleryKicker": "รีทัชภาพสินค้า",
+      "galleryBack": "← ทุกหมวดหมู่",
+      "galleryDesc": "ตัวอย่างการจัดภาพ จะเปลี่ยนเป็นผลงานจริงภายหลัง",
+      "galleryText": "ความแตกต่างอยู่ในรายละเอียด",
+      "toTop": "กลับด้านบน ↑",
+      "errorContact": "กรุณากรอกอีเมลเพื่อติดต่อกลับ",
+      "errorEmail": "กรุณาตรวจสอบอีเมล",
+      "prepared": "เตรียมข้อความแล้ว แต่ยังไม่ได้ส่ง เนื่องจากยังไม่เชื่อมต่อระบบส่งข้อความ",
+      "copied": "คัดลอกเรียบร้อย",
+      "cat_jewelry": "เครื่องประดับ",
+      "cat_jewelry_desc": "โลหะ อัญมณี และรายละเอียด",
+      "cat_kids-dress": "เสื้อผ้าเด็ก",
+      "cat_kids-dress_desc": "ชุดเด็ก เดรสและรายละเอียดของเนื้อผ้า",
+      "cat_underwear": "ชุดชั้นใน",
+      "cat_underwear_desc": "เนื้อผ้า รูปทรงและการรีทัชอย่างประณีต",
+      "cat_shoes-bags": "รองเท้าและกระเป๋า",
+      "cat_shoes-bags_desc": "หนัง อะไหล่ วัสดุและรูปทรง",
+      "cat_wear": "เสื้อผ้า",
+      "cat_wear_desc": "เสื้อผ้า เนื้อผ้า รูปทรงและการรีทัช",
+      "heroPause": "หยุดชั่วคราว",
+      "heroPlay": "เล่น",
+      "heroSlide": "สไลด์",
+      "heroControls": "ควบคุมสไลด์โชว์",
+      "formCompany": "ชื่อบริษัท (ไม่บังคับ)",
+      "formCompanyPh": "ชื่อบริษัท",
+      "errorTask": "กรุณาเล่าเกี่ยวกับโปรเจกต์ของคุณ",
+      "statQuality": "ตรวจสอบคุณภาพด้วยตนเอง",
+      "profileKicker": "เกี่ยวกับฉัน",
+      "profileName": "Marina Berdysheva",
+      "profileRole": "ผู้เชี่ยวชาญด้านรีทัชภาพสินค้าเชิงพาณิชย์",
+      "profileIntro": "ฉันเป็นนักรีทัชมืออาชีพที่มีประสบการณ์ด้านการถ่ายภาพและรีทัชมากกว่า 20 ปี ทำงานร่วมกับแบรนด์ ผู้ผลิต และทีมโปรดักชัน ตั้งแต่ภาพแคตตาล็อกไปจนถึงภาพโฆษณาและภาพอินทีเรียร์",
+      "profileSpecialty": "ความเชี่ยวชาญเฉพาะทางของฉันคือการรีทัชโคมไฟและแชนเดอเลียร์ มีประสบการณ์ประมาณแปดปีในการทำงานกับแก้ว คริสตัล โลหะ แสงและเงาสะท้อน โดยปรับตามข้อกำหนดและมาตรฐานภาพของลูกค้า",
+      "profileWorkflow": "ฉันรีทัชและตรวจสอบคุณภาพขั้นสุดท้ายด้วยตนเอง สำหรับงานปริมาณมาก ผู้ช่วยจะช่วยตัดพื้นหลังและเตรียมไฟล์ ทุกภาพที่ส่งมอบผ่านการตรวจสอบของฉัน",
+      "profilePortrait": "ภาพถ่ายบุคคล",
+      "profileSocial": "โปรไฟล์มืออาชีพ",
+      "directContact": "ติดต่อโดยตรง",
+      "directEmail": "อีเมล",
+      "footerContactLink": "ติดต่อฉัน ↗",
+      "processTitle": "ขั้นตอนการทำงาน",
+      "processKicker": "จากโจทย์สู่ผลงาน",
+      "processStep1": "พูดคุยรายละเอียด",
+      "processStep1Text": "ไฟล์ต้นฉบับ จำนวนภาพ ข้อกำหนดทางเทคนิค และกำหนดส่ง",
+      "processStep2": "ตกลงภาพตัวอย่าง",
+      "processStep2Text": "กำหนดมาตรฐานภาพและแนวทางการรีทัชร่วมกัน",
+      "processStep3": "การผลิต",
+      "processStep3Text": "รีทัชภาพ รักษาความสม่ำเสมอของชุดภาพ และทำตามข้อกำหนด",
+      "processStep4": "ส่งมอบงาน",
+      "processStep4Text": "ตรวจสอบคุณภาพด้วยตนเองและส่งมอบไฟล์ที่เสร็จสมบูรณ์",
+      "portfolioInquiry": "พูดคุยเกี่ยวกับโปรเจกต์ของคุณ"
+    }
+  },
+  "galleries": {
+    "category/lighting": [
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE01.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/01.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE01",
+          "EN": "Lighting & Chandeliers — LE01",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE01"
+        },
+        "featured": true
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE02.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/02.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE02",
+          "EN": "Lighting & Chandeliers — LE02",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE02"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE03.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/03.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE03",
+          "EN": "Lighting & Chandeliers — LE03",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE03"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE04.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/04.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE04",
+          "EN": "Lighting & Chandeliers — LE04",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE04"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE05.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/05.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE05",
+          "EN": "Lighting & Chandeliers — LE05",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE05"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE06.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/06.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE06",
+          "EN": "Lighting & Chandeliers — LE06",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE06"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE07.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/07.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE07",
+          "EN": "Lighting & Chandeliers — LE07",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE07"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE08.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/08.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE08",
+          "EN": "Lighting & Chandeliers — LE08",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE08"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE09.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/09.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE09",
+          "EN": "Lighting & Chandeliers — LE09",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE09"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE10.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/10.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE10",
+          "EN": "Lighting & Chandeliers — LE10",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE10"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE11.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/11.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE11",
+          "EN": "Lighting & Chandeliers — LE11",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE11"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE12.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/12.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE12",
+          "EN": "Lighting & Chandeliers — LE12",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE12"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE13.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/13.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE13",
+          "EN": "Lighting & Chandeliers — LE13",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE13"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE14.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/14.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE14",
+          "EN": "Lighting & Chandeliers — LE14",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE14"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE15.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/15.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE15",
+          "EN": "Lighting & Chandeliers — LE15",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE15"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE16.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/16.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE16",
+          "EN": "Lighting & Chandeliers — LE16",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE16"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE17.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/17.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE17",
+          "EN": "Lighting & Chandeliers — LE17",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE17"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE18.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/18.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE18",
+          "EN": "Lighting & Chandeliers — LE18",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE18"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE19.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/19.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE19",
+          "EN": "Lighting & Chandeliers — LE19",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE19"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE20.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/20.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE20",
+          "EN": "Lighting & Chandeliers — LE20",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE20"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE21.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/21.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE21",
+          "EN": "Lighting & Chandeliers — LE21",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE21"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE22.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/22.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE22",
+          "EN": "Lighting & Chandeliers — LE22",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE22"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE23.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/23.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE23",
+          "EN": "Lighting & Chandeliers — LE23",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE23"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE24.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/24.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE24",
+          "EN": "Lighting & Chandeliers — LE24",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE24"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE25.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/25.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE25",
+          "EN": "Lighting & Chandeliers — LE25",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE25"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE26.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/26.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE26",
+          "EN": "Lighting & Chandeliers — LE26",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE26"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE27.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/27.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE27",
+          "EN": "Lighting & Chandeliers — LE27",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE27"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE28.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/28.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE28",
+          "EN": "Lighting & Chandeliers — LE28",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE28"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE29.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/29.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE29",
+          "EN": "Lighting & Chandeliers — LE29",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE29"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE30.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/30.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE30",
+          "EN": "Lighting & Chandeliers — LE30",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE30"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE31.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/31.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE31",
+          "EN": "Lighting & Chandeliers — LE31",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE31"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE32.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/32.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE32",
+          "EN": "Lighting & Chandeliers — LE32",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE32"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE33.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/33.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE33",
+          "EN": "Lighting & Chandeliers — LE33",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE33"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE34.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/34.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE34",
+          "EN": "Lighting & Chandeliers — LE34",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE34"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE35.webp.webp",
+        "srcByLanguage": {
+          "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/35.webp"
+        },
+        "alt": {
+          "RU": "Люстры и светильники — LE35",
+          "EN": "Lighting & Chandeliers — LE35",
+          "TH": "โคมไฟและแชนเดอเลียร์ — LE35"
+        },
+        "featured": false
+      }
+    ],
+    "category/kids-dress": [
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD01.webp",
+        "sku": "KD01",
+        "collection": "kids-dress",
+        "width": 3000,
+        "height": 2003,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD01",
+          "EN": "Kidswear — KD01",
+          "TH": "เสื้อผ้าเด็ก — KD01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD02.webp",
+        "sku": "KD02",
+        "collection": "kids-dress",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD02",
+          "EN": "Kidswear — KD02",
+          "TH": "เสื้อผ้าเด็ก — KD02"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD03.webp",
+        "sku": "KD03",
+        "collection": "kids-dress",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD03",
+          "EN": "Kidswear — KD03",
+          "TH": "เสื้อผ้าเด็ก — KD03"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD04.webp",
+        "sku": "KD04",
+        "collection": "kids-dress",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD04",
+          "EN": "Kidswear — KD04",
+          "TH": "เสื้อผ้าเด็ก — KD04"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD05.webp",
+        "sku": "KD05",
+        "collection": "kids-dress",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD05",
+          "EN": "Kidswear — KD05",
+          "TH": "เสื้อผ้าเด็ก — KD05"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD06.webp",
+        "sku": "KD06",
+        "collection": "kids-dress",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD06",
+          "EN": "Kidswear — KD06",
+          "TH": "เสื้อผ้าเด็ก — KD06"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD07.webp",
+        "sku": "KD07",
+        "collection": "kids-dress",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD07",
+          "EN": "Kidswear — KD07",
+          "TH": "เสื้อผ้าเด็ก — KD07"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD08.webp",
+        "sku": "KD08",
+        "collection": "kids-dress",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD08",
+          "EN": "Kidswear — KD08",
+          "TH": "เสื้อผ้าเด็ก — KD08"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD09.webp",
+        "sku": "KD09",
+        "collection": "kids-dress",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD09",
+          "EN": "Kidswear — KD09",
+          "TH": "เสื้อผ้าเด็ก — KD09"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD10.webp",
+        "sku": "KD10",
+        "collection": "kids-dress",
+        "width": 3000,
+        "height": 1174,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD10",
+          "EN": "Kidswear — KD10",
+          "TH": "เสื้อผ้าเด็ก — KD10"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD11.webp",
+        "sku": "KD11",
+        "collection": "kids-dress",
+        "width": 3000,
+        "height": 1140,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD11",
+          "EN": "Kidswear — KD11",
+          "TH": "เสื้อผ้าเด็ก — KD11"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD12.webp",
+        "sku": "KD12",
+        "collection": "kids-dress",
+        "width": 2002,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD12",
+          "EN": "Kidswear — KD12",
+          "TH": "เสื้อผ้าเด็ก — KD12"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD13.webp",
+        "sku": "KD13",
+        "collection": "kids-dress",
+        "width": 2002,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD13",
+          "EN": "Kidswear — KD13",
+          "TH": "เสื้อผ้าเด็ก — KD13"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD14.webp",
+        "sku": "KD14",
+        "collection": "kids-dress",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD14",
+          "EN": "Kidswear — KD14",
+          "TH": "เสื้อผ้าเด็ก — KD14"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD15.webp",
+        "sku": "KD15",
+        "collection": "kids-dress",
+        "width": 2048,
+        "height": 2730,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD15",
+          "EN": "Kidswear — KD15",
+          "TH": "เสื้อผ้าเด็ก — KD15"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD16.webp",
+        "sku": "KD16",
+        "collection": "kids-dress",
+        "width": 1967,
+        "height": 2622,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD16",
+          "EN": "Kidswear — KD16",
+          "TH": "เสื้อผ้าเด็ก — KD16"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD17.webp",
+        "sku": "KD17",
+        "collection": "kids-dress",
+        "width": 1866,
+        "height": 2488,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD17",
+          "EN": "Kidswear — KD17",
+          "TH": "เสื้อผ้าเด็ก — KD17"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD18.webp",
+        "sku": "KD18",
+        "collection": "kids-dress",
+        "width": 1976,
+        "height": 769,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD18",
+          "EN": "Kidswear — KD18",
+          "TH": "เสื้อผ้าเด็ก — KD18"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD19.webp",
+        "sku": "KD19",
+        "collection": "kids-dress",
+        "width": 900,
+        "height": 1200,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD19",
+          "EN": "Kidswear — KD19",
+          "TH": "เสื้อผ้าเด็ก — KD19"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD20.webp",
+        "sku": "KD20",
+        "collection": "kids-dress",
+        "width": 714,
+        "height": 893,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD20",
+          "EN": "Kidswear — KD20",
+          "TH": "เสื้อผ้าเด็ก — KD20"
+        }
+      }
+    ],
+    "category/underwear": [
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U01.webp",
+        "sku": "U01",
+        "collection": "underwear",
+        "width": 2368,
+        "height": 2056,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U01",
+          "EN": "Lingerie and underwear — U01",
+          "TH": "ชุดชั้นใน — U01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U02.webp",
+        "sku": "U02",
+        "collection": "underwear",
+        "width": 1810,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U02",
+          "EN": "Lingerie and underwear — U02",
+          "TH": "ชุดชั้นใน — U02"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U03.webp",
+        "sku": "U03",
+        "collection": "underwear",
+        "width": 1116,
+        "height": 1115,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U03",
+          "EN": "Lingerie and underwear — U03",
+          "TH": "ชุดชั้นใน — U03"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U04.webp",
+        "sku": "U04",
+        "collection": "underwear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U04",
+          "EN": "Lingerie and underwear — U04",
+          "TH": "ชุดชั้นใน — U04"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U05.webp",
+        "sku": "U05",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2302,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U05",
+          "EN": "Lingerie and underwear — U05",
+          "TH": "ชุดชั้นใน — U05"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U07.webp",
+        "sku": "U07",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2260,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U07",
+          "EN": "Lingerie and underwear — U07",
+          "TH": "ชุดชั้นใน — U07"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U08.webp",
+        "sku": "U08",
+        "collection": "underwear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U08",
+          "EN": "Lingerie and underwear — U08",
+          "TH": "ชุดชั้นใน — U08"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U09.webp",
+        "sku": "U09",
+        "collection": "underwear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U09",
+          "EN": "Lingerie and underwear — U09",
+          "TH": "ชุดชั้นใน — U09"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U10.webp",
+        "sku": "U10",
+        "collection": "underwear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U10",
+          "EN": "Lingerie and underwear — U10",
+          "TH": "ชุดชั้นใน — U10"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U11.webp",
+        "sku": "U11",
+        "collection": "underwear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U11",
+          "EN": "Lingerie and underwear — U11",
+          "TH": "ชุดชั้นใน — U11"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U12.webp",
+        "sku": "U12",
+        "collection": "underwear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U12",
+          "EN": "Lingerie and underwear — U12",
+          "TH": "ชุดชั้นใน — U12"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U13.webp",
+        "sku": "U13",
+        "collection": "underwear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U13",
+          "EN": "Lingerie and underwear — U13",
+          "TH": "ชุดชั้นใน — U13"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U14.webp",
+        "sku": "U14",
+        "collection": "underwear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U14",
+          "EN": "Lingerie and underwear — U14",
+          "TH": "ชุดชั้นใน — U14"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U15.webp",
+        "sku": "U15",
+        "collection": "underwear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U15",
+          "EN": "Lingerie and underwear — U15",
+          "TH": "ชุดชั้นใน — U15"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U16.webp",
+        "sku": "U16",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2107,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U16",
+          "EN": "Lingerie and underwear — U16",
+          "TH": "ชุดชั้นใน — U16"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U17.webp",
+        "sku": "U17",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2107,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U17",
+          "EN": "Lingerie and underwear — U17",
+          "TH": "ชุดชั้นใน — U17"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U17_01.webp",
+        "sku": "U17",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 1703,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U17_01",
+          "EN": "Lingerie and underwear — U17_01",
+          "TH": "ชุดชั้นใน — U17_01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U18.webp",
+        "sku": "U18",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2294,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U18",
+          "EN": "Lingerie and underwear — U18",
+          "TH": "ชุดชั้นใน — U18"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U19.webp",
+        "sku": "U19",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2336,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U19",
+          "EN": "Lingerie and underwear — U19",
+          "TH": "ชุดชั้นใน — U19"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U20.webp",
+        "sku": "U20",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2314,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U20",
+          "EN": "Lingerie and underwear — U20",
+          "TH": "ชุดชั้นใน — U20"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U21.webp",
+        "sku": "U21",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2384,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U21",
+          "EN": "Lingerie and underwear — U21",
+          "TH": "ชุดชั้นใน — U21"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U22.webp",
+        "sku": "U22",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2369,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U22",
+          "EN": "Lingerie and underwear — U22",
+          "TH": "ชุดชั้นใน — U22"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U23.webp",
+        "sku": "U23",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2254,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U23",
+          "EN": "Lingerie and underwear — U23",
+          "TH": "ชุดชั้นใน — U23"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U24.webp",
+        "sku": "U24",
+        "collection": "underwear",
+        "width": 2815,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U24",
+          "EN": "Lingerie and underwear — U24",
+          "TH": "ชุดชั้นใน — U24"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U25.webp",
+        "sku": "U25",
+        "collection": "underwear",
+        "width": 2881,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U25",
+          "EN": "Lingerie and underwear — U25",
+          "TH": "ชุดชั้นใน — U25"
+        }
+      }
+    ],
+    "category/shoes-bags": [
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/shoes-bags/SB01.webp",
+        "sku": "SB01",
+        "collection": "shoes-bags",
+        "width": 3000,
+        "height": 858,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB01",
+          "EN": "Footwear and bags — SB01",
+          "TH": "รองเท้าและกระเป๋า — SB01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/shoes-bags/SB01_01.webp",
+        "sku": "SB01",
+        "collection": "shoes-bags",
+        "width": 3000,
+        "height": 1714,
+        "featured": true,
+        "alt": {
+          "RU": "Обувь и сумки — SB01_01",
+          "EN": "Footwear and bags — SB01_01",
+          "TH": "รองเท้าและกระเป๋า — SB01_01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/shoes-bags/SB03.webp",
+        "sku": "SB03",
+        "collection": "shoes-bags",
+        "width": 3000,
+        "height": 882,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB03",
+          "EN": "Footwear and bags — SB03",
+          "TH": "รองเท้าและกระเป๋า — SB03"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/shoes-bags/SB02.webp",
+        "sku": "SB02",
+        "collection": "shoes-bags",
+        "width": 3000,
+        "height": 2000,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB02",
+          "EN": "Footwear and bags — SB02",
+          "TH": "รองเท้าและกระเป๋า — SB02"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/shoes-bags/SB04.webp",
+        "sku": "SB04",
+        "collection": "shoes-bags",
+        "width": 990,
+        "height": 1627,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB04",
+          "EN": "Footwear and bags — SB04",
+          "TH": "รองเท้าและกระเป๋า — SB04"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/shoes-bags/SB05.webp",
+        "sku": "SB05",
+        "collection": "shoes-bags",
+        "width": 1125,
+        "height": 1204,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB05",
+          "EN": "Footwear and bags — SB05",
+          "TH": "รองเท้าและกระเป๋า — SB05"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/shoes-bags/SB06.webp",
+        "sku": "SB06",
+        "collection": "shoes-bags",
+        "width": 3000,
+        "height": 2999,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB06",
+          "EN": "Footwear and bags — SB06",
+          "TH": "รองเท้าและกระเป๋า — SB06"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/shoes-bags/SB07.webp",
+        "sku": "SB07",
+        "collection": "shoes-bags",
+        "width": 1993,
+        "height": 2989,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB07",
+          "EN": "Footwear and bags — SB07",
+          "TH": "รองเท้าและกระเป๋า — SB07"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/shoes-bags/SB08.webp",
+        "sku": "SB08",
+        "collection": "shoes-bags",
+        "width": 3000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB08",
+          "EN": "Footwear and bags — SB08",
+          "TH": "รองเท้าและกระเป๋า — SB08"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/shoes-bags/SB09.webp",
+        "sku": "SB09",
+        "collection": "shoes-bags",
+        "width": 1785,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB09",
+          "EN": "Footwear and bags — SB09",
+          "TH": "รองเท้าและกระเป๋า — SB09"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/shoes-bags/SB10.webp",
+        "sku": "SB10",
+        "collection": "shoes-bags",
+        "width": 1868,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB10",
+          "EN": "Footwear and bags — SB10",
+          "TH": "รองเท้าและกระเป๋า — SB10"
+        }
+      }
+    ],
+    "category/wear": [
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W01.webp",
+        "sku": "W01",
+        "collection": "wear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W01",
+          "EN": "Apparel — W01",
+          "TH": "เสื้อผ้า — W01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W01_01.webp",
+        "sku": "W01",
+        "collection": "wear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W01_01",
+          "EN": "Apparel — W01_01",
+          "TH": "เสื้อผ้า — W01_01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W02.webp",
+        "sku": "W02",
+        "collection": "wear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W02",
+          "EN": "Apparel — W02",
+          "TH": "เสื้อผ้า — W02"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W02_01.webp",
+        "sku": "W02",
+        "collection": "wear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W02_01",
+          "EN": "Apparel — W02_01",
+          "TH": "เสื้อผ้า — W02_01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W03.webp",
+        "sku": "W03",
+        "collection": "wear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W03",
+          "EN": "Apparel — W03",
+          "TH": "เสื้อผ้า — W03"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W03_01.webp",
+        "sku": "W03",
+        "collection": "wear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W03_01",
+          "EN": "Apparel — W03_01",
+          "TH": "เสื้อผ้า — W03_01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W04.webp",
+        "sku": "W04",
+        "collection": "wear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W04",
+          "EN": "Apparel — W04",
+          "TH": "เสื้อผ้า — W04"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W05.webp",
+        "sku": "W05",
+        "collection": "wear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W05",
+          "EN": "Apparel — W05",
+          "TH": "เสื้อผ้า — W05"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W06.webp",
+        "sku": "W06",
+        "collection": "wear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W06",
+          "EN": "Apparel — W06",
+          "TH": "เสื้อผ้า — W06"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W07.webp",
+        "sku": "W07",
+        "collection": "wear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W07",
+          "EN": "Apparel — W07",
+          "TH": "เสื้อผ้า — W07"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W08.webp",
+        "sku": "W08",
+        "collection": "wear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W08",
+          "EN": "Apparel — W08",
+          "TH": "เสื้อผ้า — W08"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W09.webp",
+        "sku": "W09",
+        "collection": "wear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W09",
+          "EN": "Apparel — W09",
+          "TH": "เสื้อผ้า — W09"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W10.webp",
+        "sku": "W10",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W10",
+          "EN": "Apparel — W10",
+          "TH": "เสื้อผ้า — W10"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W10_01.webp",
+        "sku": "W10",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W10_01",
+          "EN": "Apparel — W10_01",
+          "TH": "เสื้อผ้า — W10_01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W11.webp",
+        "sku": "W11",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W11",
+          "EN": "Apparel — W11",
+          "TH": "เสื้อผ้า — W11"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W11_01.webp",
+        "sku": "W11",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W11_01",
+          "EN": "Apparel — W11_01",
+          "TH": "เสื้อผ้า — W11_01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W12.webp",
+        "sku": "W12",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W12",
+          "EN": "Apparel — W12",
+          "TH": "เสื้อผ้า — W12"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W12_01.webp",
+        "sku": "W12",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W12_01",
+          "EN": "Apparel — W12_01",
+          "TH": "เสื้อผ้า — W12_01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W13_01.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 2002,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_01",
+          "EN": "Apparel — W13_01",
+          "TH": "เสื้อผ้า — W13_01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W13_02.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 2002,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_02",
+          "EN": "Apparel — W13_02",
+          "TH": "เสื้อผ้า — W13_02"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W13_03.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 3000,
+        "height": 2002,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_03",
+          "EN": "Apparel — W13_03",
+          "TH": "เสื้อผ้า — W13_03"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W13_04.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 3000,
+        "height": 2002,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_04",
+          "EN": "Apparel — W13_04",
+          "TH": "เสื้อผ้า — W13_04"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W13_05.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 2002,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_05",
+          "EN": "Apparel — W13_05",
+          "TH": "เสื้อผ้า — W13_05"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W13_06.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 3000,
+        "height": 2002,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_06",
+          "EN": "Apparel — W13_06",
+          "TH": "เสื้อผ้า — W13_06"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W13_07.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 3000,
+        "height": 2002,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_07",
+          "EN": "Apparel — W13_07",
+          "TH": "เสื้อผ้า — W13_07"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W13_08.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 3000,
+        "height": 2002,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_08",
+          "EN": "Apparel — W13_08",
+          "TH": "เสื้อผ้า — W13_08"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W13_09.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 3000,
+        "height": 1605,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_09",
+          "EN": "Apparel — W13_09",
+          "TH": "เสื้อผ้า — W13_09"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W14.webp",
+        "sku": "W14",
+        "collection": "wear",
+        "width": 3000,
+        "height": 1726,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W14",
+          "EN": "Apparel — W14",
+          "TH": "เสื้อผ้า — W14"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W15.webp",
+        "sku": "W15",
+        "collection": "wear",
+        "width": 900,
+        "height": 1200,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W15",
+          "EN": "Apparel — W15",
+          "TH": "เสื้อผ้า — W15"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W16.webp",
+        "sku": "W16",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W16",
+          "EN": "Apparel — W16",
+          "TH": "เสื้อผ้า — W16"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W17.webp",
+        "sku": "W17",
+        "collection": "wear",
+        "width": 900,
+        "height": 1200,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W17",
+          "EN": "Apparel — W17",
+          "TH": "เสื้อผ้า — W17"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W17_01.webp",
+        "sku": "W17",
+        "collection": "wear",
+        "width": 900,
+        "height": 1200,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W17_01",
+          "EN": "Apparel — W17_01",
+          "TH": "เสื้อผ้า — W17_01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W18.webp",
+        "sku": "W18",
+        "collection": "wear",
+        "width": 3000,
+        "height": 935,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W18",
+          "EN": "Apparel — W18",
+          "TH": "เสื้อผ้า — W18"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W19.webp",
+        "sku": "W19",
+        "collection": "wear",
+        "width": 3000,
+        "height": 1016,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W19",
+          "EN": "Apparel — W19",
+          "TH": "เสื้อผ้า — W19"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W20.webp",
+        "sku": "W20",
+        "collection": "wear",
+        "width": 3000,
+        "height": 1278,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W20",
+          "EN": "Apparel — W20",
+          "TH": "เสื้อผ้า — W20"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W21.webp",
+        "sku": "W21",
+        "collection": "wear",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W21",
+          "EN": "Apparel — W21",
+          "TH": "เสื้อผ้า — W21"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W21_01.webp",
+        "sku": "W21",
+        "collection": "wear",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W21_01",
+          "EN": "Apparel — W21_01",
+          "TH": "เสื้อผ้า — W21_01"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W22.webp",
+        "sku": "W22",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W22",
+          "EN": "Apparel — W22",
+          "TH": "เสื้อผ้า — W22"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W23.webp",
+        "sku": "W23",
+        "collection": "wear",
+        "width": 3000,
+        "height": 1495,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W23",
+          "EN": "Apparel — W23",
+          "TH": "เสื้อผ้า — W23"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W24.webp",
+        "sku": "W24",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W24",
+          "EN": "Apparel — W24",
+          "TH": "เสื้อผ้า — W24"
+        }
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/wear/W25.webp",
+        "sku": "W25",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W25",
+          "EN": "Apparel — W25",
+          "TH": "เสื้อผ้า — W25"
+        }
+      }
+    ],
+    "category/beauty": [
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C01.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 1",
+          "EN": "Beauty & Wellness — work 1",
+          "TH": "ความงามและสุขภาพ — ผลงาน 1"
+        },
+        "featured": false,
+        "width": 2000,
+        "height": 3000
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C01_0.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 2",
+          "EN": "Beauty & Wellness — work 2",
+          "TH": "ความงามและสุขภาพ — ผลงาน 2"
+        },
+        "featured": true,
+        "width": 2000,
+        "height": 3000
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C01_01.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 3",
+          "EN": "Beauty & Wellness — work 3",
+          "TH": "ความงามและสุขภาพ — ผลงาน 3"
+        },
+        "featured": false,
+        "width": 2925,
+        "height": 3000
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C02.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 4",
+          "EN": "Beauty & Wellness — work 4",
+          "TH": "ความงามและสุขภาพ — ผลงาน 4"
+        },
+        "featured": false,
+        "width": 2000,
+        "height": 3000
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C02_01.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 5",
+          "EN": "Beauty & Wellness — work 5",
+          "TH": "ความงามและสุขภาพ — ผลงาน 5"
+        },
+        "featured": false,
+        "width": 3000,
+        "height": 3000
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C02_02.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 6",
+          "EN": "Beauty & Wellness — work 6",
+          "TH": "ความงามและสุขภาพ — ผลงาน 6"
+        },
+        "featured": false,
+        "width": 1024,
+        "height": 1536
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C03.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 7",
+          "EN": "Beauty & Wellness — work 7",
+          "TH": "ความงามและสุขภาพ — ผลงาน 7"
+        },
+        "featured": false,
+        "width": 3000,
+        "height": 1390
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C03_01.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 8",
+          "EN": "Beauty & Wellness — work 8",
+          "TH": "ความงามและสุขภาพ — ผลงาน 8"
+        },
+        "featured": false,
+        "width": 1672,
+        "height": 941
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C04.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 9",
+          "EN": "Beauty & Wellness — work 9",
+          "TH": "ความงามและสุขภาพ — ผลงาน 9"
+        },
+        "featured": false,
+        "width": 1091,
+        "height": 3000
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C04_01.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 10",
+          "EN": "Beauty & Wellness — work 10",
+          "TH": "ความงามและสุขภาพ — ผลงาน 10"
+        },
+        "featured": false,
+        "width": 1630,
+        "height": 965
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C05.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 11",
+          "EN": "Beauty & Wellness — work 11",
+          "TH": "ความงามและสุขภาพ — ผลงาน 11"
+        },
+        "featured": false,
+        "width": 2250,
+        "height": 3000
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C06.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 12",
+          "EN": "Beauty & Wellness — work 12",
+          "TH": "ความงามและสุขภาพ — ผลงาน 12"
+        },
+        "featured": false,
+        "width": 1889,
+        "height": 2833
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C07.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 13",
+          "EN": "Beauty & Wellness — work 13",
+          "TH": "ความงามและสุขภาพ — ผลงาน 13"
+        },
+        "featured": false,
+        "width": 3000,
+        "height": 2400
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C08.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 14",
+          "EN": "Beauty & Wellness — work 14",
+          "TH": "ความงามและสุขภาพ — ผลงาน 14"
+        },
+        "featured": false,
+        "width": 3000,
+        "height": 2463
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C09.webp",
+        "alt": {
+          "RU": "Косметика и БАДы — работа 15",
+          "EN": "Beauty & Wellness — work 15",
+          "TH": "ความงามและสุขภาพ — ผลงาน 15"
+        },
+        "featured": false,
+        "width": 3000,
+        "height": 1686
+      }
+    ],
+    "category/electronics": [
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/household-appliances/HA01.webp",
+        "alt": {
+          "RU": "Бытовая техника — HA01",
+          "EN": "Household appliances — HA01",
+          "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA01"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/household-appliances/HA01_01.webp",
+        "alt": {
+          "RU": "Бытовая техника — HA01_01",
+          "EN": "Household appliances — HA01_01",
+          "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA01_01"
+        },
+        "featured": true
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/household-appliances/HA02.webp",
+        "alt": {
+          "RU": "Бытовая техника — HA02",
+          "EN": "Household appliances — HA02",
+          "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA02"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/household-appliances/HA02_01.webp",
+        "alt": {
+          "RU": "Бытовая техника — HA02_01",
+          "EN": "Household appliances — HA02_01",
+          "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA02_01"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/household-appliances/HA03.webp",
+        "alt": {
+          "RU": "Бытовая техника — HA03",
+          "EN": "Household appliances — HA03",
+          "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA03"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/household-appliances/HA04.webp",
+        "alt": {
+          "RU": "Бытовая техника — HA04",
+          "EN": "Household appliances — HA04",
+          "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA04"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/household-appliances/HA05.webp",
+        "alt": {
+          "RU": "Бытовая техника — HA05",
+          "EN": "Household appliances — HA05",
+          "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA05"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/household-appliances/HA05_01.webp",
+        "alt": {
+          "RU": "Бытовая техника — HA05_01",
+          "EN": "Household appliances — HA05_01",
+          "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA05_01"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/household-appliances/HA06.webp",
+        "alt": {
+          "RU": "Бытовая техника — HA06",
+          "EN": "Household appliances — HA06",
+          "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA06"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/household-appliances/HA07.webp",
+        "alt": {
+          "RU": "Бытовая техника — HA07",
+          "EN": "Household appliances — HA07",
+          "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA07"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/household-appliances/HA08.webp",
+        "alt": {
+          "RU": "Бытовая техника — HA08",
+          "EN": "Household appliances — HA08",
+          "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA08"
+        },
+        "featured": false
+      }
+    ],
+    "category/home": [
+      {
+        "src": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 1",
+          "EN": "Demo image 1",
+          "TH": "ภาพตัวอย่าง 1"
+        },
+        "featured": true,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 2",
+          "EN": "Demo image 2",
+          "TH": "ภาพตัวอย่าง 2"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 3",
+          "EN": "Demo image 3",
+          "TH": "ภาพตัวอย่าง 3"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1100
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 4",
+          "EN": "Demo image 4",
+          "TH": "ภาพตัวอย่าง 4"
+        },
+        "featured": false,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 5",
+          "EN": "Demo image 5",
+          "TH": "ภาพตัวอย่าง 5"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 6",
+          "EN": "Demo image 6",
+          "TH": "ภาพตัวอย่าง 6"
+        },
+        "featured": true,
+        "width": 1100,
+        "height": 1100
+      }
+    ],
+    "category/industrial": [
+      {
+        "src": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 1",
+          "EN": "Demo image 1",
+          "TH": "ภาพตัวอย่าง 1"
+        },
+        "featured": true,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 2",
+          "EN": "Demo image 2",
+          "TH": "ภาพตัวอย่าง 2"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 3",
+          "EN": "Demo image 3",
+          "TH": "ภาพตัวอย่าง 3"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1100
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1565514020179-026b92b84bb6?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 4",
+          "EN": "Demo image 4",
+          "TH": "ภาพตัวอย่าง 4"
+        },
+        "featured": false,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 5",
+          "EN": "Demo image 5",
+          "TH": "ภาพตัวอย่าง 5"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 6",
+          "EN": "Demo image 6",
+          "TH": "ภาพตัวอย่าง 6"
+        },
+        "featured": true,
+        "width": 1100,
+        "height": 1100
+      }
+    ],
+    "service/video": [
+      {
+        "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 1",
+          "EN": "Demo image 1",
+          "TH": "ภาพตัวอย่าง 1"
+        },
+        "featured": true,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 2",
+          "EN": "Demo image 2",
+          "TH": "ภาพตัวอย่าง 2"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 3",
+          "EN": "Demo image 3",
+          "TH": "ภาพตัวอย่าง 3"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1100
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 4",
+          "EN": "Demo image 4",
+          "TH": "ภาพตัวอย่าง 4"
+        },
+        "featured": false,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 5",
+          "EN": "Demo image 5",
+          "TH": "ภาพตัวอย่าง 5"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1540932239986-30128078f3c5?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 6",
+          "EN": "Demo image 6",
+          "TH": "ภาพตัวอย่าง 6"
+        },
+        "featured": true,
+        "width": 1100,
+        "height": 1100
+      }
+    ],
+    "service/videoGeneration": [
+      {
+        "src": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 1",
+          "EN": "Demo image 1",
+          "TH": "ภาพตัวอย่าง 1"
+        },
+        "featured": true,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 2",
+          "EN": "Demo image 2",
+          "TH": "ภาพตัวอย่าง 2"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 3",
+          "EN": "Demo image 3",
+          "TH": "ภาพตัวอย่าง 3"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1100
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 4",
+          "EN": "Demo image 4",
+          "TH": "ภาพตัวอย่าง 4"
+        },
+        "featured": false,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 5",
+          "EN": "Demo image 5",
+          "TH": "ภาพตัวอย่าง 5"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 6",
+          "EN": "Demo image 6",
+          "TH": "ภาพตัวอย่าง 6"
+        },
+        "featured": true,
+        "width": 1100,
+        "height": 1100
+      }
+    ],
+    "service/infographics": [
+      {
+        "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 1",
+          "EN": "Demo image 1",
+          "TH": "ภาพตัวอย่าง 1"
+        },
+        "featured": true,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 2",
+          "EN": "Demo image 2",
+          "TH": "ภาพตัวอย่าง 2"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 3",
+          "EN": "Demo image 3",
+          "TH": "ภาพตัวอย่าง 3"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1100
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 4",
+          "EN": "Demo image 4",
+          "TH": "ภาพตัวอย่าง 4"
+        },
+        "featured": false,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 5",
+          "EN": "Demo image 5",
+          "TH": "ภาพตัวอย่าง 5"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 6",
+          "EN": "Demo image 6",
+          "TH": "ภาพตัวอย่าง 6"
+        },
+        "featured": true,
+        "width": 1100,
+        "height": 1100
+      }
+    ],
+    "service/photoGeneration": [
+      {
+        "src": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 1",
+          "EN": "Demo image 1",
+          "TH": "ภาพตัวอย่าง 1"
+        },
+        "featured": true,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 2",
+          "EN": "Demo image 2",
+          "TH": "ภาพตัวอย่าง 2"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 3",
+          "EN": "Demo image 3",
+          "TH": "ภาพตัวอย่าง 3"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1100
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 4",
+          "EN": "Demo image 4",
+          "TH": "ภาพตัวอย่าง 4"
+        },
+        "featured": false,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 5",
+          "EN": "Demo image 5",
+          "TH": "ภาพตัวอย่าง 5"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1540932239986-30128078f3c5?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 6",
+          "EN": "Demo image 6",
+          "TH": "ภาพตัวอย่าง 6"
+        },
+        "featured": true,
+        "width": 1100,
+        "height": 1100
+      }
+    ],
+    "service/layout": [
+      {
+        "src": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 1",
+          "EN": "Demo image 1",
+          "TH": "ภาพตัวอย่าง 1"
+        },
+        "featured": true,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 2",
+          "EN": "Demo image 2",
+          "TH": "ภาพตัวอย่าง 2"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 3",
+          "EN": "Demo image 3",
+          "TH": "ภาพตัวอย่าง 3"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1100
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 4",
+          "EN": "Demo image 4",
+          "TH": "ภาพตัวอย่าง 4"
+        },
+        "featured": false,
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1524578271613-d550eacf6090?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 5",
+          "EN": "Demo image 5",
+          "TH": "ภาพตัวอย่าง 5"
+        },
+        "featured": false,
+        "width": 1100,
+        "height": 1500
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1545235617-9465d2a55698?w=1400&q=85",
+        "alt": {
+          "RU": "Демонстрационное изображение 6",
+          "EN": "Demo image 6",
+          "TH": "ภาพตัวอย่าง 6"
+        },
+        "featured": true,
+        "width": 1100,
+        "height": 1100
+      }
+    ],
+    "category/jewelry": [
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/jewelry/J01.webp",
+        "alt": {
+          "RU": "Ювелирные изделия — J01",
+          "EN": "Jewelry — J01",
+          "TH": "เครื่องประดับ — J01"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/jewelry/J01_01.webp",
+        "alt": {
+          "RU": "Ювелирные изделия — J01_01",
+          "EN": "Jewelry — J01_01",
+          "TH": "เครื่องประดับ — J01_01"
+        },
+        "featured": true
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/jewelry/J02.webp",
+        "alt": {
+          "RU": "Ювелирные изделия — J02",
+          "EN": "Jewelry — J02",
+          "TH": "เครื่องประดับ — J02"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/jewelry/J02_01.webp",
+        "alt": {
+          "RU": "Ювелирные изделия — J02_01",
+          "EN": "Jewelry — J02_01",
+          "TH": "เครื่องประดับ — J02_01"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/jewelry/J03.webp",
+        "alt": {
+          "RU": "Ювелирные изделия — J03",
+          "EN": "Jewelry — J03",
+          "TH": "เครื่องประดับ — J03"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/jewelry/J03_01.webp",
+        "alt": {
+          "RU": "Ювелирные изделия — J03_01",
+          "EN": "Jewelry — J03_01",
+          "TH": "เครื่องประดับ — J03_01"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/jewelry/J04.webp",
+        "alt": {
+          "RU": "Ювелирные изделия — J04",
+          "EN": "Jewelry — J04",
+          "TH": "เครื่องประดับ — J04"
+        },
+        "featured": false
+      },
+      {
+        "src": "/marina-berdysheva-portfolio-mirror/uploads/jewelry/J04_01.webp",
+        "alt": {
+          "RU": "Ювелирные изделия — J04_01",
+          "EN": "Jewelry — J04_01",
+          "TH": "เครื่องประดับ — J04_01"
+        },
+        "featured": false
+      }
+    ]
+  },
+  "covers": {
+    "category/lighting": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE01.webp.webp",
+    "category/kids-dress": "/marina-berdysheva-portfolio-mirror/uploads/kids-dress/KD01.webp",
+    "category/underwear": "/marina-berdysheva-portfolio-mirror/uploads/underwear/U04.webp",
+    "category/shoes-bags": "/marina-berdysheva-portfolio-mirror/uploads/shoes-bags/SB01_01.webp",
+    "category/wear": "/marina-berdysheva-portfolio-mirror/uploads/wear/W13_01.webp",
+    "category/beauty": "/marina-berdysheva-portfolio-mirror/uploads/cosmetics/C04_01.webp",
+    "category/electronics": "/marina-berdysheva-portfolio-mirror/uploads/household-appliances/HA01_01.webp",
+    "category/home": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1600&q=82",
+    "category/industrial": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=1600&q=82",
+    "service/video": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1000&q=78",
+    "service/videoGeneration": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1000&q=78",
+    "service/infographics": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1000&q=78",
+    "service/photoGeneration": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1300&q=78",
+    "service/layout": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=1300&q=78",
+    "category/jewelry": "/marina-berdysheva-portfolio-mirror/uploads/jewelry/J01_01.webp"
+  },
+  "hero": {
+    "intervalMs": 12000,
+    "transitionMs": 1000,
+    "tones": {
+      "main_01.webp": "light",
+      "main_02.webp": "dark",
+      "main_03.webp": "dark",
+      "main_04.webp": "dark",
+      "main_05.webp": "dark"
+    },
+    "order": [
+      "main_02.webp",
+      "main_03.webp",
+      "main_04.webp",
+      "main_05.webp",
+      "main_01.webp"
+    ]
+  },
+  "languages": {
+    "enabled": [
+      "EN",
+      "RU"
+    ],
+    "default": "RU"
+  },
+  "profile": {
+    "portrait": "/marina-berdysheva-portfolio-mirror/uploads/tech/mb_port_01.webp",
+    "links": {
+      "instagram": "",
+      "behance": "https://www.behance.net/marinaberdysheva",
+      "linkedin": "https://www.linkedin.com/in/marina-aleksandrova-5796579a/",
+      "whatsapp": "https://wa.me/79262711370",
+      "telegram": "https://t.me/del_mar_photo",
+      "email": "milleniuss@gmail.com"
+    },
+    "hiddenSocials": [
+      "instagram"
+    ],
+    "contactDisplay": {
+      "telegram": "@del_mar_photo",
+      "whatsapp": "+79262711370",
+      "email": "milleniuss@gmail.com"
+    }
+  },
+  "galleryRows": {
+    "category/wear": [
+      [
+        "W01.webp",
+        "W01_01.webp"
+      ],
+      [
+        "W02.webp",
+        "W02_01.webp"
+      ],
+      [
+        "W03.webp",
+        "W03_01.webp"
+      ],
+      [
+        "W04.webp",
+        "W05.webp",
+        "W06.webp"
+      ],
+      [
+        "W07.webp",
+        "W08.webp",
+        "W09.webp"
+      ],
+      [
+        "W10.webp",
+        "W10_01.webp"
+      ],
+      [
+        "W11.webp",
+        "W11_01.webp"
+      ],
+      [
+        "W12.webp",
+        "W12_01.webp"
+      ],
+      [
+        "W13_01.webp",
+        "W13_02.webp"
+      ],
+      [
+        "W13_03.webp",
+        "W13_04.webp"
+      ],
+      [
+        "W13_05.webp",
+        "W13_06.webp"
+      ],
+      [
+        "W13_07.webp",
+        "W13_08.webp"
+      ],
+      [
+        "W13_09.webp"
+      ],
+      [
+        "W14.webp"
+      ],
+      [
+        "W15.webp",
+        "W16.webp"
+      ],
+      [
+        "W17.webp",
+        "W17_01.webp"
+      ],
+      [
+        "W18.webp"
+      ],
+      [
+        "W19.webp"
+      ],
+      [
+        "W20.webp"
+      ],
+      [
+        "W21.webp",
+        "W21_01.webp"
+      ],
+      [
+        "W22.webp"
+      ],
+      [
+        "W23.webp"
+      ],
+      [
+        "W24.webp",
+        "W25.webp"
+      ]
+    ],
+    "category/beauty": [
+      [
+        "C01.webp",
+        "C01_0.webp",
+        "C01_01.webp"
+      ],
+      [
+        "C02.webp",
+        "C02_01.webp",
+        "C02_02.webp"
+      ],
+      [
+        "C03.webp",
+        "C03_01.webp"
+      ],
+      [
+        "C04.webp",
+        "C04_01.webp"
+      ],
+      [
+        "C05.webp",
+        "C06.webp"
+      ],
+      [
+        "C07.webp",
+        "C08.webp"
+      ],
+      [
+        "C09.webp"
+      ]
+    ],
+    "category/shoes-bags": [
+      [
+        "SB01.webp"
+      ],
+      [
+        "SB01_01.webp"
+      ],
+      [
+        "SB03.webp"
+      ],
+      [
+        "SB02.webp",
+        "SB04.webp",
+        "SB05.webp"
+      ],
+      [
+        "SB06.webp",
+        "SB07.webp",
+        "SB08.webp"
+      ],
+      [
+        "SB09.webp",
+        "SB10.webp"
+      ]
+    ],
+    "category/kids-dress": [
+      [
+        "KD01.webp",
+        "KD02.webp",
+        "KD03.webp"
+      ],
+      [
+        "KD04.webp",
+        "KD05.webp",
+        "KD06.webp"
+      ],
+      [
+        "KD07.webp",
+        "KD08.webp",
+        "KD09.webp"
+      ],
+      [
+        "KD10.webp"
+      ],
+      [
+        "KD11.webp"
+      ],
+      [
+        "KD12.webp",
+        "KD13.webp",
+        "KD14.webp"
+      ],
+      [
+        "KD15.webp",
+        "KD16.webp",
+        "KD17.webp"
+      ],
+      [
+        "KD18.webp"
+      ],
+      [
+        "KD19.webp",
+        "KD20.webp"
+      ]
+    ],
+    "category/jewelry": [
+      [
+        "J01.webp",
+        "J01_01.webp"
+      ],
+      [
+        "J02.webp",
+        "J02_01.webp"
+      ],
+      [
+        "J03.webp",
+        "J03_01.webp"
+      ],
+      [
+        "J04.webp",
+        "J04_01.webp"
+      ]
+    ]
+  },
+  "coverLanguages": {
+    "category/lighting": {
+      "RU": "/marina-berdysheva-portfolio-mirror/uploads/lighting/ru/01.webp",
+      "EN": "/marina-berdysheva-portfolio-mirror/uploads/lighting/LE01.webp.webp"
+    }
+  }
+}

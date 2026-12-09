@@ -1,0 +1,20 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Проверка связи формы</title><style>body{font:16px system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 18px;color:#222}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f3f3;padding:16px;border-radius:8px}button{font:inherit;padding:10px 16px}a{color:#333}</style></head><body><h1>Проверка связи формы</h1><p>Проверка только читает технический статус. Не отправляет заявки, письма или уведомления. Личные данные из формы не отображаются.</p><pre id="out">Проверка…</pre><button id="copy">Скопировать результат</button><script>
+const config={"endpoint":"https://script.google.com/macros/s/AKfycbxO2oh_wrzralDat6wYHMjpQnhGANFAxVwN1aPQUBKt9D73p5T-EqkrZ43dz-nxV5vs/exec","version":"a8bb622f4a58d986","mode":"inline"};
+const out=document.getElementById('out'),lines=[];
+function log(s){lines.push(s);out.textContent=lines.join('\n');}
+log('Сборка: '+config.version);log('Режим: '+config.mode);
+let last=null;try{last=JSON.parse(sessionStorage.getItem('portfolio.mirror.receipt.trace.v1')||'null')}catch(_){}
+if(last&&Array.isArray(last.trace)){log('Последняя отправка:');for(const t of last.trace)log(t.ms+' ms: '+t.event);}else log('Нет журнала последней отправки в этой вкладке.');
+if(!config.endpoint){log('Адрес обработчика не настроен.');}else{
+ const nonce=last&&/^[0-9a-f-]{36}$/i.test(last.nonce)?last.nonce:crypto.randomUUID();
+ const name='portfolioReceipt_'+nonce.replace(/-/g,'')+'_99';
+ const url=config.endpoint+'?receipt='+encodeURIComponent(nonce)+'&callback='+name;
+ log(last?'Проверка статуса последней заявки:':'Проверка доступности обработчика (pending — норма для теста без заявки):');
+ let received=false;
+ window[name]=m=>{received=true;log('JSONP: '+(m&&m.nonce===nonce?m.status:'неверный ответ'));};
+ const el=document.createElement('script');el.async=true;el.referrerPolicy='no-referrer';el.src=url;el.onerror=()=>log('JSONP: ошибка загрузки');el.onload=()=>{if(!received)log('JSONP: загружено, но callback не вызван');};document.head.append(el);
+ fetch(url,{mode:'cors',credentials:'omit',cache:'no-store',redirect:'follow',referrerPolicy:'no-referrer'}).then(async r=>{const text=(await r.text()).trim();const prefix=name+'(';if(text.startsWith(prefix)&&text.endsWith(');')){const m=JSON.parse(text.slice(prefix.length,-2));log('HTTPS GET: '+m.status+' (HTTP '+r.status+')');}else log('HTTPS GET: неожиданный формат (HTTP '+r.status+')');}).catch(()=>log('HTTPS GET: недоступен / CORS'));
+ setTimeout(()=>{if(!received)log('JSONP: нет ответа за 12 секунд');},12000);
+}
+document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(out.textContent);document.getElementById('copy').textContent='Скопировано'}catch(_){const r=document.createRange();r.selectNodeContents(out);getSelection().removeAllRanges();getSelection().addRange(r);}};
+</script></body></html>

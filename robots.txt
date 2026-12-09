@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /editor.html
+Disallow: /api/
+Sitemap: https://berdysheva.com/sitemap.xml
