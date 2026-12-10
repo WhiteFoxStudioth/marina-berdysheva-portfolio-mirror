@@ -107,7 +107,7 @@ function mirrorDraft(form){
   const services = [];
   const slugs = {"lighting":"lighting-retouching","kids-dress":"kidswear-retouching","underwear":"lingerie-retouching","shoes-bags":"shoes-bags-retouching","wear":"fashion-retouching","jewelry":"jewelry-retouching","beauty":"cosmetics-retouching","electronics":"electronics-retouching"};
   const pageLanguage = document.body.dataset.language || 'EN';
-  const categoryPath = (id,language=pageLanguage)=>"/marina-berdysheva-portfolio-mirror"+(language==='RU'?'/ru/':slugs[id]?'/':'/en/')+(slugs[id]?slugs[id]+'/':'');
+  const categoryPath = (id,language=pageLanguage)=>""+(language==='RU'?'/ru/':slugs[id]?'/':'/en/')+(slugs[id]?slugs[id]+'/':'');
   const legacy = location.hash.match(/^#category\/([a-z-]+)$/);
   if(legacy && names.includes(legacy[1])){location.replace(categoryPath(legacy[1]));return;}
   const media = {
@@ -209,7 +209,7 @@ function mirrorDraft(form){
   const $$ = selector => [...document.querySelectorAll(selector)];
   // User-editable data lives in public/content/site.json.
   let editedContent=window.__PORTFOLIO_CONTENT__ || null;
-  if(!editedContent){try{const r=await fetch("/marina-berdysheva-portfolio-mirror/content/site.json",{cache:'no-store'});if(r.ok)editedContent=await r.json()}catch(_e){console.warn('Editable content not loaded; using preview fallbacks')}}
+  if(!editedContent){try{const r=await fetch("/content/site.json",{cache:'no-store'});if(r.ok)editedContent=await r.json()}catch(_e){console.warn('Editable content not loaded; using preview fallbacks')}}
   // New category labels also work when site.json cannot be loaded.
   const categoryFallback = {"RU":{"cat_kids-dress":"Детская одежда","cat_kids-dress_desc":"Платья, комплекты и детали детской одежды","cat_underwear":"Нижнее бельё","cat_underwear_desc":"Фактура тканей, посадка и аккуратная ретушь","cat_shoes-bags":"Обувь и сумки","cat_shoes-bags_desc":"Кожа, фурнитура, материалы и форма","cat_wear":"Одежда","cat_wear_desc":"Одежда, ткани, силуэт и каталожная ретушь"},"EN":{"cat_kids-dress":"Kidswear","cat_kids-dress_desc":"Children’s clothing, dresses and fine details","cat_underwear":"Underwear & Lingerie","cat_underwear_desc":"Fabric texture, fit and refined finishing","cat_shoes-bags":"Shoes & Bags","cat_shoes-bags_desc":"Leather, hardware, materials and shape","cat_wear":"Clothing","cat_wear_desc":"Garments, textiles, silhouette and retouching"},"TH":{"cat_kids-dress":"เสื้อผ้าเด็ก","cat_kids-dress_desc":"ชุดเด็ก เดรสและรายละเอียดของเนื้อผ้า","cat_underwear":"ชุดชั้นใน","cat_underwear_desc":"เนื้อผ้า รูปทรงและการรีทัชอย่างประณีต","cat_shoes-bags":"รองเท้าและกระเป๋า","cat_shoes-bags_desc":"หนัง อะไหล่ วัสดุและรูปทรง","cat_wear":"เสื้อผ้า","cat_wear_desc":"เสื้อผ้า เนื้อผ้า รูปทรงและการรีทัช"}};
   for(const code of ['RU','EN','TH']) Object.assign(I18N[code], categoryFallback[code]);
