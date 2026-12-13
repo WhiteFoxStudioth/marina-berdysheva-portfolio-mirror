@@ -271,7 +271,7 @@ html[lang=th] .hero--slideshow .hero__title{font-family:'Noto Sans Thai',sans-se
 .category-list--masonry [data-category="electronics"] .category-card__image{object-position:50% 78%}
 .category-list--masonry [data-category="kids-dress"] .category-card__image{object-position:50% 35%}
 .category-list--masonry [data-category="jewelry"] .category-card__image{object-position:50% 40%}
-.category-list--masonry [data-category="shoes-bags"] .category-card__image{object-fit:contain;background:#fff}
+.category-list--masonry [data-category="shoes-bags"] .category-card__image{object-fit:cover;object-position:50% 50%}
 .category-list--masonry .category-card::after{background:linear-gradient(0deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.46) 22%,rgba(0,0,0,.08) 55%,transparent 75%)}
 .category-list--masonry .category-card__content{
   inset:auto clamp(16px,2vw,29px) clamp(16px,2vw,28px);
@@ -767,3 +767,6 @@ html[lang="ru"] .category-card[data-localized-cover] .category-card__image--ru {
 .portfolio-inquiry a{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-size:13px;letter-spacing:.035em;color:var(--accent);text-decoration:none}
 .portfolio-inquiry a>span:first-child{border-bottom:1px solid currentColor;padding-bottom:2px}
 .portfolio-inquiry a:hover{color:var(--accent-hover)}
+
+/* Keep gallery header actions clear of the fixed 60px messenger rail. */
+@media(min-width:901px){.gallery-head{padding-right:max(var(--pad),84px)}.gallery-actions{flex-shrink:0;max-width:45%}.gallery-actions .category-contact,.gallery-actions .gallery-head__back{max-width:100%;white-space:normal;text-align:right}}
