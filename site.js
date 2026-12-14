@@ -210,6 +210,19 @@ function mirrorDraft(form){
   // User-editable data lives in public/content/site.json.
   let editedContent=window.__PORTFOLIO_CONTENT__ || null;
   if(!editedContent){try{const r=await fetch("/content/site.json",{cache:'no-store'});if(r.ok)editedContent=await r.json()}catch(_e){console.warn('Editable content not loaded; using preview fallbacks')}}
+  // Responsive previews generated at build time. Original paths remain in data-photo.
+  const scriptUrl=new URL(document.querySelector('script[src*="/site.js"]')?.src||'/site.js',location.href);
+  const siteBase=scriptUrl.pathname.slice(0,scriptUrl.pathname.lastIndexOf('/'));
+  let mediaManifest={};
+  try{const response=await fetch(new URL('content/media.json',scriptUrl));if(response.ok)mediaManifest=await response.json();}catch(_){}
+  const originalKey=src=>{try{const p=decodeURIComponent(new URL(src,location.href).pathname),i=p.indexOf('/uploads/');return i<0?'':p.slice(i);}catch(_){return '';}};
+  function responsiveImage(img,src,sizes){
+    if(!src)return;
+    const m=mediaManifest[originalKey(src)];
+    if(m&&m.variants?.length){img.width=m.width;img.height=m.height;img.sizes=sizes;img.srcset=m.variants.map(v=>siteBase+v.src+' '+v.width+'w').join(', ');img.src=siteBase+m.variants.at(-1).src;}
+    else{img.removeAttribute('srcset');img.removeAttribute('sizes');img.src=src;}
+  }
+  const imageSizes=id=>id==='lighting'?'(max-width: 760px) 94vw, 90vw':id==='jewelry'?'(max-width: 599px) 94vw, 48vw':'(max-width: 599px) 94vw, (max-width: 1023px) 48vw, 48vw';
   // New category labels also work when site.json cannot be loaded.
   const categoryFallback = {"RU":{"cat_kids-dress":"Детская одежда","cat_kids-dress_desc":"Платья, комплекты и детали детской одежды","cat_underwear":"Нижнее бельё","cat_underwear_desc":"Фактура тканей, посадка и аккуратная ретушь","cat_shoes-bags":"Обувь и сумки","cat_shoes-bags_desc":"Кожа, фурнитура, материалы и форма","cat_wear":"Одежда","cat_wear_desc":"Одежда, ткани, силуэт и каталожная ретушь"},"EN":{"cat_kids-dress":"Kidswear","cat_kids-dress_desc":"Children’s clothing, dresses and fine details","cat_underwear":"Underwear & Lingerie","cat_underwear_desc":"Fabric texture, fit and refined finishing","cat_shoes-bags":"Shoes & Bags","cat_shoes-bags_desc":"Leather, hardware, materials and shape","cat_wear":"Clothing","cat_wear_desc":"Garments, textiles, silhouette and retouching"},"TH":{"cat_kids-dress":"เสื้อผ้าเด็ก","cat_kids-dress_desc":"ชุดเด็ก เดรสและรายละเอียดของเนื้อผ้า","cat_underwear":"ชุดชั้นใน","cat_underwear_desc":"เนื้อผ้า รูปทรงและการรีทัชอย่างประณีต","cat_shoes-bags":"รองเท้าและกระเป๋า","cat_shoes-bags_desc":"หนัง อะไหล่ วัสดุและรูปทรง","cat_wear":"เสื้อผ้า","cat_wear_desc":"เสื้อผ้า เนื้อผ้า รูปทรงและการรีทัช"}};
   for(const code of ['RU','EN','TH']) Object.assign(I18N[code], categoryFallback[code]);
@@ -242,7 +255,9 @@ function mirrorDraft(form){
   function scheduleHero(){
     clearTimeout(heroTimer);heroTimer=null;
     if(heroSlides.length<2||heroPaused||document.hidden||!heroVisible)return;
+    const next=(heroIndex+1)%heroSlides.length;const nextImage=heroSlides[next].querySelector('img');
     heroTimer=setTimeout(()=>{
+      if(nextImage.dataset.heroSrc&&!nextImage.getAttribute('src')){heroPending=next;nextImage.loading='eager';responsiveImage(nextImage,nextImage.dataset.heroSrc,'100vw');return;}
       for(let step=1;step<heroSlides.length;step++){
         const n=(heroIndex+step)%heroSlides.length;
         const image=heroSlides[n].querySelector('img');
@@ -254,7 +269,8 @@ function mirrorDraft(form){
   function showHero(index){
     if(!heroSlides[index])return;
     const image=heroSlides[index].querySelector('img');
-    if(!image.complete){heroPending=index;scheduleHero();return;}
+    if(image.dataset.heroSrc&&!image.getAttribute('src')){heroPending=index;image.loading='eager';responsiveImage(image,image.dataset.heroSrc,'100vw');return;}
+    if(!image.complete){heroPending=index;return;}
     if(!image.naturalWidth){heroPending=null;scheduleHero();return;}
     heroPending=null;
     if(index!==heroIndex){
@@ -284,7 +300,7 @@ function mirrorDraft(form){
         if(heroPending===i||!heroSlides[heroIndex].querySelector('img').naturalWidth)showHero(i);
       });
       image.addEventListener('error',()=>{
-        if(heroPending===i)heroPending=null;
+        if(heroPending===i){heroPending=null;scheduleHero();}
         if(i===heroIndex){
           const good=heroSlides.findIndex(s=>{const im=s.querySelector('img');return im.complete&&im.naturalWidth;});
           if(good>=0)showHero(good);
@@ -312,7 +328,7 @@ function mirrorDraft(form){
       const [type,id]=key.split('/');
       if(type!=='category'&&type!=='service')continue;
       const el=document.querySelector(type==='category'?`[data-category="${id}"] img`:`[data-service="${id}"] img`);
-      if(el && !el.closest('[data-localized-cover]') && el.getAttribute('src')!==url){el.style.visibility='';el.src=url;}
+      if(el && !el.closest('[data-localized-cover]')){el.style.visibility='';responsiveImage(el,url,'(max-width: 760px) 94vw, 50vw');}
     }
   }
   // The build controls the public language selector; all translation dictionaries remain available.
@@ -350,10 +366,27 @@ function mirrorDraft(form){
   const header = $('#site-header'), home = $('#home-view'), gallery = $('#gallery-view');
   // The same gallery component supports product categories and creative services.
   const currentView = () => {const id=document.body.dataset.category;return names.includes(id)?{type:'category',id}:null;};
+  // Coarse attribution only, never raw referrer URLs or personal identifiers.
+  const channels=['direct','organic_search','linkedin','behance','instagram','facebook','email','whatsapp','telegram','paid_search','marketplace','referral','other'];
+  function attribution(){
+    const q=new URLSearchParams(location.search),source=(q.get('utm_source')||'').toLowerCase(),medium=(q.get('utm_medium')||'').toLowerCase();
+    let host='';try{host=new URL(document.referrer).hostname.toLowerCase();}catch(_){}
+    let channel='direct';
+    if(source||medium){if(['cpc','ppc','paid_search'].includes(medium))channel='paid_search';else if(['google','bing','duckduckgo'].includes(source))channel='organic_search';else if(channels.includes(source)&&source!=='direct')channel=source;else if(medium==='email')channel='email';else channel='other';}
+    else if(host&&!['berdysheva.com','marina.berdysheva.com',location.hostname].includes(host)){if(/(^|\.)(google\.[a-z.]+|bing\.com|duckduckgo\.com)$/.test(host))channel='organic_search';else if(/(^|\.)linkedin\.com$/.test(host))channel='linkedin';else if(/(^|\.)behance\.net$/.test(host))channel='behance';else if(/(^|\.)instagram\.com$/.test(host))channel='instagram';else channel='referral';}
+    // Keep cross-page attribution only with optional analytics consent.
+    try{if(window.portfolioAnalytics?.isAllowed()){const previous=sessionStorage.getItem('portfolio.channel');if(channel==='direct'&&channels.includes(previous))channel=previous;sessionStorage.setItem('portfolio.channel',channel);}else sessionStorage.removeItem('portfolio.channel');}catch(_){}
+    return channel;
+  }
+  let acquisitionChannel=attribution(),pageEventSent=false;
+  window.addEventListener('portfolio:analytics-consent',()=>{acquisitionChannel=attribution();if(window.portfolioAnalytics?.isAllowed())track('page_view');});
   function track(event,detail=''){
     return; // No Cloudflare Analytics endpoint on GitHub Pages.
+    if(!window.portfolioAnalytics?.isAllowed())return;
+    if(event==='page_view'){if(pageEventSent)return;pageEventSent=true;}
     const category=currentView()?.id||'home';
-    const payload=JSON.stringify({event,category,language:lang,detail});
+    const payload=JSON.stringify({event,category,language:lang,detail,channel:acquisitionChannel});
+    window.portfolioAnalytics?.track(event,{category,language:lang,detail,channel:acquisitionChannel});
     try{if(navigator.sendBeacon && navigator.sendBeacon('/api/analytics',new Blob([payload],{type:'application/json'})))return;fetch('/api/analytics',{method:'POST',headers:{'Content-Type':'application/json'},body:payload,keepalive:true}).catch(()=>{});}catch(_){}
   }
   const galleryTypes = ['wide','regular','regular','tall','text-tile','wide','regular','regular','wide','regular','tall','regular'];
@@ -368,7 +401,7 @@ function mirrorDraft(form){
     const title=tr(isService?'service_'+id:'cat_'+id);
     const sub=tr(isService?'service_'+id+'_desc':'cat_'+id+'_desc');
     const list=isService?serviceMedia[id]:media[id];
-    $('#gallery-title').textContent=title;
+    $('#gallery-title').textContent=!isService&&lang==='EN'?title+' Retouching':title;
     $('#gallery-kicker').textContent=tr(isService?'serviceKicker':'galleryKicker');
     $('#gallery-desc').textContent=isService?sub+'. '+tr('serviceGalleryDesc'):tr('detail_'+id);
     const tags=$('#gallery-tags');
@@ -423,7 +456,7 @@ function mirrorDraft(form){
     if(Array.isArray(custom) && custom.length){
       for(const [i,entry] of custom.entries()){
         const btn=$(`#gallery-grid [data-edit-index="${i}"]`);
-        if(btn){const img=btn.querySelector('img');img.src=entry.src;img.alt=entry.alt?.[lang]||entry.alt?.EN||entry.alt?.RU||title;if(entry.width>0&&entry.height>0){img.width=entry.width;img.height=entry.height;}btn.dataset.photo=entry.src;}
+        if(btn){const img=btn.querySelector('img');img.alt=entry.alt?.[lang]||entry.alt?.EN||entry.alt?.RU||title;img.decoding='async';if(entry.width>0&&entry.height>0){img.width=entry.width;img.height=entry.height;}responsiveImage(img,entry.src,imageSizes(id));btn.setAttribute('aria-label',tr('galleryOpen')+' — '+img.alt);btn.dataset.photo=entry.src;}
         const tile=$(`#gallery-grid [data-text-index="${i}"]`);
         if(tile){const t=document.createElement('span');t.textContent=entry.text?.[lang]||entry.text?.RU||'';tile.append(t);}
         const video=$(`#gallery-grid [data-video-index="${i}"]`);
@@ -536,7 +569,7 @@ function mirrorDraft(form){
   const lb=$('#lightbox'), lbImage=$('#lightbox-img');
   async function openLightbox(imgId) {
     if(lb.hidden)previousFocus=document.activeElement;
-    photos=$('#gallery-grid [data-photo]');activePhoto=photos.findIndex(el=>el.dataset.photo===imgId);
+    photos=$$('#gallery-grid [data-photo]');activePhoto=photos.findIndex(el=>el.dataset.photo===imgId);
     resetZoom();
     $('#lightbox-prev').disabled=activePhoto<=0;$('#lightbox-next').disabled=activePhoto<0||activePhoto>=photos.length-1;
     $('#lightbox-caption').textContent=(activePhoto+1)+' / '+photos.length;
@@ -552,7 +585,7 @@ function mirrorDraft(form){
         if(err<15){lb.style.background=`rgb(${mean.map(v=>Math.round(v)).join(',')})`;$('#lightbox-caption').style.background='#0009'}
       }catch(_e){/* external image CORS may block sampling; use neutral background */}
     };
-    $('#lightbox-close').focus();document.body.style.overflow='hidden';
+    lbImage.alt=photos[activePhoto]?.querySelector('img')?.alt||tr('galleryOpen');$('#lightbox-close').focus();document.body.style.overflow='hidden';
   }
   function resetZoom(){stage.classList.remove('is-zoomed');stage.scrollTop=stage.scrollLeft=0;$('#lightbox-zoom').setAttribute('aria-pressed','false');$('#lightbox-zoom').textContent='+';}
   function closeLightbox(){lb.hidden=true;document.body.classList.remove('viewer-open');document.body.style.overflow='';lbImage.removeAttribute('src');resetZoom();previousFocus?.focus?.({preventScroll:true});}

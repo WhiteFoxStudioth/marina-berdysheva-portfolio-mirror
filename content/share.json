@@ -1,0 +1,128 @@
+{
+  "EN/home": {
+    "src": "/social/home-en-7fb8b97f9f40f98c.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/hero/main_02.webp",
+    "bytes": 116591
+  },
+  "EN/lighting": {
+    "src": "/social/lighting-en-0657765f11fa3d45.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/lighting/LE01.webp.webp",
+    "bytes": 85919
+  },
+  "EN/kids-dress": {
+    "src": "/social/kids-dress-en-39ffb9cd34a16782.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/kids-dress/KD01.webp",
+    "bytes": 40883
+  },
+  "EN/underwear": {
+    "src": "/social/underwear-en-72e9996563365537.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/underwear/U04.webp",
+    "bytes": 34471
+  },
+  "EN/shoes-bags": {
+    "src": "/social/shoes-bags-en-17993edebd3d4835.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/shoes-bags/SB01_01.webp",
+    "bytes": 50754
+  },
+  "EN/wear": {
+    "src": "/social/wear-en-1d1392f3e0abb67e.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/wear/W13_01.webp",
+    "bytes": 37331
+  },
+  "EN/jewelry": {
+    "src": "/social/jewelry-en-5ab121448b9a4b22.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/jewelry/J01_01.webp",
+    "bytes": 40649
+  },
+  "EN/beauty": {
+    "src": "/social/beauty-en-38b36997e8675aae.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/cosmetics/C04_01.webp",
+    "bytes": 78054
+  },
+  "EN/electronics": {
+    "src": "/social/electronics-en-def1a10c0432f2ea.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/household-appliances/HA01_01.webp",
+    "bytes": 68009
+  },
+  "RU/home": {
+    "src": "/social/home-ru-7fb8b97f9f40f98c.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/hero/main_02.webp",
+    "bytes": 116591
+  },
+  "RU/lighting": {
+    "src": "/social/lighting-ru-08ebb10f716d2369.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/lighting/ru/01.webp",
+    "bytes": 89457
+  },
+  "RU/kids-dress": {
+    "src": "/social/kids-dress-ru-39ffb9cd34a16782.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/kids-dress/KD01.webp",
+    "bytes": 40883
+  },
+  "RU/underwear": {
+    "src": "/social/underwear-ru-72e9996563365537.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/underwear/U04.webp",
+    "bytes": 34471
+  },
+  "RU/shoes-bags": {
+    "src": "/social/shoes-bags-ru-17993edebd3d4835.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/shoes-bags/SB01_01.webp",
+    "bytes": 50754
+  },
+  "RU/wear": {
+    "src": "/social/wear-ru-1d1392f3e0abb67e.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/wear/W13_01.webp",
+    "bytes": 37331
+  },
+  "RU/jewelry": {
+    "src": "/social/jewelry-ru-5ab121448b9a4b22.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/jewelry/J01_01.webp",
+    "bytes": 40649
+  },
+  "RU/beauty": {
+    "src": "/social/beauty-ru-38b36997e8675aae.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/cosmetics/C04_01.webp",
+    "bytes": 78054
+  },
+  "RU/electronics": {
+    "src": "/social/electronics-ru-def1a10c0432f2ea.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/household-appliances/HA01_01.webp",
+    "bytes": 68009
+  }
+}

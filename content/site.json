@@ -154,7 +154,18 @@
       "processStep3Text": "Ретушь, согласованность серии и соблюдение требований.",
       "processStep4": "Сдача проекта",
       "processStep4Text": "Личная проверка качества и передача готовых файлов.",
-      "portfolioInquiry": "Обсудить ваш проект"
+      "portfolioInquiry": "Обсудить ваш проект",
+      "privacyTitle": "Конфиденциальность и данные заявки",
+      "privacyText": "Данные компании (если указаны), email и описание проекта используются для ответа и ведения заявки. Для доставки и хранения запросов используются сервисы Cloudflare и Google; для обратной связи — электронная почта и при необходимости уведомления. Необязательная аналитика не включает email и текст заявки. Не отправляйте конфиденциальные материалы или чувствительные персональные данные через форму. Для вопросов о данных, их исправления или удаления напишите на email.",
+      "noscriptContact": "JavaScript недоступен. Свяжитесь со мной по электронной почте или через мессенджеры выше.",
+      "galleryOpen": "Открыть изображение",
+      "gaTitle": "Настройки cookies",
+      "gaPrompt": "Необязательные аналитические cookies помогают понять, как посетители используют портфолио.",
+      "gaAccept": "Принять",
+      "gaDecline": "Отклонить",
+      "gaSettings": "Настройки cookies",
+      "gaPrivacy": "Необязательные cookies Google Analytics и собственные события аналитики включаются только с вашего согласия. Они помогают оценивать посещения, источники переходов, приблизительную страну и город (Google Analytics) и взаимодействия с сайтом. Согласие можно отозвать здесь в любое время. Базовые серверные журналы и журналы безопасности могут обрабатываться отдельно. При отправке заявки к ней могут добавляться приблизительные страна и город, доступный источник перехода, категория и язык. IP-адрес в таблице заявок не сохраняется. Геолокация может быть неточной, например при VPN.",
+      "gaPrivacyLink": "Конфиденциальность"
     },
     "EN": {
       "menu": "MENU",
@@ -163,7 +174,7 @@
       "contacts": "CONTACT",
       "heroTop": "PRECISION / TEXTURE / LIGHT",
       "heroTitle": "The art of detail.",
-      "heroSub": "HIGH-END PRODUCT RETOUCHING FOR BRANDS AND MANUFACTURERS",
+      "heroSub": "HIGH-END PRODUCT RETOUCHING FOR E-COMMERCE, BRANDS & MANUFACTURERS",
       "statsKicker": "EXPERIENCE & RESULTS",
       "statsTitle": "Precision built over time",
       "statYears": "years in photography & retouching",
@@ -171,7 +182,7 @@
       "comingData": "to be confirmed",
       "portfolioKicker": "SELECTED CATEGORIES",
       "portfolioTitle": "Portfolio",
-      "portfolioDesc": "Different objects, the same care for textures, lighting and detail.",
+      "portfolioDesc": "Commercial product photo retouching for online stores, marketplaces, product catalogs, brand websites and advertising campaigns.",
       "viewWork": "VIEW PORTFOLIO ",
       "cat_lighting": "Lighting & Chandeliers",
       "cat_fashion": "Fashion & Accessories",
@@ -207,10 +218,10 @@
       "service_layout_desc": "Albums, mugs, calendars & print",
       "contactKicker": "GET IN TOUCH",
       "contactTitle": "Tell me about<br>your project.",
-      "contactDesc": "Tell me a little about your project. We can find the right approach together.",
+      "contactDesc": "Tell me about your products, image volume, intended use and deadline. We can agree on the right retouching approach for your project.",
       "contactNote": "Your contact details will be used to reply to your inquiry.",
       "formTask": "About the project",
-      "formTaskPh": "Tell me a little about your project...",
+      "formTaskPh": "Products, approximate image count, intended use, deadline, and a link to sample images (optional).",
       "formHint": "* Email and project details are required.",
       "formSend": "SEND MESSAGE",
       "formCopy": "COPY MESSAGE",
@@ -223,7 +234,7 @@
       "trustTwoTitle": "Direct personal communication",
       "trustTwoText": "You work with me directly. I remain responsible for decisions, feedback and final delivery.",
       "trustThreeTitle": "Consistency across collections",
-      "trustThreeText": "A strong catalogue depends on coherent color, backgrounds, materials and finish — across every image.",
+      "trustThreeText": "A strong catalog depends on coherent color, backgrounds, materials and finish — across every image.",
       "trustFourTitle": "Flexible project capacity",
       "trustFourText": "From one demanding hero image to a large product series, the workflow adapts to your project.",
       "footerKicker": "HAVE A RETOUCHING PROJECT?",
@@ -231,7 +242,7 @@
       "footerCta": "DISCUSS YOUR PROJECT",
       "footerPersonLabel": "INDEPENDENT RETOUCHING",
       "footerFullName": "Marina Berdysheva",
-      "footerRole": "High-end product retouching for brands and manufacturers worldwide",
+      "footerRole": "Commercial product retouching for e-commerce, brands and manufacturers worldwide",
       "footerPhoneLabel": "PHONE",
       "footerRuPhone": "RUSSIA · PERSONAL",
       "footerThaiPhone": "THAILAND · NUMBER PENDING",
@@ -263,8 +274,8 @@
       "cat_underwear_desc": "Fabric texture, fit and refined finishing",
       "cat_shoes-bags": "Shoes & Bags",
       "cat_shoes-bags_desc": "Leather, hardware, materials and shape",
-      "cat_wear": "Clothing",
-      "cat_wear_desc": "Garments, textiles, silhouette and retouching",
+      "cat_wear": "Apparel",
+      "cat_wear_desc": "Garments, fabric texture and consistent catalog imagery",
       "heroPause": "Pause",
       "heroPlay": "Play",
       "heroSlide": "Slide",
@@ -275,8 +286,8 @@
       "statQuality": "Personal quality control",
       "profileKicker": "ABOUT ME",
       "profileName": "Marina Berdysheva",
-      "profileRole": "Commercial product retoucher",
-      "profileIntro": "I am a professional retoucher with over 20 years of experience in photography and retouching. I work with brands, manufacturers and production teams on commercial images — from catalogue series to advertising and interior photography.",
+      "profileRole": "High-end commercial product retoucher",
+      "profileIntro": "I am a professional retoucher with over 20 years of experience in photography and retouching. I work with brands, manufacturers, e-commerce teams and photography studios on product images for online stores, marketplaces, catalogs, websites and advertising.",
       "profileSpecialty": "My particular area of expertise is lighting and chandeliers. For around eight years I have worked with complex glass, crystal, metal, reflections and light, adapting to evolving technical specifications and visual standards.",
       "profileWorkflow": "I handle retouching and final quality control personally. When a project requires greater production capacity, my assistants help with clipping and other preparatory tasks. Every delivered image passes through my review.",
       "profilePortrait": "Portrait",
@@ -286,20 +297,20 @@
       "footerContactLink": "CONTACT ME ↗",
       "heroContact": "DISCUSS A PROJECT",
       "galleryMidTitle": "Working on a new collection?",
-      "galleryMidText": "From a single campaign image to an entire catalogue.",
+      "galleryMidText": "From a single campaign image to an entire catalog.",
       "galleryExplore": "Explore other categories",
       "galleryPrevious": "Previous image",
       "galleryNext": "Next image",
       "galleryZoom": "Zoom",
       "contactDirect": "Or contact me directly",
-      "detail_lighting": "Specialized retouching of crystal, glass and metal: complex masking, controlled reflections, realistic glow and consistent catalogue collections.",
-      "detail_kids-dress": "Careful garment retouching with attention to fabric, decorative details, natural shape and consistent colour across collections.",
-      "detail_underwear": "Refined retouching of delicate fabrics, lace, seams and fit, preserving texture and natural silhouettes.",
-      "detail_shoes-bags": "Product retouching for leather, stitching, hardware and structured silhouettes, with accurate colour and consistent finishing.",
-      "detail_wear": "Commercial garment retouching focused on fabric texture, silhouette, folds, colour accuracy and consistency across catalogue series.",
-      "detail_jewelry": "Detailed retouching of polished metals, gemstones and fine structures, with controlled highlights and preservation of material character.",
-      "detail_beauty": "Product retouching for cosmetics and packaging, with clean reflections, subtle gradients, accurate colour and legible details.",
-      "detail_electronics": "Precision retouching of appliances and electronics, preserving geometry, surface texture, metal, plastic and controlled reflections.",
+      "detail_lighting": "High-end lighting and chandelier photo retouching for manufacturers, e-commerce stores and product catalogs. Crystal, glass, metal, complex masking, controlled reflections and realistic glow.",
+      "detail_kids-dress": "Kidswear product photo retouching for e-commerce, marketplace listings and apparel catalogs. Fabric texture, decorative details, natural shape and consistent color.",
+      "detail_underwear": "Lingerie and underwear photo retouching for online stores and product catalogs. Delicate fabrics, lace, seams, fit and natural silhouettes.",
+      "detail_shoes-bags": "Footwear and bag photo retouching for e-commerce, marketplaces and brand websites. Leather, stitching, hardware, structured shapes and accurate color.",
+      "detail_wear": "Commercial apparel photo retouching for e-commerce, marketplaces, brand websites and high-volume catalogs. Fabric texture, silhouette, folds and consistent color.",
+      "detail_jewelry": "High-end jewelry photo retouching for online stores, product catalogs and brand websites. Polished metals, gemstones, fine details and controlled highlights.",
+      "detail_beauty": "Cosmetics and beauty product photo retouching for e-commerce, marketplace listings and brand campaigns. Packaging, clean reflections, gradients, accurate color and legible details.",
+      "detail_electronics": "Electronics and appliance product photo retouching for online stores, marketplaces and manufacturer catalogs. Accurate geometry, surface texture, metal, plastic and reflections.",
       "processTitle": "How we work",
       "processKicker": "FROM BRIEF TO DELIVERY",
       "processStep1": "Brief",
@@ -310,7 +321,30 @@
       "processStep3Text": "Retouching, consistency across the series and adherence to project requirements.",
       "processStep4": "Delivery",
       "processStep4Text": "Personal quality control and delivery of the finished files.",
-      "portfolioInquiry": "Discuss your project"
+      "portfolioInquiry": "Discuss your project",
+      "servicesKicker": "COMMERCIAL IMAGE POST-PRODUCTION",
+      "servicesTitle": "Product retouching for your sales channels",
+      "servicesIntro": "Consistent, accurate product photography across your online store, marketplace listings, printed and digital catalogs, and brand website.",
+      "servicesOne": "E-commerce & online stores",
+      "servicesOneText": "Clean product presentation, consistent backgrounds, accurate color and readable product details across product pages.",
+      "servicesTwo": "Marketplace listings",
+      "servicesTwoText": "Image preparation and retouching tailored to the specifications supplied for each sales platform, without changing the product's actual appearance.",
+      "servicesThree": "Product catalogs & websites",
+      "servicesThreeText": "Repeatable visual standards for collections, large product series, manufacturer websites and digital or print catalogs.",
+      "servicesFour": "Campaigns & hero imagery",
+      "servicesFourText": "Detailed finishing, controlled reflections, material texture and light for advertising and premium product presentation.",
+      "servicesCTA": "Discuss your retouching requirements",
+      "privacyTitle": "Privacy & inquiry data",
+      "privacyText": "When you contact me, I use your company name (if provided), email and project details to respond and manage the inquiry. The form uses Cloudflare and Google services to deliver and store requests; email and optional notifications support follow-up. Optional website analytics do not include your message content or email address. Please do not include confidential files or sensitive personal information in the form. You can contact me by email to ask about your information or request correction or deletion.",
+      "noscriptContact": "JavaScript is unavailable. Please contact me using the email or messaging links above.",
+      "galleryOpen": "Open image",
+      "gaTitle": "Cookie preferences",
+      "gaPrompt": "Optional analytics cookies help me understand how visitors use this portfolio.",
+      "gaAccept": "Accept",
+      "gaDecline": "Decline",
+      "gaSettings": "Cookie preferences",
+      "gaPrivacy": "Optional Google Analytics cookies and first-party usage events are enabled only with your consent. They measure visits, traffic sources, approximate country and city (Google Analytics), and interactions. You may withdraw consent at any time here. Basic server and security logs may be processed separately. When you submit an inquiry, approximate country and city, the available referral channel, category and language may be added to help understand its origin. The IP address itself is not stored in the inquiry table. Location may be inaccurate, for example with a VPN.",
+      "gaPrivacyLink": "Privacy"
     },
     "TH": {
       "menu": "เมนู",
@@ -462,7 +496,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE01",
-          "EN": "Lighting & Chandeliers — LE01",
+          "EN": "Lighting and chandelier retouching portfolio — image 1",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE01"
         },
         "featured": true
@@ -474,7 +508,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE02",
-          "EN": "Lighting & Chandeliers — LE02",
+          "EN": "Lighting and chandelier retouching portfolio — image 2",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE02"
         },
         "featured": false
@@ -486,7 +520,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE03",
-          "EN": "Lighting & Chandeliers — LE03",
+          "EN": "Lighting and chandelier retouching portfolio — image 3",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE03"
         },
         "featured": false
@@ -498,7 +532,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE04",
-          "EN": "Lighting & Chandeliers — LE04",
+          "EN": "Lighting and chandelier retouching portfolio — image 4",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE04"
         },
         "featured": false
@@ -510,7 +544,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE05",
-          "EN": "Lighting & Chandeliers — LE05",
+          "EN": "Lighting and chandelier retouching portfolio — image 5",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE05"
         },
         "featured": false
@@ -522,7 +556,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE06",
-          "EN": "Lighting & Chandeliers — LE06",
+          "EN": "Lighting and chandelier retouching portfolio — image 6",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE06"
         },
         "featured": false
@@ -534,7 +568,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE07",
-          "EN": "Lighting & Chandeliers — LE07",
+          "EN": "Lighting and chandelier retouching portfolio — image 7",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE07"
         },
         "featured": false
@@ -546,7 +580,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE08",
-          "EN": "Lighting & Chandeliers — LE08",
+          "EN": "Lighting and chandelier retouching portfolio — image 8",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE08"
         },
         "featured": false
@@ -558,7 +592,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE09",
-          "EN": "Lighting & Chandeliers — LE09",
+          "EN": "Lighting and chandelier retouching portfolio — image 9",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE09"
         },
         "featured": false
@@ -570,7 +604,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE10",
-          "EN": "Lighting & Chandeliers — LE10",
+          "EN": "Lighting and chandelier retouching portfolio — image 10",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE10"
         },
         "featured": false
@@ -582,7 +616,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE11",
-          "EN": "Lighting & Chandeliers — LE11",
+          "EN": "Lighting and chandelier retouching portfolio — image 11",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE11"
         },
         "featured": false
@@ -594,7 +628,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE12",
-          "EN": "Lighting & Chandeliers — LE12",
+          "EN": "Lighting and chandelier retouching portfolio — image 12",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE12"
         },
         "featured": false
@@ -606,7 +640,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE13",
-          "EN": "Lighting & Chandeliers — LE13",
+          "EN": "Lighting and chandelier retouching portfolio — image 13",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE13"
         },
         "featured": false
@@ -618,7 +652,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE14",
-          "EN": "Lighting & Chandeliers — LE14",
+          "EN": "Lighting and chandelier retouching portfolio — image 14",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE14"
         },
         "featured": false
@@ -630,7 +664,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE15",
-          "EN": "Lighting & Chandeliers — LE15",
+          "EN": "Lighting and chandelier retouching portfolio — image 15",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE15"
         },
         "featured": false
@@ -642,7 +676,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE16",
-          "EN": "Lighting & Chandeliers — LE16",
+          "EN": "Lighting and chandelier retouching portfolio — image 16",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE16"
         },
         "featured": false
@@ -654,7 +688,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE17",
-          "EN": "Lighting & Chandeliers — LE17",
+          "EN": "Lighting and chandelier retouching portfolio — image 17",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE17"
         },
         "featured": false
@@ -666,7 +700,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE18",
-          "EN": "Lighting & Chandeliers — LE18",
+          "EN": "Lighting and chandelier retouching portfolio — image 18",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE18"
         },
         "featured": false
@@ -678,7 +712,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE19",
-          "EN": "Lighting & Chandeliers — LE19",
+          "EN": "Lighting and chandelier retouching portfolio — image 19",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE19"
         },
         "featured": false
@@ -690,7 +724,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE20",
-          "EN": "Lighting & Chandeliers — LE20",
+          "EN": "Lighting and chandelier retouching portfolio — image 20",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE20"
         },
         "featured": false
@@ -702,7 +736,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE21",
-          "EN": "Lighting & Chandeliers — LE21",
+          "EN": "Lighting and chandelier retouching portfolio — image 21",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE21"
         },
         "featured": false
@@ -714,7 +748,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE22",
-          "EN": "Lighting & Chandeliers — LE22",
+          "EN": "Lighting and chandelier retouching portfolio — image 22",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE22"
         },
         "featured": false
@@ -726,7 +760,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE23",
-          "EN": "Lighting & Chandeliers — LE23",
+          "EN": "Lighting and chandelier retouching portfolio — image 23",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE23"
         },
         "featured": false
@@ -738,7 +772,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE24",
-          "EN": "Lighting & Chandeliers — LE24",
+          "EN": "Lighting and chandelier retouching portfolio — image 24",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE24"
         },
         "featured": false
@@ -750,7 +784,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE25",
-          "EN": "Lighting & Chandeliers — LE25",
+          "EN": "Lighting and chandelier retouching portfolio — image 25",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE25"
         },
         "featured": false
@@ -762,7 +796,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE26",
-          "EN": "Lighting & Chandeliers — LE26",
+          "EN": "Lighting and chandelier retouching portfolio — image 26",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE26"
         },
         "featured": false
@@ -774,7 +808,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE27",
-          "EN": "Lighting & Chandeliers — LE27",
+          "EN": "Lighting and chandelier retouching portfolio — image 27",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE27"
         },
         "featured": false
@@ -786,7 +820,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE28",
-          "EN": "Lighting & Chandeliers — LE28",
+          "EN": "Lighting and chandelier retouching portfolio — image 28",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE28"
         },
         "featured": false
@@ -798,7 +832,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE29",
-          "EN": "Lighting & Chandeliers — LE29",
+          "EN": "Lighting and chandelier retouching portfolio — image 29",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE29"
         },
         "featured": false
@@ -810,7 +844,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE30",
-          "EN": "Lighting & Chandeliers — LE30",
+          "EN": "Lighting and chandelier retouching portfolio — image 30",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE30"
         },
         "featured": false
@@ -822,7 +856,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE31",
-          "EN": "Lighting & Chandeliers — LE31",
+          "EN": "Lighting and chandelier retouching portfolio — image 31",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE31"
         },
         "featured": false
@@ -834,7 +868,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE32",
-          "EN": "Lighting & Chandeliers — LE32",
+          "EN": "Lighting and chandelier retouching portfolio — image 32",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE32"
         },
         "featured": false
@@ -846,7 +880,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE33",
-          "EN": "Lighting & Chandeliers — LE33",
+          "EN": "Lighting and chandelier retouching portfolio — image 33",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE33"
         },
         "featured": false
@@ -858,7 +892,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE34",
-          "EN": "Lighting & Chandeliers — LE34",
+          "EN": "Lighting and chandelier retouching portfolio — image 34",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE34"
         },
         "featured": false
@@ -870,7 +904,7 @@
         },
         "alt": {
           "RU": "Люстры и светильники — LE35",
-          "EN": "Lighting & Chandeliers — LE35",
+          "EN": "Lighting and chandelier retouching portfolio — image 35",
           "TH": "โคมไฟและแชนเดอเลียร์ — LE35"
         },
         "featured": false
@@ -886,7 +920,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD01",
-          "EN": "Kidswear — KD01",
+          "EN": "Kidswear product photography retouching — image 1",
           "TH": "เสื้อผ้าเด็ก — KD01"
         }
       },
@@ -899,7 +933,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD02",
-          "EN": "Kidswear — KD02",
+          "EN": "Kidswear product photography retouching — image 2",
           "TH": "เสื้อผ้าเด็ก — KD02"
         }
       },
@@ -912,7 +946,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD03",
-          "EN": "Kidswear — KD03",
+          "EN": "Kidswear product photography retouching — image 3",
           "TH": "เสื้อผ้าเด็ก — KD03"
         }
       },
@@ -925,7 +959,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD04",
-          "EN": "Kidswear — KD04",
+          "EN": "Kidswear product photography retouching — image 4",
           "TH": "เสื้อผ้าเด็ก — KD04"
         }
       },
@@ -938,7 +972,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD05",
-          "EN": "Kidswear — KD05",
+          "EN": "Kidswear product photography retouching — image 5",
           "TH": "เสื้อผ้าเด็ก — KD05"
         }
       },
@@ -951,7 +985,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD06",
-          "EN": "Kidswear — KD06",
+          "EN": "Kidswear product photography retouching — image 6",
           "TH": "เสื้อผ้าเด็ก — KD06"
         }
       },
@@ -964,7 +998,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD07",
-          "EN": "Kidswear — KD07",
+          "EN": "Kidswear product photography retouching — image 7",
           "TH": "เสื้อผ้าเด็ก — KD07"
         }
       },
@@ -977,7 +1011,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD08",
-          "EN": "Kidswear — KD08",
+          "EN": "Kidswear product photography retouching — image 8",
           "TH": "เสื้อผ้าเด็ก — KD08"
         }
       },
@@ -990,7 +1024,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD09",
-          "EN": "Kidswear — KD09",
+          "EN": "Kidswear product photography retouching — image 9",
           "TH": "เสื้อผ้าเด็ก — KD09"
         }
       },
@@ -1003,7 +1037,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD10",
-          "EN": "Kidswear — KD10",
+          "EN": "Kidswear product photography retouching — image 10",
           "TH": "เสื้อผ้าเด็ก — KD10"
         }
       },
@@ -1016,7 +1050,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD11",
-          "EN": "Kidswear — KD11",
+          "EN": "Kidswear product photography retouching — image 11",
           "TH": "เสื้อผ้าเด็ก — KD11"
         }
       },
@@ -1029,7 +1063,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD12",
-          "EN": "Kidswear — KD12",
+          "EN": "Kidswear product photography retouching — image 12",
           "TH": "เสื้อผ้าเด็ก — KD12"
         }
       },
@@ -1042,7 +1076,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD13",
-          "EN": "Kidswear — KD13",
+          "EN": "Kidswear product photography retouching — image 13",
           "TH": "เสื้อผ้าเด็ก — KD13"
         }
       },
@@ -1055,7 +1089,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD14",
-          "EN": "Kidswear — KD14",
+          "EN": "Kidswear product photography retouching — image 14",
           "TH": "เสื้อผ้าเด็ก — KD14"
         }
       },
@@ -1068,7 +1102,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD15",
-          "EN": "Kidswear — KD15",
+          "EN": "Kidswear product photography retouching — image 15",
           "TH": "เสื้อผ้าเด็ก — KD15"
         }
       },
@@ -1081,7 +1115,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD16",
-          "EN": "Kidswear — KD16",
+          "EN": "Kidswear product photography retouching — image 16",
           "TH": "เสื้อผ้าเด็ก — KD16"
         }
       },
@@ -1094,7 +1128,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD17",
-          "EN": "Kidswear — KD17",
+          "EN": "Kidswear product photography retouching — image 17",
           "TH": "เสื้อผ้าเด็ก — KD17"
         }
       },
@@ -1107,7 +1141,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD18",
-          "EN": "Kidswear — KD18",
+          "EN": "Kidswear product photography retouching — image 18",
           "TH": "เสื้อผ้าเด็ก — KD18"
         }
       },
@@ -1120,7 +1154,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD19",
-          "EN": "Kidswear — KD19",
+          "EN": "Kidswear product photography retouching — image 19",
           "TH": "เสื้อผ้าเด็ก — KD19"
         }
       },
@@ -1133,7 +1167,7 @@
         "featured": false,
         "alt": {
           "RU": "Детская одежда — KD20",
-          "EN": "Kidswear — KD20",
+          "EN": "Kidswear product photography retouching — image 20",
           "TH": "เสื้อผ้าเด็ก — KD20"
         }
       }
@@ -1148,7 +1182,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U01",
-          "EN": "Lingerie and underwear — U01",
+          "EN": "Lingerie product photography retouching — image 1",
           "TH": "ชุดชั้นใน — U01"
         }
       },
@@ -1161,7 +1195,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U02",
-          "EN": "Lingerie and underwear — U02",
+          "EN": "Lingerie product photography retouching — image 2",
           "TH": "ชุดชั้นใน — U02"
         }
       },
@@ -1174,7 +1208,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U03",
-          "EN": "Lingerie and underwear — U03",
+          "EN": "Lingerie product photography retouching — image 3",
           "TH": "ชุดชั้นใน — U03"
         }
       },
@@ -1187,7 +1221,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U04",
-          "EN": "Lingerie and underwear — U04",
+          "EN": "Lingerie product photography retouching — image 4",
           "TH": "ชุดชั้นใน — U04"
         }
       },
@@ -1200,7 +1234,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U05",
-          "EN": "Lingerie and underwear — U05",
+          "EN": "Lingerie product photography retouching — image 5",
           "TH": "ชุดชั้นใน — U05"
         }
       },
@@ -1213,7 +1247,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U07",
-          "EN": "Lingerie and underwear — U07",
+          "EN": "Lingerie product photography retouching — image 6",
           "TH": "ชุดชั้นใน — U07"
         }
       },
@@ -1226,7 +1260,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U08",
-          "EN": "Lingerie and underwear — U08",
+          "EN": "Lingerie product photography retouching — image 7",
           "TH": "ชุดชั้นใน — U08"
         }
       },
@@ -1239,7 +1273,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U09",
-          "EN": "Lingerie and underwear — U09",
+          "EN": "Lingerie product photography retouching — image 8",
           "TH": "ชุดชั้นใน — U09"
         }
       },
@@ -1252,7 +1286,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U10",
-          "EN": "Lingerie and underwear — U10",
+          "EN": "Lingerie product photography retouching — image 9",
           "TH": "ชุดชั้นใน — U10"
         }
       },
@@ -1265,7 +1299,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U11",
-          "EN": "Lingerie and underwear — U11",
+          "EN": "Lingerie product photography retouching — image 10",
           "TH": "ชุดชั้นใน — U11"
         }
       },
@@ -1278,7 +1312,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U12",
-          "EN": "Lingerie and underwear — U12",
+          "EN": "Lingerie product photography retouching — image 11",
           "TH": "ชุดชั้นใน — U12"
         }
       },
@@ -1291,7 +1325,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U13",
-          "EN": "Lingerie and underwear — U13",
+          "EN": "Lingerie product photography retouching — image 12",
           "TH": "ชุดชั้นใน — U13"
         }
       },
@@ -1304,7 +1338,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U14",
-          "EN": "Lingerie and underwear — U14",
+          "EN": "Lingerie product photography retouching — image 13",
           "TH": "ชุดชั้นใน — U14"
         }
       },
@@ -1317,7 +1351,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U15",
-          "EN": "Lingerie and underwear — U15",
+          "EN": "Lingerie product photography retouching — image 14",
           "TH": "ชุดชั้นใน — U15"
         }
       },
@@ -1330,7 +1364,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U16",
-          "EN": "Lingerie and underwear — U16",
+          "EN": "Lingerie product photography retouching — image 15",
           "TH": "ชุดชั้นใน — U16"
         }
       },
@@ -1343,7 +1377,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U17",
-          "EN": "Lingerie and underwear — U17",
+          "EN": "Lingerie product photography retouching — image 16",
           "TH": "ชุดชั้นใน — U17"
         }
       },
@@ -1356,7 +1390,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U17_01",
-          "EN": "Lingerie and underwear — U17_01",
+          "EN": "Lingerie product photography retouching — image 17",
           "TH": "ชุดชั้นใน — U17_01"
         }
       },
@@ -1369,7 +1403,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U18",
-          "EN": "Lingerie and underwear — U18",
+          "EN": "Lingerie product photography retouching — image 18",
           "TH": "ชุดชั้นใน — U18"
         }
       },
@@ -1382,7 +1416,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U19",
-          "EN": "Lingerie and underwear — U19",
+          "EN": "Lingerie product photography retouching — image 19",
           "TH": "ชุดชั้นใน — U19"
         }
       },
@@ -1395,7 +1429,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U20",
-          "EN": "Lingerie and underwear — U20",
+          "EN": "Lingerie product photography retouching — image 20",
           "TH": "ชุดชั้นใน — U20"
         }
       },
@@ -1408,7 +1442,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U21",
-          "EN": "Lingerie and underwear — U21",
+          "EN": "Lingerie product photography retouching — image 21",
           "TH": "ชุดชั้นใน — U21"
         }
       },
@@ -1421,7 +1455,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U22",
-          "EN": "Lingerie and underwear — U22",
+          "EN": "Lingerie product photography retouching — image 22",
           "TH": "ชุดชั้นใน — U22"
         }
       },
@@ -1434,7 +1468,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U23",
-          "EN": "Lingerie and underwear — U23",
+          "EN": "Lingerie product photography retouching — image 23",
           "TH": "ชุดชั้นใน — U23"
         }
       },
@@ -1447,7 +1481,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U24",
-          "EN": "Lingerie and underwear — U24",
+          "EN": "Lingerie product photography retouching — image 24",
           "TH": "ชุดชั้นใน — U24"
         }
       },
@@ -1460,7 +1494,7 @@
         "featured": false,
         "alt": {
           "RU": "Нижнее бельё — U25",
-          "EN": "Lingerie and underwear — U25",
+          "EN": "Lingerie product photography retouching — image 25",
           "TH": "ชุดชั้นใน — U25"
         }
       }
@@ -1475,7 +1509,7 @@
         "featured": false,
         "alt": {
           "RU": "Обувь и сумки — SB01",
-          "EN": "Footwear and bags — SB01",
+          "EN": "Footwear and bag product photography retouching — image 1",
           "TH": "รองเท้าและกระเป๋า — SB01"
         }
       },
@@ -1488,7 +1522,7 @@
         "featured": true,
         "alt": {
           "RU": "Обувь и сумки — SB01_01",
-          "EN": "Footwear and bags — SB01_01",
+          "EN": "Footwear and bag product photography retouching — image 2",
           "TH": "รองเท้าและกระเป๋า — SB01_01"
         }
       },
@@ -1501,7 +1535,7 @@
         "featured": false,
         "alt": {
           "RU": "Обувь и сумки — SB03",
-          "EN": "Footwear and bags — SB03",
+          "EN": "Footwear and bag product photography retouching — image 3",
           "TH": "รองเท้าและกระเป๋า — SB03"
         }
       },
@@ -1514,7 +1548,7 @@
         "featured": false,
         "alt": {
           "RU": "Обувь и сумки — SB02",
-          "EN": "Footwear and bags — SB02",
+          "EN": "Footwear and bag product photography retouching — image 4",
           "TH": "รองเท้าและกระเป๋า — SB02"
         }
       },
@@ -1527,7 +1561,7 @@
         "featured": false,
         "alt": {
           "RU": "Обувь и сумки — SB04",
-          "EN": "Footwear and bags — SB04",
+          "EN": "Footwear and bag product photography retouching — image 5",
           "TH": "รองเท้าและกระเป๋า — SB04"
         }
       },
@@ -1540,7 +1574,7 @@
         "featured": false,
         "alt": {
           "RU": "Обувь и сумки — SB05",
-          "EN": "Footwear and bags — SB05",
+          "EN": "Footwear and bag product photography retouching — image 6",
           "TH": "รองเท้าและกระเป๋า — SB05"
         }
       },
@@ -1553,7 +1587,7 @@
         "featured": false,
         "alt": {
           "RU": "Обувь и сумки — SB06",
-          "EN": "Footwear and bags — SB06",
+          "EN": "Footwear and bag product photography retouching — image 7",
           "TH": "รองเท้าและกระเป๋า — SB06"
         }
       },
@@ -1566,7 +1600,7 @@
         "featured": false,
         "alt": {
           "RU": "Обувь и сумки — SB07",
-          "EN": "Footwear and bags — SB07",
+          "EN": "Footwear and bag product photography retouching — image 8",
           "TH": "รองเท้าและกระเป๋า — SB07"
         }
       },
@@ -1579,7 +1613,7 @@
         "featured": false,
         "alt": {
           "RU": "Обувь и сумки — SB08",
-          "EN": "Footwear and bags — SB08",
+          "EN": "Footwear and bag product photography retouching — image 9",
           "TH": "รองเท้าและกระเป๋า — SB08"
         }
       },
@@ -1592,7 +1626,7 @@
         "featured": false,
         "alt": {
           "RU": "Обувь и сумки — SB09",
-          "EN": "Footwear and bags — SB09",
+          "EN": "Footwear and bag product photography retouching — image 10",
           "TH": "รองเท้าและกระเป๋า — SB09"
         }
       },
@@ -1605,7 +1639,7 @@
         "featured": false,
         "alt": {
           "RU": "Обувь и сумки — SB10",
-          "EN": "Footwear and bags — SB10",
+          "EN": "Footwear and bag product photography retouching — image 11",
           "TH": "รองเท้าและกระเป๋า — SB10"
         }
       }
@@ -1620,7 +1654,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W01",
-          "EN": "Apparel — W01",
+          "EN": "Apparel product photography retouching — image 1",
           "TH": "เสื้อผ้า — W01"
         }
       },
@@ -1633,7 +1667,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W01_01",
-          "EN": "Apparel — W01_01",
+          "EN": "Apparel product photography retouching — image 2",
           "TH": "เสื้อผ้า — W01_01"
         }
       },
@@ -1646,7 +1680,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W02",
-          "EN": "Apparel — W02",
+          "EN": "Apparel product photography retouching — image 3",
           "TH": "เสื้อผ้า — W02"
         }
       },
@@ -1659,7 +1693,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W02_01",
-          "EN": "Apparel — W02_01",
+          "EN": "Apparel product photography retouching — image 4",
           "TH": "เสื้อผ้า — W02_01"
         }
       },
@@ -1672,7 +1706,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W03",
-          "EN": "Apparel — W03",
+          "EN": "Apparel product photography retouching — image 5",
           "TH": "เสื้อผ้า — W03"
         }
       },
@@ -1685,7 +1719,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W03_01",
-          "EN": "Apparel — W03_01",
+          "EN": "Apparel product photography retouching — image 6",
           "TH": "เสื้อผ้า — W03_01"
         }
       },
@@ -1698,7 +1732,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W04",
-          "EN": "Apparel — W04",
+          "EN": "Apparel product photography retouching — image 7",
           "TH": "เสื้อผ้า — W04"
         }
       },
@@ -1711,7 +1745,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W05",
-          "EN": "Apparel — W05",
+          "EN": "Apparel product photography retouching — image 8",
           "TH": "เสื้อผ้า — W05"
         }
       },
@@ -1724,7 +1758,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W06",
-          "EN": "Apparel — W06",
+          "EN": "Apparel product photography retouching — image 9",
           "TH": "เสื้อผ้า — W06"
         }
       },
@@ -1737,7 +1771,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W07",
-          "EN": "Apparel — W07",
+          "EN": "Apparel product photography retouching — image 10",
           "TH": "เสื้อผ้า — W07"
         }
       },
@@ -1750,7 +1784,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W08",
-          "EN": "Apparel — W08",
+          "EN": "Apparel product photography retouching — image 11",
           "TH": "เสื้อผ้า — W08"
         }
       },
@@ -1763,7 +1797,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W09",
-          "EN": "Apparel — W09",
+          "EN": "Apparel product photography retouching — image 12",
           "TH": "เสื้อผ้า — W09"
         }
       },
@@ -1776,7 +1810,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W10",
-          "EN": "Apparel — W10",
+          "EN": "Apparel product photography retouching — image 13",
           "TH": "เสื้อผ้า — W10"
         }
       },
@@ -1789,7 +1823,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W10_01",
-          "EN": "Apparel — W10_01",
+          "EN": "Apparel product photography retouching — image 14",
           "TH": "เสื้อผ้า — W10_01"
         }
       },
@@ -1802,7 +1836,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W11",
-          "EN": "Apparel — W11",
+          "EN": "Apparel product photography retouching — image 15",
           "TH": "เสื้อผ้า — W11"
         }
       },
@@ -1815,7 +1849,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W11_01",
-          "EN": "Apparel — W11_01",
+          "EN": "Apparel product photography retouching — image 16",
           "TH": "เสื้อผ้า — W11_01"
         }
       },
@@ -1828,7 +1862,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W12",
-          "EN": "Apparel — W12",
+          "EN": "Apparel product photography retouching — image 17",
           "TH": "เสื้อผ้า — W12"
         }
       },
@@ -1841,7 +1875,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W12_01",
-          "EN": "Apparel — W12_01",
+          "EN": "Apparel product photography retouching — image 18",
           "TH": "เสื้อผ้า — W12_01"
         }
       },
@@ -1854,7 +1888,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W13_01",
-          "EN": "Apparel — W13_01",
+          "EN": "Apparel product photography retouching — image 19",
           "TH": "เสื้อผ้า — W13_01"
         }
       },
@@ -1867,7 +1901,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W13_02",
-          "EN": "Apparel — W13_02",
+          "EN": "Apparel product photography retouching — image 20",
           "TH": "เสื้อผ้า — W13_02"
         }
       },
@@ -1880,7 +1914,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W13_03",
-          "EN": "Apparel — W13_03",
+          "EN": "Apparel product photography retouching — image 21",
           "TH": "เสื้อผ้า — W13_03"
         }
       },
@@ -1893,7 +1927,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W13_04",
-          "EN": "Apparel — W13_04",
+          "EN": "Apparel product photography retouching — image 22",
           "TH": "เสื้อผ้า — W13_04"
         }
       },
@@ -1906,7 +1940,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W13_05",
-          "EN": "Apparel — W13_05",
+          "EN": "Apparel product photography retouching — image 23",
           "TH": "เสื้อผ้า — W13_05"
         }
       },
@@ -1919,7 +1953,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W13_06",
-          "EN": "Apparel — W13_06",
+          "EN": "Apparel product photography retouching — image 24",
           "TH": "เสื้อผ้า — W13_06"
         }
       },
@@ -1932,7 +1966,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W13_07",
-          "EN": "Apparel — W13_07",
+          "EN": "Apparel product photography retouching — image 25",
           "TH": "เสื้อผ้า — W13_07"
         }
       },
@@ -1945,7 +1979,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W13_08",
-          "EN": "Apparel — W13_08",
+          "EN": "Apparel product photography retouching — image 26",
           "TH": "เสื้อผ้า — W13_08"
         }
       },
@@ -1958,7 +1992,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W13_09",
-          "EN": "Apparel — W13_09",
+          "EN": "Apparel product photography retouching — image 27",
           "TH": "เสื้อผ้า — W13_09"
         }
       },
@@ -1971,7 +2005,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W14",
-          "EN": "Apparel — W14",
+          "EN": "Apparel product photography retouching — image 28",
           "TH": "เสื้อผ้า — W14"
         }
       },
@@ -1984,7 +2018,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W15",
-          "EN": "Apparel — W15",
+          "EN": "Apparel product photography retouching — image 29",
           "TH": "เสื้อผ้า — W15"
         }
       },
@@ -1997,7 +2031,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W16",
-          "EN": "Apparel — W16",
+          "EN": "Apparel product photography retouching — image 30",
           "TH": "เสื้อผ้า — W16"
         }
       },
@@ -2010,7 +2044,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W17",
-          "EN": "Apparel — W17",
+          "EN": "Apparel product photography retouching — image 31",
           "TH": "เสื้อผ้า — W17"
         }
       },
@@ -2023,7 +2057,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W17_01",
-          "EN": "Apparel — W17_01",
+          "EN": "Apparel product photography retouching — image 32",
           "TH": "เสื้อผ้า — W17_01"
         }
       },
@@ -2036,7 +2070,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W18",
-          "EN": "Apparel — W18",
+          "EN": "Apparel product photography retouching — image 33",
           "TH": "เสื้อผ้า — W18"
         }
       },
@@ -2049,7 +2083,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W19",
-          "EN": "Apparel — W19",
+          "EN": "Apparel product photography retouching — image 34",
           "TH": "เสื้อผ้า — W19"
         }
       },
@@ -2062,7 +2096,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W20",
-          "EN": "Apparel — W20",
+          "EN": "Apparel product photography retouching — image 35",
           "TH": "เสื้อผ้า — W20"
         }
       },
@@ -2075,7 +2109,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W21",
-          "EN": "Apparel — W21",
+          "EN": "Apparel product photography retouching — image 36",
           "TH": "เสื้อผ้า — W21"
         }
       },
@@ -2088,7 +2122,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W21_01",
-          "EN": "Apparel — W21_01",
+          "EN": "Apparel product photography retouching — image 37",
           "TH": "เสื้อผ้า — W21_01"
         }
       },
@@ -2101,7 +2135,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W22",
-          "EN": "Apparel — W22",
+          "EN": "Apparel product photography retouching — image 38",
           "TH": "เสื้อผ้า — W22"
         }
       },
@@ -2114,7 +2148,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W23",
-          "EN": "Apparel — W23",
+          "EN": "Apparel product photography retouching — image 39",
           "TH": "เสื้อผ้า — W23"
         }
       },
@@ -2127,7 +2161,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W24",
-          "EN": "Apparel — W24",
+          "EN": "Apparel product photography retouching — image 40",
           "TH": "เสื้อผ้า — W24"
         }
       },
@@ -2140,7 +2174,7 @@
         "featured": false,
         "alt": {
           "RU": "Одежда — W25",
-          "EN": "Apparel — W25",
+          "EN": "Apparel product photography retouching — image 41",
           "TH": "เสื้อผ้า — W25"
         }
       }
@@ -2150,7 +2184,7 @@
         "src": "/uploads/cosmetics/C01.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 1",
-          "EN": "Beauty & Wellness — work 1",
+          "EN": "Cosmetics and beauty product photography retouching — image 1",
           "TH": "ความงามและสุขภาพ — ผลงาน 1"
         },
         "featured": false,
@@ -2161,7 +2195,7 @@
         "src": "/uploads/cosmetics/C01_0.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 2",
-          "EN": "Beauty & Wellness — work 2",
+          "EN": "Cosmetics and beauty product photography retouching — image 2",
           "TH": "ความงามและสุขภาพ — ผลงาน 2"
         },
         "featured": true,
@@ -2172,7 +2206,7 @@
         "src": "/uploads/cosmetics/C01_01.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 3",
-          "EN": "Beauty & Wellness — work 3",
+          "EN": "Cosmetics and beauty product photography retouching — image 3",
           "TH": "ความงามและสุขภาพ — ผลงาน 3"
         },
         "featured": false,
@@ -2183,7 +2217,7 @@
         "src": "/uploads/cosmetics/C02.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 4",
-          "EN": "Beauty & Wellness — work 4",
+          "EN": "Cosmetics and beauty product photography retouching — image 4",
           "TH": "ความงามและสุขภาพ — ผลงาน 4"
         },
         "featured": false,
@@ -2194,7 +2228,7 @@
         "src": "/uploads/cosmetics/C02_01.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 5",
-          "EN": "Beauty & Wellness — work 5",
+          "EN": "Cosmetics and beauty product photography retouching — image 5",
           "TH": "ความงามและสุขภาพ — ผลงาน 5"
         },
         "featured": false,
@@ -2205,7 +2239,7 @@
         "src": "/uploads/cosmetics/C02_02.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 6",
-          "EN": "Beauty & Wellness — work 6",
+          "EN": "Cosmetics and beauty product photography retouching — image 6",
           "TH": "ความงามและสุขภาพ — ผลงาน 6"
         },
         "featured": false,
@@ -2216,7 +2250,7 @@
         "src": "/uploads/cosmetics/C03.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 7",
-          "EN": "Beauty & Wellness — work 7",
+          "EN": "Cosmetics and beauty product photography retouching — image 7",
           "TH": "ความงามและสุขภาพ — ผลงาน 7"
         },
         "featured": false,
@@ -2227,7 +2261,7 @@
         "src": "/uploads/cosmetics/C03_01.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 8",
-          "EN": "Beauty & Wellness — work 8",
+          "EN": "Cosmetics and beauty product photography retouching — image 8",
           "TH": "ความงามและสุขภาพ — ผลงาน 8"
         },
         "featured": false,
@@ -2238,7 +2272,7 @@
         "src": "/uploads/cosmetics/C04.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 9",
-          "EN": "Beauty & Wellness — work 9",
+          "EN": "Cosmetics and beauty product photography retouching — image 9",
           "TH": "ความงามและสุขภาพ — ผลงาน 9"
         },
         "featured": false,
@@ -2249,7 +2283,7 @@
         "src": "/uploads/cosmetics/C04_01.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 10",
-          "EN": "Beauty & Wellness — work 10",
+          "EN": "Cosmetics and beauty product photography retouching — image 10",
           "TH": "ความงามและสุขภาพ — ผลงาน 10"
         },
         "featured": false,
@@ -2260,7 +2294,7 @@
         "src": "/uploads/cosmetics/C05.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 11",
-          "EN": "Beauty & Wellness — work 11",
+          "EN": "Cosmetics and beauty product photography retouching — image 11",
           "TH": "ความงามและสุขภาพ — ผลงาน 11"
         },
         "featured": false,
@@ -2271,7 +2305,7 @@
         "src": "/uploads/cosmetics/C06.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 12",
-          "EN": "Beauty & Wellness — work 12",
+          "EN": "Cosmetics and beauty product photography retouching — image 12",
           "TH": "ความงามและสุขภาพ — ผลงาน 12"
         },
         "featured": false,
@@ -2282,7 +2316,7 @@
         "src": "/uploads/cosmetics/C07.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 13",
-          "EN": "Beauty & Wellness — work 13",
+          "EN": "Cosmetics and beauty product photography retouching — image 13",
           "TH": "ความงามและสุขภาพ — ผลงาน 13"
         },
         "featured": false,
@@ -2293,7 +2327,7 @@
         "src": "/uploads/cosmetics/C08.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 14",
-          "EN": "Beauty & Wellness — work 14",
+          "EN": "Cosmetics and beauty product photography retouching — image 14",
           "TH": "ความงามและสุขภาพ — ผลงาน 14"
         },
         "featured": false,
@@ -2304,7 +2338,7 @@
         "src": "/uploads/cosmetics/C09.webp",
         "alt": {
           "RU": "Косметика и БАДы — работа 15",
-          "EN": "Beauty & Wellness — work 15",
+          "EN": "Cosmetics and beauty product photography retouching — image 15",
           "TH": "ความงามและสุขภาพ — ผลงาน 15"
         },
         "featured": false,
@@ -2317,7 +2351,7 @@
         "src": "/uploads/household-appliances/HA01.webp",
         "alt": {
           "RU": "Бытовая техника — HA01",
-          "EN": "Household appliances — HA01",
+          "EN": "Electronics and appliance product photography retouching — image 1",
           "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA01"
         },
         "featured": false
@@ -2326,7 +2360,7 @@
         "src": "/uploads/household-appliances/HA01_01.webp",
         "alt": {
           "RU": "Бытовая техника — HA01_01",
-          "EN": "Household appliances — HA01_01",
+          "EN": "Electronics and appliance product photography retouching — image 2",
           "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA01_01"
         },
         "featured": true
@@ -2335,7 +2369,7 @@
         "src": "/uploads/household-appliances/HA02.webp",
         "alt": {
           "RU": "Бытовая техника — HA02",
-          "EN": "Household appliances — HA02",
+          "EN": "Electronics and appliance product photography retouching — image 3",
           "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA02"
         },
         "featured": false
@@ -2344,7 +2378,7 @@
         "src": "/uploads/household-appliances/HA02_01.webp",
         "alt": {
           "RU": "Бытовая техника — HA02_01",
-          "EN": "Household appliances — HA02_01",
+          "EN": "Electronics and appliance product photography retouching — image 4",
           "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA02_01"
         },
         "featured": false
@@ -2353,7 +2387,7 @@
         "src": "/uploads/household-appliances/HA03.webp",
         "alt": {
           "RU": "Бытовая техника — HA03",
-          "EN": "Household appliances — HA03",
+          "EN": "Electronics and appliance product photography retouching — image 5",
           "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA03"
         },
         "featured": false
@@ -2362,7 +2396,7 @@
         "src": "/uploads/household-appliances/HA04.webp",
         "alt": {
           "RU": "Бытовая техника — HA04",
-          "EN": "Household appliances — HA04",
+          "EN": "Electronics and appliance product photography retouching — image 6",
           "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA04"
         },
         "featured": false
@@ -2371,7 +2405,7 @@
         "src": "/uploads/household-appliances/HA05.webp",
         "alt": {
           "RU": "Бытовая техника — HA05",
-          "EN": "Household appliances — HA05",
+          "EN": "Electronics and appliance product photography retouching — image 7",
           "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA05"
         },
         "featured": false
@@ -2380,7 +2414,7 @@
         "src": "/uploads/household-appliances/HA05_01.webp",
         "alt": {
           "RU": "Бытовая техника — HA05_01",
-          "EN": "Household appliances — HA05_01",
+          "EN": "Electronics and appliance product photography retouching — image 8",
           "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA05_01"
         },
         "featured": false
@@ -2389,7 +2423,7 @@
         "src": "/uploads/household-appliances/HA06.webp",
         "alt": {
           "RU": "Бытовая техника — HA06",
-          "EN": "Household appliances — HA06",
+          "EN": "Electronics and appliance product photography retouching — image 9",
           "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA06"
         },
         "featured": false
@@ -2398,7 +2432,7 @@
         "src": "/uploads/household-appliances/HA07.webp",
         "alt": {
           "RU": "Бытовая техника — HA07",
-          "EN": "Household appliances — HA07",
+          "EN": "Electronics and appliance product photography retouching — image 10",
           "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA07"
         },
         "featured": false
@@ -2407,7 +2441,7 @@
         "src": "/uploads/household-appliances/HA08.webp",
         "alt": {
           "RU": "Бытовая техника — HA08",
-          "EN": "Household appliances — HA08",
+          "EN": "Electronics and appliance product photography retouching — image 11",
           "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA08"
         },
         "featured": false
@@ -2894,7 +2928,7 @@
         "src": "/uploads/jewelry/J01.webp",
         "alt": {
           "RU": "Ювелирные изделия — J01",
-          "EN": "Jewelry — J01",
+          "EN": "Jewelry product photography retouching — image 1",
           "TH": "เครื่องประดับ — J01"
         },
         "featured": false
@@ -2903,7 +2937,7 @@
         "src": "/uploads/jewelry/J01_01.webp",
         "alt": {
           "RU": "Ювелирные изделия — J01_01",
-          "EN": "Jewelry — J01_01",
+          "EN": "Jewelry product photography retouching — image 2",
           "TH": "เครื่องประดับ — J01_01"
         },
         "featured": true
@@ -2912,7 +2946,7 @@
         "src": "/uploads/jewelry/J02.webp",
         "alt": {
           "RU": "Ювелирные изделия — J02",
-          "EN": "Jewelry — J02",
+          "EN": "Jewelry product photography retouching — image 3",
           "TH": "เครื่องประดับ — J02"
         },
         "featured": false
@@ -2921,7 +2955,7 @@
         "src": "/uploads/jewelry/J02_01.webp",
         "alt": {
           "RU": "Ювелирные изделия — J02_01",
-          "EN": "Jewelry — J02_01",
+          "EN": "Jewelry product photography retouching — image 4",
           "TH": "เครื่องประดับ — J02_01"
         },
         "featured": false
@@ -2930,7 +2964,7 @@
         "src": "/uploads/jewelry/J03.webp",
         "alt": {
           "RU": "Ювелирные изделия — J03",
-          "EN": "Jewelry — J03",
+          "EN": "Jewelry product photography retouching — image 5",
           "TH": "เครื่องประดับ — J03"
         },
         "featured": false
@@ -2939,7 +2973,7 @@
         "src": "/uploads/jewelry/J03_01.webp",
         "alt": {
           "RU": "Ювелирные изделия — J03_01",
-          "EN": "Jewelry — J03_01",
+          "EN": "Jewelry product photography retouching — image 6",
           "TH": "เครื่องประดับ — J03_01"
         },
         "featured": false
@@ -2948,7 +2982,7 @@
         "src": "/uploads/jewelry/J04.webp",
         "alt": {
           "RU": "Ювелирные изделия — J04",
-          "EN": "Jewelry — J04",
+          "EN": "Jewelry product photography retouching — image 7",
           "TH": "เครื่องประดับ — J04"
         },
         "featured": false
@@ -2957,7 +2991,7 @@
         "src": "/uploads/jewelry/J04_01.webp",
         "alt": {
           "RU": "Ювелирные изделия — J04_01",
-          "EN": "Jewelry — J04_01",
+          "EN": "Jewelry product photography retouching — image 8",
           "TH": "เครื่องประดับ — J04_01"
         },
         "featured": false
