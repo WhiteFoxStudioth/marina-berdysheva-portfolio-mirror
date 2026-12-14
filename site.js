@@ -214,13 +214,35 @@ function mirrorDraft(form){
   const scriptUrl=new URL(document.querySelector('script[src*="/site.js"]')?.src||'/site.js',location.href);
   const siteBase=scriptUrl.pathname.slice(0,scriptUrl.pathname.lastIndexOf('/'));
   let mediaManifest={};
-  try{const response=await fetch(new URL('content/media.json',scriptUrl));if(response.ok)mediaManifest=await response.json();}catch(_){}
+  try{const response=await fetch(new URL('content/media.json?v=1bd5e60ddd8dcd9e',scriptUrl),{cache:'no-store'});if(response.ok)mediaManifest=await response.json();}catch(_){}
   const originalKey=src=>{try{const p=decodeURIComponent(new URL(src,location.href).pathname),i=p.indexOf('/uploads/');return i<0?'':p.slice(i);}catch(_){return '';}};
+  function bindOriginalFallback(img){
+    if(!img||img.dataset.fallbackBound)return;
+    img.dataset.fallbackBound='1';
+    const recover=()=>{
+      const original=img.dataset.originalSrc;
+      if(!original||img.dataset.originalTried==='1')return;
+      img.dataset.originalTried='1';
+      img.removeAttribute('srcset');img.removeAttribute('sizes');
+      img.style.visibility='';
+      img.src=original;
+    };
+    img.addEventListener('error',recover);
+    img.addEventListener('load',()=>{img.style.visibility='';});
+    if(img.getAttribute('src')&&img.complete&&!img.naturalWidth)recover();
+  }
   function responsiveImage(img,src,sizes){
     if(!src)return;
     const m=mediaManifest[originalKey(src)];
-    if(m&&m.variants?.length){img.width=m.width;img.height=m.height;img.sizes=sizes;img.srcset=m.variants.map(v=>siteBase+v.src+' '+v.width+'w').join(', ');img.src=siteBase+m.variants.at(-1).src;}
-    else{img.removeAttribute('srcset');img.removeAttribute('sizes');img.src=src;}
+    img.dataset.originalSrc=src;
+    img.removeAttribute('srcset');img.removeAttribute('sizes');
+    img.style.visibility='';
+    delete img.dataset.originalTried;
+    if(m&&m.variants?.length){
+      img.width=m.width;img.height=m.height;
+      img.src=siteBase+m.variants.at(-1).src+'?v=1bd5e60ddd8dcd9e';
+    }else img.src=src;
+    bindOriginalFallback(img);
   }
   const imageSizes=id=>id==='lighting'?'(max-width: 760px) 94vw, 90vw':id==='jewelry'?'(max-width: 599px) 94vw, 48vw':'(max-width: 599px) 94vw, (max-width: 1023px) 48vw, 48vw';
   // New category labels also work when site.json cannot be loaded.
@@ -343,7 +365,7 @@ function mirrorDraft(form){
   function translate(next, rerender=true) {
     lang = enabledLanguages.includes(next) ? next : defaultLanguage;
     document.documentElement.lang = lang.toLowerCase();
-    applyCovers(lang);
+    // Mirror covers are selected by the static build.
     $$('[data-i18n]').forEach(el => {
       const key = el.dataset.i18n, val = tr(key);
       if (['aboutHeadline','contactTitle','footerTitle'].includes(key)) el.innerHTML = val;
@@ -470,7 +492,7 @@ function mirrorDraft(form){
 
     // Photos used in this prototype come from a stock image service.
     // The labels make that explicit, rather than implying they are client results.
-    $('#gallery-grid').querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{img.style.visibility='hidden'}, {once:true}));
+    $('#gallery-grid').querySelectorAll('img').forEach(bindOriginalFallback);
   }
   function addMidInquiry(grid,count){
     if(count<20)return;
@@ -649,9 +671,38 @@ function mirrorDraft(form){
     }catch(_){/* Explicit demo mode remains visible when no delivery configuration exists. */}
   }
   // Avoid browser broken-image badges when demonstration URLs are offline.
-  const bindImageFallbacks = root => root.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{img.style.visibility='hidden'}, {once:true}));
+  const bindImageFallbacks = root => root.querySelectorAll('img').forEach(bindOriginalFallback);
   bindImageFallbacks(document);
-  translate(defaultLanguage);route();if(!currentView())initHero();initContactDelivery();track('page_view');
+  translate(defaultLanguage,false);
+  const initialView=currentView();
+  if(initialView){
+    const grid=$('#gallery-grid');
+    const buttons=[...grid.querySelectorAll('[data-photo]')];
+    if(grid.classList.contains('is-editorial-rows')){
+      for(const row of grid.querySelectorAll('.gallery-row')){
+        const items=[...row.querySelectorAll('[data-photo]')];
+        row.classList.remove('ssr-row');
+        row.dataset.count=String(items.length);
+        for(const item of items){
+          const img=item.querySelector('img');
+          const ratio=Number(img?.getAttribute('width'))/Number(img?.getAttribute('height'));
+          item.style.setProperty('--gallery-image-ratio',String(Number.isFinite(ratio)&&ratio>0?ratio:1));
+          if(items.length===1)row.classList.toggle('is-single-portrait',ratio<1);
+        }
+      }
+    }else{
+      grid.replaceChildren(...buttons);
+      const entries=editedContent?.galleries?.['category/'+initialView.id]||[];
+      for(const btn of buttons){
+        const entry=entries.find(e=>(e.srcByLanguage?.[lang]||e.src)===btn.dataset.photo);
+        if(entry?.featured)btn.classList.add('featured');
+        btn.querySelector('img')?.addEventListener('load',layoutFluidGrid,{once:true});
+      }
+      requestAnimationFrame(layoutFluidGrid);
+    }
+    addMidInquiry(grid,buttons.length);
+  }
+  route();if(!initialView)initHero();initContactDelivery();track('page_view');
   for(const el of $$('[data-label]'))el.setAttribute('aria-label',tr(el.dataset.label));
   $('#lightbox-zoom').setAttribute('aria-label',tr('galleryZoom'));
 })();
