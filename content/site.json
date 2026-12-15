@@ -2445,6 +2445,33 @@
           "TH": "เครื่องใช้ไฟฟ้าภายในบ้าน — HA08"
         },
         "featured": false
+      },
+      {
+        "src": "/uploads/household-appliances/HA09_01.webp",
+        "alt": {
+          "RU": "Инфографика индукционной варочной панели Ascoli",
+          "EN": "Ascoli induction cooktop product infographic",
+          "TH": "อินโฟกราฟิกเตาแม่เหล็กไฟฟ้า Ascoli"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/household-appliances/HA09_02.webp",
+        "alt": {
+          "RU": "Индукционная варочная панель Ascoli — общий вид и детали",
+          "EN": "Ascoli induction cooktop — product views and detail",
+          "TH": "เตาแม่เหล็กไฟฟ้า Ascoli ภาพสินค้าและรายละเอียด"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/household-appliances/HA09_03.webp",
+        "alt": {
+          "RU": "Стеклянная варочная панель Ascoli — ракурсы и сенсорное управление",
+          "EN": "Ascoli glass cooktop — angles and touch controls",
+          "TH": "เตากระจก Ascoli มุมมองและแผงควบคุมแบบสัมผัส"
+        },
+        "featured": false
       }
     ],
     "category/home": [
@@ -3261,6 +3288,40 @@
       [
         "J04.webp",
         "J04_01.webp"
+      ]
+    ],
+    "category/electronics": [
+      [
+        "HA01.webp",
+        "HA01_01.webp"
+      ],
+      [
+        "HA02.webp",
+        "HA02_01.webp"
+      ],
+      [
+        "HA03.webp",
+        "HA04.webp"
+      ],
+      [
+        "HA05.webp",
+        "HA05_01.webp"
+      ],
+      [
+        "HA06.webp",
+        "HA07.webp"
+      ],
+      [
+        "HA08.webp"
+      ],
+      [
+        "HA09_01.webp"
+      ],
+      [
+        "HA09_02.webp"
+      ],
+      [
+        "HA09_03.webp"
       ]
     ]
   },
