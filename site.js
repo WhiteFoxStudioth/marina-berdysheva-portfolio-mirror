@@ -162,8 +162,8 @@ function mirrorDraft(form){
       heroTop:'PRODUCT RETOUCHING · ART DIRECTION',heroTitle:'Опыт, который виден в деталях.',heroSub:'ПРЕДМЕТНАЯ РЕТУШЬ ДЛЯ БРЕНДОВ И ПРОИЗВОДИТЕЛЕЙ ПО ВСЕМУ МИРУ',
       statsKicker:'ОПЫТ И РЕЗУЛЬТАТЫ',statsTitle:'Точность, проверенная временем',statYears:'лет в фотографии и ретуши',statPhotos:'обработанных фотографий',statQuality:'Персональный контроль качества',comingData:'цифра будет добавлена позже',
       portfolioKicker:'ИЗБРАННЫЕ НАПРАВЛЕНИЯ',portfolioTitle:'Портфолио',portfolioDesc:'Каждое направление — отдельный мир фактур, форм, света и деталей.',viewWork:'СМОТРЕТЬ РАБОТЫ',
-      cat_lighting:'Люстры и светильники',cat_fashion:'Одежда и аксессуары',cat_jewelry:'Ювелирные изделия',cat_beauty:'Косметика и БАДы',cat_electronics:'Электроника и техника',cat_home:'Дом и декор',cat_industrial:'Инструменты и промышленные изделия',
-      cat_lighting_desc:'Металл, стекло, свет и отражения',cat_fashion_desc:'Одежда, обувь, сумки, каталожная ретушь',cat_jewelry_desc:'Металл, камни и детали',cat_beauty_desc:'Бьюти-продукты, упаковка и детали',cat_electronics_desc:'От небольших гаджетов до бытовой техники',cat_home_desc:'Мебель, посуда, предметы интерьера',cat_industrial_desc:'Материалы, детали, конструкция',
+      cat_lighting:'Люстры и светильники',cat_fashion:'Одежда и аксессуары',cat_jewelry:'Ювелирные изделия',cat_beauty:'Косметика и БАДы',cat_electronics:'Бытовая техника',cat_home:'Дом и декор',cat_industrial:'Инструменты и промышленные изделия',
+      cat_lighting_desc:'Металл, стекло, свет и отражения',cat_fashion_desc:'Одежда, обувь, сумки, каталожная ретушь',cat_jewelry_desc:'Металл, камни и детали',cat_beauty_desc:'Бьюти-продукты, упаковка и детали',cat_electronics_desc:'Кухонная и бытовая техника',cat_home_desc:'Мебель, посуда, предметы интерьера',cat_industrial_desc:'Материалы, детали, конструкция',
       aboutKicker:'О МОЁМ ПОДХОДЕ',aboutHeadline:'Один контакт.<br>Единый стандарт.',aboutPara:'Вы работаете напрямую со мной — от обсуждения задачи до финального результата. Более 20 лет опыта в фотографии помогают мне понимать не только обработку, но и то, как изображение должно работать для бренда.',aboutFeature1:'Личная ответственность за каждый проект',aboutFeature2:'Единый визуальный стандарт для каталога',aboutFeature3:'Работа с крупными объёмами и масштабирование',aboutCta:'ОБСУДИТЬ СОТРУДНИЧЕСТВО',
       capKicker:'БОЛЬШЕ, ЧЕМ ОДНА ФОТОГРАФИЯ',capTitle:'Больше возможностей для вашего продукта',capSub:'Дополнительные форматы для каталогов, рекламы и маркетплейсов.',
       service_video:'Предметное видео',service_video_desc:'Товар в движении',service_videoGeneration:'Видеогенерация',service_videoGeneration_desc:'Новые сцены и движение',service_infographics:'Инфографика и карточки',service_infographics_desc:'Подача преимуществ товара',service_photoGeneration:'Фотогенерация',service_photoGeneration_desc:'Предмет в новых визуальных мирах',service_layout:'Вёрстка',service_layout_desc:'Альбомы, кружки, календари и полиграфия',
@@ -178,8 +178,8 @@ function mirrorDraft(form){
       menu:'MENU',portfolio:'PORTFOLIO',about:'ABOUT',contacts:'CONTACT',heroTop:'PRODUCT RETOUCHING · ART DIRECTION',heroTitle:'Experience in every detail.',heroSub:'HIGH-END PRODUCT RETOUCHING FOR BRANDS WORLDWIDE',
       statsKicker:'EXPERIENCE & RESULTS',statsTitle:'Precision built over time',statYears:'years in photography & retouching',statPhotos:'retouched photographs',statQuality:'Personal quality control',comingData:'to be confirmed',
       portfolioKicker:'SELECTED CATEGORIES',portfolioTitle:'Portfolio',portfolioDesc:'Different objects, the same care for textures, lighting and detail.',viewWork:'VIEW PORTFOLIO ',
-      cat_lighting:'Lighting & Chandeliers',cat_fashion:'Fashion & Accessories',cat_jewelry:'Jewelry',cat_beauty:'Beauty & Wellness',cat_electronics:'Electronics & Appliances',cat_home:'Home & Living',cat_industrial:'Industrial & Tools',
-      cat_lighting_desc:'Glass, metal, light and reflections',cat_fashion_desc:'Apparel, shoes, bags and lookbooks',cat_jewelry_desc:'Metals, gemstones and detail',cat_beauty_desc:'Skincare, packaging and wellness',cat_electronics_desc:'From small gadgets to appliances',cat_home_desc:'Furniture, tableware and décor',cat_industrial_desc:'Materials, construction and detail',
+      cat_lighting:'Lighting & Chandeliers',cat_fashion:'Fashion & Accessories',cat_jewelry:'Jewelry',cat_beauty:'Beauty & Wellness',cat_electronics:'Household Appliances',cat_home:'Home & Living',cat_industrial:'Industrial & Tools',
+      cat_lighting_desc:'Glass, metal, light and reflections',cat_fashion_desc:'Apparel, shoes, bags and lookbooks',cat_jewelry_desc:'Metals, gemstones and detail',cat_beauty_desc:'Skincare, packaging and wellness',cat_electronics_desc:'Kitchen and household appliances',cat_home_desc:'Furniture, tableware and décor',cat_industrial_desc:'Materials, construction and detail',
       aboutKicker:'HOW I WORK',aboutHeadline:'One contact.<br>One standard.',aboutPara:'Work directly with me from the first discussion to final delivery. Over 20 years of photographic experience informs every retouching decision — and how your images perform for your brand.',aboutFeature1:'Personal accountability for each project',aboutFeature2:'Consistent visual standards across catalogs',aboutFeature3:'Capacity for high-volume production',aboutCta:'DISCUSS A PROJECT ↗',
       capKicker:'BEYOND A SINGLE IMAGE',capTitle:'More ways to present your product',capSub:'Additional formats for e-commerce, campaigns and catalogs.',
       service_video:'Product Video',service_video_desc:'Bring the product into motion',service_videoGeneration:'AI Video Generation',service_videoGeneration_desc:'New scenes and movement',service_infographics:'Infographics & Product Cards',service_infographics_desc:'Communicate product benefits',service_photoGeneration:'AI Image Generation',service_photoGeneration_desc:'Creative environments for products',service_layout:'Layout & Print Design',service_layout_desc:'Albums, mugs, calendars & print',
@@ -193,8 +193,8 @@ function mirrorDraft(form){
       menu:'เมนู',portfolio:'ผลงาน',about:'เกี่ยวกับฉัน',contacts:'ติดต่อ',heroTop:'PRODUCT RETOUCHING · ART DIRECTION',heroTitle:'ประสบการณ์ที่เห็นได้ในทุกรายละเอียด',heroSub:'รีทัชภาพสินค้าสำหรับแบรนด์ทั่วโลก',
       statsKicker:'ประสบการณ์และผลงาน',statsTitle:'ความประณีตจากประสบการณ์',statYears:'ปีในงานถ่ายภาพและรีทัช',statPhotos:'ภาพที่รีทัช',statQuality:'ตรวจสอบคุณภาพด้วยตนเอง',comingData:'รอยืนยันข้อมูล',
       portfolioKicker:'หมวดหมู่ผลงาน',portfolioTitle:'ผลงาน',portfolioDesc:'ใส่ใจพื้นผิว แสง รูปทรง และรายละเอียดของสินค้าทุกประเภท',viewWork:'ชมผลงาน',
-      cat_lighting:'โคมไฟและแชนเดอเลียร์',cat_fashion:'แฟชั่นและเครื่องประดับ',cat_jewelry:'เครื่องประดับ',cat_beauty:'ความงามและสุขภาพ',cat_electronics:'อิเล็กทรอนิกส์และเครื่องใช้ไฟฟ้า',cat_home:'บ้านและของตกแต่ง',cat_industrial:'เครื่องมือและอุตสาหกรรม',
-      cat_lighting_desc:'แก้ว โลหะ แสงและเงาสะท้อน',cat_fashion_desc:'เสื้อผ้า รองเท้า กระเป๋า',cat_jewelry_desc:'โลหะ อัญมณี และรายละเอียด',cat_beauty_desc:'เครื่องสำอางและบรรจุภัณฑ์',cat_electronics_desc:'อุปกรณ์และเครื่องใช้ไฟฟ้า',cat_home_desc:'เฟอร์นิเจอร์ ภาชนะ และของตกแต่ง',cat_industrial_desc:'วัสดุ โครงสร้าง และรายละเอียด',
+      cat_lighting:'โคมไฟและแชนเดอเลียร์',cat_fashion:'แฟชั่นและเครื่องประดับ',cat_jewelry:'เครื่องประดับ',cat_beauty:'ความงามและสุขภาพ',cat_electronics:'เครื่องใช้ไฟฟ้าภายในบ้าน',cat_home:'บ้านและของตกแต่ง',cat_industrial:'เครื่องมือและอุตสาหกรรม',
+      cat_lighting_desc:'แก้ว โลหะ แสงและเงาสะท้อน',cat_fashion_desc:'เสื้อผ้า รองเท้า กระเป๋า',cat_jewelry_desc:'โลหะ อัญมณี และรายละเอียด',cat_beauty_desc:'เครื่องสำอางและบรรจุภัณฑ์',cat_electronics_desc:'เครื่องใช้ไฟฟ้าในครัวและภายในบ้าน',cat_home_desc:'เฟอร์นิเจอร์ ภาชนะ และของตกแต่ง',cat_industrial_desc:'วัสดุ โครงสร้าง และรายละเอียด',
       aboutKicker:'แนวทางการทำงาน',aboutHeadline:'ติดต่อคนเดียว<br>คุณภาพมาตรฐานเดียว',aboutPara:'ติดต่อและทำงานกับฉันโดยตรงตั้งแต่เริ่มต้นจนส่งมอบงาน ด้วยประสบการณ์ถ่ายภาพมากกว่า 20 ปี ฉันเข้าใจความสำคัญของภาพต่อแบรนด์ของคุณ',aboutFeature1:'รับผิดชอบงานแต่ละโปรเจกต์ด้วยตนเอง',aboutFeature2:'คุณภาพภาพที่สม่ำเสมอทั้งแคตตาล็อก',aboutFeature3:'รองรับงานจำนวนมาก',aboutCta:'พูดคุยเกี่ยวกับโปรเจกต์ ↗',
       capKicker:'มากกว่าภาพนิ่ง',capTitle:'มากกว่าภาพสินค้า',capSub:'รูปแบบเพิ่มเติมสำหรับโฆษณาและอีคอมเมิร์ซ',
       service_video:'วิดีโอสินค้า',service_video_desc:'สินค้าที่เคลื่อนไหว',service_videoGeneration:'สร้างวิดีโอด้วย AI',service_videoGeneration_desc:'ฉากและการเคลื่อนไหวใหม่',service_infographics:'อินโฟกราฟิกและการ์ดสินค้า',service_infographics_desc:'สื่อสารจุดเด่นของสินค้า',service_photoGeneration:'สร้างภาพด้วย AI',service_photoGeneration_desc:'ภาพสินค้าในฉากใหม่',service_layout:'ออกแบบเลย์เอาต์',service_layout_desc:'อัลบั้ม แก้ว ปฏิทิน และงานพิมพ์',
@@ -214,7 +214,7 @@ function mirrorDraft(form){
   const scriptUrl=new URL(document.querySelector('script[src*="/site.js"]')?.src||'/site.js',location.href);
   const siteBase=scriptUrl.pathname.slice(0,scriptUrl.pathname.lastIndexOf('/'));
   let mediaManifest={};
-  try{const response=await fetch(new URL('content/media.json?v=1bd5e60ddd8dcd9e',scriptUrl),{cache:'no-store'});if(response.ok)mediaManifest=await response.json();}catch(_){}
+  try{const response=await fetch(new URL('content/media.json?v=89598fb61bd6a24d',scriptUrl),{cache:'no-store'});if(response.ok)mediaManifest=await response.json();}catch(_){}
   const originalKey=src=>{try{const p=decodeURIComponent(new URL(src,location.href).pathname),i=p.indexOf('/uploads/');return i<0?'':p.slice(i);}catch(_){return '';}};
   function bindOriginalFallback(img){
     if(!img||img.dataset.fallbackBound)return;
@@ -240,7 +240,7 @@ function mirrorDraft(form){
     delete img.dataset.originalTried;
     if(m&&m.variants?.length){
       img.width=m.width;img.height=m.height;
-      img.src=siteBase+m.variants.at(-1).src+'?v=1bd5e60ddd8dcd9e';
+      img.src=siteBase+m.variants.at(-1).src+'?v=89598fb61bd6a24d';
     }else img.src=src;
     bindOriginalFallback(img);
   }
