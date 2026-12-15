@@ -833,22 +833,34 @@ html[lang="th"] :is(.section-heading p,.profile__paragraph,.process__step p,.stu
 /* European homepage: technical specialisms, jewelry/beauty/food, apparel, shoes. */
 .category-list--primary .category-card--primary-left-row3{grid-column:1/7;grid-row:3}
 .category-list--primary .category-card--primary-right-row3{grid-column:7/13;grid-row:3}
-.category-list--primary .category-card--primary-jewelry{grid-column:1/6;grid-row:4/6}
-.category-list--primary .category-card--primary-beauty{grid-column:6/13;grid-row:4}
-.category-list--primary .category-card--primary-food{grid-column:6/13;grid-row:5}
-.category-list--primary .category-card--apparel-first{grid-column:1/5;grid-row:6}
-.category-list--primary .category-card--apparel-second{grid-column:5/9;grid-row:6}
-.category-list--primary .category-card--apparel-third{grid-column:9/13;grid-row:6}
-.category-list--primary .category-card--primary-shoes{grid-column:1/-1;grid-row:7}
+.category-list--primary .category-card--primary-decor-packaging{grid-column:1/5;grid-row:4}
+.category-list--primary .category-card--primary-tools{grid-column:5/9;grid-row:4}
+.category-list--primary .category-card--primary-mechanical{grid-column:9/13;grid-row:4}
+.category-list--primary .category-card--primary-jewelry{grid-column:1/6;grid-row:5/7}
+.category-list--primary .category-card--primary-beauty{grid-column:6/13;grid-row:5}
+.category-list--primary .category-card--primary-food{grid-column:6/13;grid-row:6}
+.category-list--primary .category-card--apparel-first{grid-column:1/5;grid-row:7}
+.category-list--primary .category-card--apparel-second{grid-column:5/9;grid-row:7}
+.category-list--primary .category-card--apparel-third{grid-column:9/13;grid-row:7}
+.category-list--primary .category-card--primary-shoes{grid-column:1/-1;grid-row:8}
 .category-list--primary .category-card--pending{background:#e9e6e0;color:#53504b;box-shadow:none;cursor:default;border:1px solid #ded9d2}
 .category-list--primary .category-card--pending::after{display:none}
 .category-list--primary .category-card--pending .category-card__content{color:inherit}
 .category-list--primary .category-card--pending .category-card__title,.category-list--primary .category-card--pending .category-card__sub{color:inherit}
 .category-list--primary .category-card--primary-jewelry .category-card__image{object-position:50% 40%}
 .category-list--primary :is(.category-card--apparel-first,.category-card--apparel-second,.category-card--apparel-third) .category-card__image{object-position:50% 35%}
-@media(min-width:901px){.category-list.category-list--primary{grid-template-rows:repeat(5,max(245px,29vw)) max(320px,39vw) max(245px,29vw)}}
-@media(min-width:601px) and (max-width:900px){.category-list.category-list--primary{grid-template-rows:repeat(5,clamp(230px,34vw,320px)) clamp(315px,46vw,430px) clamp(230px,34vw,320px)}.category-list--primary :is(.category-card--apparel-first,.category-card--apparel-second,.category-card--apparel-third) .category-card__title{font-size:clamp(20px,2.9vw,30px)}.category-list--primary :is(.category-card--apparel-first,.category-card--apparel-second,.category-card--apparel-third) .category-card__content{inset:auto 12px 14px;gap:8px}}
+@media(min-width:901px){.category-list.category-list--primary{grid-template-rows:repeat(3,max(245px,29vw)) max(220px,21vw) repeat(2,max(245px,29vw)) max(320px,39vw) max(245px,29vw)}}
+@media(min-width:601px) and (max-width:900px){.category-list.category-list--primary{grid-template-rows:repeat(3,clamp(230px,34vw,320px)) clamp(210px,29vw,260px) repeat(2,clamp(230px,34vw,320px)) clamp(315px,46vw,430px) clamp(230px,34vw,320px)}.category-list--primary :is(.category-card--apparel-first,.category-card--apparel-second,.category-card--apparel-third) .category-card__title{font-size:clamp(20px,2.9vw,30px)}.category-list--primary :is(.category-card--apparel-first,.category-card--apparel-second,.category-card--apparel-third) .category-card__content{inset:auto 12px 14px;gap:8px}}
 @media(max-width:600px){.category-list.category-list--primary{grid-template-rows:none}.category-list--primary .category-card{grid-column:auto;grid-row:auto}.category-list--primary :is(.category-card--primary-jewelry,.category-card--apparel-first,.category-card--apparel-second,.category-card--apparel-third){aspect-ratio:4/5;min-height:0}.category-list--primary :is(.category-card--primary-beauty,.category-card--primary-food,.category-card--primary-shoes){aspect-ratio:16/10;min-height:0}}
 
 /* Favor the PC tower on the right of the Electronics cover, without changing the original. */
 .category-list--primary [data-category="consumer-electronics"] .category-card__image{object-position:90% 23%}
+
+@media(min-width:601px) and (max-width:900px){.category-list--primary :is(.category-card--primary-decor-packaging,.category-card--primary-tools,.category-card--primary-mechanical) .category-card__title{font-size:clamp(20px,2.8vw,30px)}.category-list--primary :is(.category-card--primary-decor-packaging,.category-card--primary-tools,.category-card--primary-mechanical) .category-card__content{inset:auto 12px 14px}}
+@media(max-width:600px){.category-list--primary :is(.category-card--primary-decor-packaging,.category-card--primary-tools,.category-card--primary-mechanical){aspect-ratio:16/10;min-height:0}}
+
+/* Visible, compact category service copy; no changes to gallery layout. */
+.gallery-seo-copy{padding:32px var(--pad) 42px;max-width:1000px}.gallery-seo-copy h2{font-size:clamp(22px,3vw,34px);line-height:1.2;margin:0 0 14px;font-weight:500}.gallery-seo-copy p{max-width:76ch;line-height:1.65;margin:0 0 18px}.gallery-seo-copy a{display:inline-block;border-bottom:1px solid currentColor;padding:5px 0}.hero--slideshow p.hero__title,.hero--slideshow h1.hero__subtitle{margin-block:0;font-weight:inherit}.hero--slideshow p.hero__title{font-weight:400}
+
+/* Pre-script layout for the non-editorial fluid gallery. Images stay in the DOM. */
+.gallery-grid.is-static-fluid:not(.is-fluid-ready){grid-auto-rows:auto}.gallery-grid.is-static-fluid:not(.is-fluid-ready)>.fluid-item{height:auto;min-height:0}.gallery-grid.is-static-fluid:not(.is-fluid-ready)>.fluid-item img{height:auto}

@@ -55,6 +55,34 @@
     "source": "/uploads/wear/W13_01.webp",
     "bytes": 37331
   },
+  "EN/mechanical": {
+    "src": "/social/mechanical-en-5546365ff3fcc03a.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/industrial-components/TECH06_01.webp",
+    "bytes": 38762
+  },
+  "EN/tools": {
+    "src": "/social/tools-en-731ffb33b8ff2d08.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/tools/IN01.webp",
+    "bytes": 112936
+  },
+  "EN/decor-packaging": {
+    "src": "/social/decor-packaging-en-656aaadd52b1fcc2.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/decor-packaging/DC01.webp",
+    "bytes": 105863
+  },
+  "EN/food": {
+    "src": "/social/food-en-4826f6e35863cd04.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/food/F01.webp",
+    "bytes": 121547
+  },
   "EN/jewelry": {
     "src": "/social/jewelry-en-5ab121448b9a4b22.jpg",
     "width": 1200,
@@ -138,6 +166,34 @@
     "height": 630,
     "source": "/uploads/wear/W13_01.webp",
     "bytes": 37331
+  },
+  "RU/mechanical": {
+    "src": "/social/mechanical-ru-5546365ff3fcc03a.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/industrial-components/TECH06_01.webp",
+    "bytes": 38762
+  },
+  "RU/tools": {
+    "src": "/social/tools-ru-731ffb33b8ff2d08.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/tools/IN01.webp",
+    "bytes": 112936
+  },
+  "RU/decor-packaging": {
+    "src": "/social/decor-packaging-ru-656aaadd52b1fcc2.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/decor-packaging/DC01.webp",
+    "bytes": 105863
+  },
+  "RU/food": {
+    "src": "/social/food-ru-4826f6e35863cd04.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/food/F01.webp",
+    "bytes": 121547
   },
   "RU/jewelry": {
     "src": "/social/jewelry-ru-5ab121448b9a4b22.jpg",

@@ -102,15 +102,19 @@ function mirrorDraft(form){
 
   const asset = (id, width = 1500) => `https://images.unsplash.com/${id}?w=${width}&q=85`;
   // Only galleries with original portfolio assets are public; draft galleries remain in site.json.
-  const names = ['lighting','home-electricals','electrical-equipment','kids-dress','underwear','shoes-bags','wear','jewelry','beauty','electronics','consumer-electronics'];
+  const names = ['lighting','home-electricals','electrical-equipment','kids-dress','underwear','shoes-bags','wear','jewelry','beauty','electronics','consumer-electronics','food','decor-packaging','tools','mechanical'];
   // Service sample galleries are retained in the editable data but not publicly accessible.
   const services = [];
-  const slugs = {"lighting":"lighting-retouching","home-electricals":"home-electricals-retouching","electrical-equipment":"electrical-equipment-retouching","kids-dress":"kidswear-retouching","underwear":"lingerie-retouching","shoes-bags":"shoes-bags-retouching","wear":"fashion-retouching","jewelry":"jewelry-retouching","beauty":"cosmetics-retouching","electronics":"electronics-retouching","consumer-electronics":"consumer-electronics-retouching"};
+  const slugs = {"lighting":"lighting-retouching","home-electricals":"home-electricals-retouching","electrical-equipment":"electrical-equipment-retouching","kids-dress":"kidswear-retouching","underwear":"lingerie-retouching","shoes-bags":"shoes-bags-retouching","wear":"fashion-retouching","jewelry":"jewelry-retouching","beauty":"cosmetics-retouching","electronics":"electronics-retouching","consumer-electronics":"consumer-electronics-retouching","food":"food-retouching","decor-packaging":"decor-packaging-retouching","tools":"tools-retouching","mechanical":"industrial-components-retouching"};
   const pageLanguage = document.body.dataset.language || 'EN';
   const categoryPath = (id,language=pageLanguage)=>""+(language==='RU'?'/ru/':slugs[id]?'/':'/en/')+(slugs[id]?slugs[id]+'/':'');
   const legacy = location.hash.match(/^#category\/([a-z-]+)$/);
   if(legacy && names.includes(legacy[1])){location.replace(categoryPath(legacy[1]));return;}
   const media = {
+    mechanical:["/uploads/industrial-components/TECH01.webp","/uploads/industrial-components/TECH02.webp","/uploads/industrial-components/TECH03.webp","/uploads/industrial-components/TECH04.webp","/uploads/industrial-components/TECH05.webp","/uploads/industrial-components/TECH06_01.webp","/uploads/industrial-components/TECH06_02.webp","/uploads/industrial-components/TECH06_03.webp","/uploads/industrial-components/TECH06_04.webp","/uploads/industrial-components/TECH06_05.webp"],
+    tools:["/uploads/tools/IN01.webp","/uploads/tools/IN02.webp","/uploads/tools/IN03.webp","/uploads/tools/IN04.webp","/uploads/tools/IN05.webp","/uploads/tools/IN06.webp","/uploads/tools/IN07.webp"],
+    "decor-packaging":["/uploads/decor-packaging/DC01.webp","/uploads/decor-packaging/DC02.webp","/uploads/decor-packaging/DC03.webp","/uploads/decor-packaging/DC04.webp","/uploads/decor-packaging/DC05.webp","/uploads/decor-packaging/DC06.webp","/uploads/decor-packaging/DC07.webp","/uploads/decor-packaging/DC08.webp","/uploads/decor-packaging/DC09.webp"],
+    food:["/uploads/food/F01.webp","/uploads/food/F02.webp","/uploads/food/F03_01.webp","/uploads/food/F03_04.webp","/uploads/food/F05.webp","/uploads/food/F06.webp"],
     lighting:['photo-1540932239986-30128078f3c5','photo-1507473885765-e6ed057f782c','photo-1600607687939-ce8a6c25118c','photo-1542728928-1413d1894ed1','photo-1600210492486-724fe5c67fb0','photo-1600607687920-4e2a09cf159d'],
     jewelry:['photo-1483985988355-763728e1935b'],
     'kids-dress':['photo-1529139574466-a303027c1d8b'],
@@ -208,13 +212,17 @@ function mirrorDraft(form){
   const $ = selector => document.querySelector(selector);
   const $$ = selector => [...document.querySelectorAll(selector)];
   // User-editable data lives in public/content/site.json.
-  let editedContent=window.__PORTFOLIO_CONTENT__ || null;
+  const primaryHost=true;
+  let pageRuntime=null;
+  if(primaryHost&&!window.__PORTFOLIO_CONTENT__){try{pageRuntime=JSON.parse(document.getElementById('portfolio-runtime')?.textContent||'null');}catch(_){}}
+  const staticPage=Boolean(pageRuntime);
+  let editedContent=window.__PORTFOLIO_CONTENT__ || pageRuntime || null;
   if(!editedContent){try{const r=await fetch("/content/site.json",{cache:'no-store'});if(r.ok)editedContent=await r.json()}catch(_e){console.warn('Editable content not loaded; using preview fallbacks')}}
   // Responsive previews generated at build time. Original paths remain in data-photo.
   const scriptUrl=new URL(document.querySelector('script[src*="/site.js"]')?.src||'/site.js',location.href);
   const siteBase=scriptUrl.pathname.slice(0,scriptUrl.pathname.lastIndexOf('/'));
-  let mediaManifest={};
-  try{const response=await fetch(new URL('content/media.json?v=9a37472a36f3e7f1',scriptUrl),{cache:'no-store'});if(response.ok)mediaManifest=await response.json();}catch(_){}
+  let mediaManifest=pageRuntime?.media||{};
+  if(!staticPage){try{const response=await fetch(new URL('content/media.json',scriptUrl));if(response.ok)mediaManifest=await response.json();}catch(_){}}
   const originalKey=src=>{try{const p=decodeURIComponent(new URL(src,location.href).pathname),i=p.indexOf('/uploads/');return i<0?'':p.slice(i);}catch(_){return '';}};
   function bindOriginalFallback(img){
     if(!img||img.dataset.fallbackBound)return;
@@ -223,9 +231,14 @@ function mirrorDraft(form){
       const original=img.dataset.originalSrc;
       if(!original||img.dataset.originalTried==='1')return;
       img.dataset.originalTried='1';
-      img.removeAttribute('srcset');img.removeAttribute('sizes');
+      // Switch the complete responsive candidate list to the original.
+      // Removing srcset first can leave WebKit selecting a failed old candidate.
+      // Keep the same DOM node, so hero and gallery listeners remain intact.
+      img.loading='eager';
       img.style.visibility='';
+      img.srcset=original+' 1x';
       img.src=original;
+      img.removeAttribute('sizes');
     };
     img.addEventListener('error',recover);
     img.addEventListener('load',()=>{img.style.visibility='';});
@@ -233,15 +246,10 @@ function mirrorDraft(form){
   }
   function responsiveImage(img,src,sizes){
     if(!src)return;
+    img.dataset.originalSrc=src;delete img.dataset.originalTried;img.style.visibility='';
     const m=mediaManifest[originalKey(src)];
-    img.dataset.originalSrc=src;
-    img.removeAttribute('srcset');img.removeAttribute('sizes');
-    img.style.visibility='';
-    delete img.dataset.originalTried;
-    if(m&&m.variants?.length){
-      img.width=m.width;img.height=m.height;
-      img.src=siteBase+m.variants.at(-1).src+'?v=9a37472a36f3e7f1';
-    }else img.src=src;
+    if(m&&m.variants?.length){img.width=m.width;img.height=m.height;img.sizes=sizes;img.srcset=m.variants.map(v=>siteBase+v.src+' '+v.width+'w').join(', ');img.src=siteBase+m.variants.at(-1).src;}
+    else{img.removeAttribute('srcset');img.removeAttribute('sizes');img.src=src;}
     bindOriginalFallback(img);
   }
   const imageSizes=id=>id==='lighting'?'(max-width: 760px) 94vw, 90vw':id==='jewelry'?'(max-width: 599px) 94vw, 48vw':'(max-width: 599px) 94vw, (max-width: 1023px) 48vw, 48vw';
@@ -258,6 +266,14 @@ function mirrorDraft(form){
   for(const code of ['RU','EN','TH']) Object.assign(I18N[code],consumerElectronicsLabels[code]);
   const equipmentLabels={"EN":{"cat_electrical-equipment":"Electrical Equipment","cat_electrical-equipment_desc":"Lighting components, switches and installation equipment","detail_electrical-equipment":"Commercial photo retouching for electrical equipment manufacturers and distributors: LED bulbs, floodlights, protection and switching devices, installation boxes, power supplies and cable reels. Precise geometry, clean backgrounds, accurate materials and readable product details.","seoCat_electrical-equipment":"Electrical equipment photo retouching"},"RU":{"cat_electrical-equipment":"Электрика","cat_electrical-equipment_desc":"Лампы, коммутационные устройства и электромонтаж","detail_electrical-equipment":"Предметная ретушь электротехнической продукции для производителей и поставщиков: светодиодные лампы, прожекторы, защитные и коммутационные устройства, монтажные коробки, блоки питания и удлинители. Точная геометрия, чистый фон, достоверные материалы и читаемые детали.","seoCat_electrical-equipment":"Предметная ретушь электротехнической продукции"},"TH":{"cat_electrical-equipment":"อุปกรณ์ไฟฟ้า","cat_electrical-equipment_desc":"หลอดไฟ อุปกรณ์สวิตชิ่ง และอุปกรณ์ติดตั้งไฟฟ้า","detail_electrical-equipment":"รีทัชภาพสินค้าอุปกรณ์ไฟฟ้าสำหรับผู้ผลิตและผู้จัดจำหน่าย หลอดไฟ LED โคมไฟส่องสว่าง อุปกรณ์ป้องกันและสวิตชิ่ง กล่องติดตั้ง แหล่งจ่ายไฟ และปลั๊กพ่วง เน้นรูปทรง พื้นหลังสะอาด วัสดุและรายละเอียดที่ถูกต้อง","seoCat_electrical-equipment":"รีทัชภาพสินค้าอุปกรณ์ไฟฟ้า"}};
   for(const code of ['RU','EN','TH']) Object.assign(I18N[code],equipmentLabels[code]);
+  const foodLabels={"EN":{"cat_food":"Food & Beverages","cat_food_desc":"Food, drinks, color and texture","detail_food":"Food and beverage photo retouching for brands, e-commerce, product catalogs and advertising. Desserts, bottled drinks and food products with natural textures, appetizing color and controlled glass reflections.","seoCat_food":"Food and beverage photo retouching"},"RU":{"cat_food":"Еда и напитки","cat_food_desc":"Еда, напитки, цвет и фактура","detail_food":"Предметная ретушь еды и напитков для брендов, интернет-магазинов, каталогов и рекламы: десерты, напитки в бутылках, натуральные фактуры, аппетитный цвет и контролируемые отражения стекла.","seoCat_food":"Ретушь еды и напитков"},"TH":{"cat_food":"อาหารและเครื่องดื่ม","cat_food_desc":"อาหาร เครื่องดื่ม สีและพื้นผิว","detail_food":"รีทัชภาพอาหารและเครื่องดื่มสำหรับแบรนด์ ร้านค้าออนไลน์ แคตตาล็อก และโฆษณา","seoCat_food":"รีทัชภาพอาหารและเครื่องดื่ม"}};
+  for(const code of ['RU','EN','TH']) Object.assign(I18N[code],foodLabels[code]);
+  const decorLabels={"EN":{"cat_decor-packaging":"Decor & Packaging","cat_decor-packaging_desc":"Decorative objects, gift boxes and packaging","detail_decor-packaging":"Commercial product photo retouching for decor and packaging brands, e-commerce and catalogues. Precise masking, controlled metallic reflections, accurate colours, clean backgrounds and consistent product presentation.","seoCat_decor-packaging":"Decor and packaging photo retouching"},"RU":{"cat_decor-packaging":"Декор и упаковка","cat_decor-packaging_desc":"Предметы декора, подарочные коробки и упаковка","detail_decor-packaging":"Предметная ретушь декора и упаковки для брендов, интернет-магазинов и каталогов. Точная обтравка, контролируемые отражения металла, достоверный цвет, чистый фон и единая подача продукции.","seoCat_decor-packaging":"Предметная ретушь декора и упаковки"},"TH":{"cat_decor-packaging":"ของตกแต่งและบรรจุภัณฑ์","cat_decor-packaging_desc":"ของตกแต่ง กล่องของขวัญ และบรรจุภัณฑ์","detail_decor-packaging":"รีทัชภาพสินค้าของตกแต่งและบรรจุภัณฑ์สำหรับแบรนด์ ร้านค้าออนไลน์ และแคตตาล็อก","seoCat_decor-packaging":"รีทัชภาพของตกแต่งและบรรจุภัณฑ์"}};
+  for(const code of ['RU','EN','TH']) Object.assign(I18N[code],decorLabels[code]);
+  const toolLabels={"EN":{"cat_tools":"Tools","cat_tools_desc":"Hand tools, equipment and technical details","detail_tools":"Commercial product photo retouching for hand tools and technical equipment. Clean backgrounds, accurate geometry, readable details and consistent material finishes.","seoCat_tools":"Tools and equipment photo retouching"},"RU":{"cat_tools":"Инструменты","cat_tools_desc":"Ручные инструменты, оборудование и технические детали","detail_tools":"Предметная ретушь ручных инструментов и технического оборудования. Чистый фон, точная геометрия, читаемые детали и согласованная передача материалов.","seoCat_tools":"Предметная ретушь инструментов и оборудования"},"TH":{"cat_tools":"เครื่องมือ","cat_tools_desc":"เครื่องมือช่าง อุปกรณ์ และรายละเอียด","detail_tools":"รีทัชภาพเครื่องมือช่างและอุปกรณ์ เน้นรูปทรง วัสดุและรายละเอียดที่ชัดเจน","seoCat_tools":"รีทัชภาพเครื่องมือและอุปกรณ์"}};
+  for(const code of ['RU','EN','TH']) Object.assign(I18N[code],toolLabels[code]);
+  const mechanicalLabels={"EN":{"cat_mechanical":"Industrial Components & Hardware","cat_mechanical_desc":"Machined metal, fittings and technical products","detail_mechanical":"Commercial product photo retouching for industrial component and hardware manufacturers, distributors and catalogues. Machined metal, plumbing fittings, heating products, door hardware and filters: controlled reflections, clean edges, accurate geometry and readable technical details.","seoCat_mechanical":"Industrial components and hardware photo retouching"},"RU":{"cat_mechanical":"Промышленные компоненты и фурнитура","cat_mechanical_desc":"Металлические детали, арматура и технические изделия","detail_mechanical":"Предметная ретушь промышленных компонентов и фурнитуры для производителей, поставщиков и каталогов. Металлические детали, сантехническая арматура, отопительные приборы, дверная фурнитура и фильтры: контролируемые отражения, чистые контуры, точная геометрия и читаемые технические детали.","seoCat_mechanical":"Предметная ретушь промышленных компонентов и фурнитуры"},"TH":{"cat_mechanical":"ชิ้นส่วนอุตสาหกรรมและฮาร์ดแวร์","cat_mechanical_desc":"ชิ้นส่วนโลหะ ข้อต่อ และผลิตภัณฑ์ทางเทคนิค","detail_mechanical":"รีทัชภาพชิ้นส่วนอุตสาหกรรมและฮาร์ดแวร์ เน้นรูปทรงที่แม่นยำ พื้นผิวโลหะและรายละเอียด","seoCat_mechanical":"รีทัชภาพชิ้นส่วนอุตสาหกรรมและฮาร์ดแวร์"}};
+  for(const code of ['RU','EN','TH']) Object.assign(I18N[code],mechanicalLabels[code]);
   if(editedContent?.translations){for(const code of ['RU','EN','TH'])Object.assign(I18N[code],editedContent.translations[code]||{});}
   // Hero source files come from the static build's dedicated folder.
   const hero = document.querySelector('.hero--slideshow');
@@ -371,7 +387,7 @@ function mirrorDraft(form){
   function translate(next, rerender=true) {
     lang = enabledLanguages.includes(next) ? next : defaultLanguage;
     document.documentElement.lang = lang.toLowerCase();
-    // Mirror covers are selected by the static build.
+    if(!staticPage)applyCovers(lang);
     $$('[data-i18n]').forEach(el => {
       const key = el.dataset.i18n, val = tr(key);
       if (['aboutHeadline','contactTitle','footerTitle'].includes(key)) el.innerHTML = val;
@@ -429,7 +445,7 @@ function mirrorDraft(form){
     const title=tr(isService?'service_'+id:'cat_'+id);
     const sub=tr(isService?'service_'+id+'_desc':'cat_'+id+'_desc');
     const list=isService?serviceMedia[id]:media[id];
-    $('#gallery-title').textContent=!isService&&lang==='EN'?title+' Retouching':title;
+    $('#gallery-title').textContent=isService?title:(I18N[lang]?.['seoH1_'+id]||(!isService&&lang==='EN'?title+' Retouching':title));
     $('#gallery-kicker').textContent=tr(isService?'serviceKicker':'galleryKicker');
     $('#gallery-desc').textContent=isService?sub+'. '+tr('serviceGalleryDesc'):tr('detail_'+id);
     const tags=$('#gallery-tags');
@@ -476,6 +492,8 @@ function mirrorDraft(form){
     const grid = $('#gallery-grid');
     const editorialRows = !isService && Array.isArray(editedContent?.galleryRows?.[`${type}/${id}`]) ? editedContent.galleryRows[`${type}/${id}`] : null;
     grid.innerHTML=items.join('');
+    const firstGalleryImage=grid.querySelector('.fluid-item img');
+    if(firstGalleryImage){firstGalleryImage.loading='eager';firstGalleryImage.fetchPriority='high';}
     grid.classList.toggle('is-editorial-rows',Boolean(editorialRows && Array.isArray(custom) && custom.length));
     $('#gallery-grid').classList.toggle('is-service',isService);
     $('#gallery-grid').classList.toggle('is-lighting-presentation',type==='category'&&id==='lighting');
@@ -501,7 +519,7 @@ function mirrorDraft(form){
     $('#gallery-grid').querySelectorAll('img').forEach(bindOriginalFallback);
   }
   function addMidInquiry(grid,count){
-    if(count<20)return;
+    if(count<20||grid.querySelector('.gallery-mid-inquiry'))return;
     const children=[...grid.children];let shown=0,target=null;
     for(const el of children){shown+=el.matches('.gallery-row')?el.querySelectorAll('[data-photo]').length:el.matches('[data-photo]')?1:0;if(shown>=12){target=el;break;}}
     if(!target)return;
@@ -557,9 +575,10 @@ function mirrorDraft(form){
   // Semi-automatic grid: intrinsic ratios determine height; featured photos occupy two columns.
   function layoutFluidGrid(){
     const grid=$('#gallery-grid');if(!grid||grid.classList.contains('is-lighting-presentation')||grid.classList.contains('is-editorial-rows'))return;
+    grid.classList.add('is-fluid-ready');
     const style=getComputedStyle(grid);const gap=parseFloat(style.rowGap)||12;
-    const row=10;const width=grid.clientWidth;
-    const cols=width<600?1:width<1024?2:3;
+    const row=10;const width=grid.clientWidth-(parseFloat(style.paddingLeft)||0)-(parseFloat(style.paddingRight)||0);
+    const cols=matchMedia('(max-width:599px)').matches?1:matchMedia('(max-width:1023px)').matches?2:3;
     const cell=(width-gap*(cols-1))/cols;
     grid.querySelectorAll('.fluid-item').forEach(btn=>{
       const img=btn.querySelector('img');const two=btn.classList.contains('featured')&&cols>1;
@@ -679,36 +698,42 @@ function mirrorDraft(form){
   // Avoid browser broken-image badges when demonstration URLs are offline.
   const bindImageFallbacks = root => root.querySelectorAll('img').forEach(bindOriginalFallback);
   bindImageFallbacks(document);
-  translate(defaultLanguage,false);
-  const initialView=currentView();
-  if(initialView){
-    const grid=$('#gallery-grid');
-    const buttons=[...grid.querySelectorAll('[data-photo]')];
-    if(grid.classList.contains('is-editorial-rows')){
-      for(const row of grid.querySelectorAll('.gallery-row')){
-        const items=[...row.querySelectorAll('[data-photo]')];
-        row.classList.remove('ssr-row');
-        row.dataset.count=String(items.length);
-        for(const item of items){
-          const img=item.querySelector('img');
-          const ratio=Number(img?.getAttribute('width'))/Number(img?.getAttribute('height'));
-          item.style.setProperty('--gallery-image-ratio',String(Number.isFinite(ratio)&&ratio>0?ratio:1));
-          if(items.length===1)row.classList.toggle('is-single-portrait',ratio<1);
-        }
-      }
-    }else{
-      grid.replaceChildren(...buttons);
-      const entries=editedContent?.galleries?.['category/'+initialView.id]||[];
-      for(const btn of buttons){
-        const entry=entries.find(e=>(e.srcByLanguage?.[lang]||e.src)===btn.dataset.photo);
-        if(entry?.featured)btn.classList.add('featured');
-        btn.querySelector('img')?.addEventListener('load',layoutFluidGrid,{once:true});
-      }
-      requestAnimationFrame(layoutFluidGrid);
+  function initNavigationWarmup(){
+    const connection=navigator.connection;
+    if(connection?.saveData||/^(slow-2g|2g)$/.test(connection?.effectiveType||''))return;
+    const previews=pageRuntime?.navigation||{},warmed=new Set(),docs=new Set(),pending=new Set();let passiveCount=0;
+    function target(link){if(!link||link.target==='_blank'||link.hasAttribute('download'))return null;const u=new URL(link.href,location.href);return u.origin===location.origin&&u.pathname!==location.pathname&&previews[u.pathname]?u:null;}
+    function warm(u,intent){
+      if(!u)return;
+      const group=Array.isArray(previews[u.pathname])?previews[u.pathname]:[previews[u.pathname]];
+      // Warm the entire first comparison row on intent, not just one member.
+      for(const p of group){if(!p?.srcset||warmed.has(p.src)||warmed.size>=18)continue;if(!intent&&passiveCount>=6)break;if(!intent)passiveCount++;warmed.add(p.src);const im=new Image();im.decoding='async';im.fetchPriority=intent?'auto':'low';im.sizes=p.sizes;im.srcset=p.srcset;pending.add(im);im.onload=im.onerror=()=>pending.delete(im);im.src=p.src;}
+      if(intent&&!docs.has(u.pathname)&&docs.size<8){docs.add(u.pathname);const hint=document.createElement('link');hint.rel='prefetch';hint.as='document';hint.href=u.href;document.head.append(hint);}
     }
-    addMidInquiry(grid,buttons.length);
+    document.addEventListener('pointerover',event=>{if(event.pointerType==='mouse'||event.pointerType==='pen')warm(target(event.target.closest?.('a[href]')),true);},{passive:true});
+    document.addEventListener('focusin',event=>warm(target(event.target.closest?.('a[href]')),true));
+    document.addEventListener('pointerdown',event=>warm(target(event.target.closest?.('a[href]')),true),{passive:true});
+    // Give touch devices a head start only on a few cards actually in view,
+    // after the current page has loaded; never preload the entire portfolio.
+    if(!currentView()&&'IntersectionObserver' in window){
+      const start=()=>{let n=0;const observer=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;observer.unobserve(e.target);if(n>=3){observer.disconnect();break;}n++;warm(target(e.target),false);if(n>=3){observer.disconnect();break;}}},{threshold:0.35});document.querySelectorAll('#portfolio a.category-card').forEach(el=>observer.observe(el));};
+      if(document.readyState==='complete')start();else addEventListener('load',start,{once:true});
+    }
   }
-  route();if(!initialView)initHero();initContactDelivery();track('page_view');
+  if(staticPage){
+    initNavigationWarmup();
+    // The browser already has the final image elements and responsive sources. Never replace them.
+    translate(defaultLanguage,false);
+    const initialView=currentView();
+    if(initialView){
+      const grid=$('#gallery-grid'),buttons=[...grid.querySelectorAll('[data-photo]')];
+      if(grid.classList.contains('is-static-fluid'))layoutFluidGrid();
+      addMidInquiry(grid,buttons.length);
+    }
+    route();if(!initialView)initHero();initContactDelivery();track('page_view');
+  }else{
+  translate(defaultLanguage);route();if(!currentView())initHero();initContactDelivery();track('page_view');
+  }
   for(const el of $$('[data-label]'))el.setAttribute('aria-label',tr(el.dataset.label));
   $('#lightbox-zoom').setAttribute('aria-label',tr('galleryZoom'));
 })();

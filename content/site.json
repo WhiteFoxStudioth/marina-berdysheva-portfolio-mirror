@@ -177,7 +177,38 @@
       "cat_electrical-equipment": "Электрика",
       "cat_electrical-equipment_desc": "Лампы, коммутационные устройства и электромонтаж",
       "detail_electrical-equipment": "Предметная ретушь электротехнической продукции для производителей и поставщиков: светодиодные лампы, прожекторы, защитные и коммутационные устройства, монтажные коробки, блоки питания и удлинители. Точная геометрия, чистый фон, достоверные материалы и читаемые детали.",
-      "seoCat_electrical-equipment": "Предметная ретушь электротехнической продукции"
+      "seoCat_electrical-equipment": "Предметная ретушь электротехнической продукции",
+      "cat_food": "Еда и напитки",
+      "cat_food_desc": "Еда, напитки, цвет и фактура",
+      "detail_food": "Предметная ретушь еды и напитков для брендов, интернет-магазинов, каталогов и рекламы: десерты, напитки в бутылках, натуральные фактуры, аппетитный цвет и контролируемые отражения стекла.",
+      "seoCat_food": "Ретушь еды и напитков",
+      "cat_decor-packaging": "Декор и упаковка",
+      "cat_decor-packaging_desc": "Предметы декора, подарочные коробки и упаковка",
+      "detail_decor-packaging": "Предметная ретушь декора и упаковки для брендов, интернет-магазинов и каталогов. Точная обтравка, контролируемые отражения металла, достоверный цвет, чистый фон и единая подача продукции.",
+      "seoCat_decor-packaging": "Предметная ретушь декора и упаковки",
+      "cat_tools": "Инструменты",
+      "cat_tools_desc": "Ручные инструменты, оборудование и технические детали",
+      "detail_tools": "Предметная ретушь ручных инструментов и технического оборудования. Чистый фон, точная геометрия, читаемые детали и согласованная передача материалов.",
+      "seoCat_tools": "Предметная ретушь инструментов и оборудования",
+      "cat_mechanical": "Промышленные компоненты и фурнитура",
+      "cat_mechanical_desc": "Металлические детали, арматура и технические изделия",
+      "detail_mechanical": "Предметная ретушь промышленных компонентов и фурнитуры для производителей, поставщиков и каталогов. Металлические детали, сантехническая арматура, отопительные приборы, дверная фурнитура и фильтры: контролируемые отражения, чистые контуры, точная геометрия и читаемые технические детали.",
+      "seoCat_mechanical": "Предметная ретушь промышленных компонентов и фурнитуры",
+      "seoH1_lighting": "Предметная ретушь люстр и светильников",
+      "seoH1_home-electricals": "Предметная ретушь электрики для дома",
+      "seoH1_electrical-equipment": "Предметная ретушь электротехнической продукции",
+      "seoH1_consumer-electronics": "Предметная ретушь электроники",
+      "seoH1_electronics": "Предметная ретушь бытовой техники",
+      "seoH1_decor-packaging": "Предметная ретушь декора и упаковки",
+      "seoH1_tools": "Предметная ретушь инструментов и оборудования",
+      "seoH1_mechanical": "Предметная ретушь промышленных деталей и фурнитуры",
+      "seoH1_food": "Предметная ретушь еды и напитков",
+      "seoH1_jewelry": "Предметная ретушь ювелирных изделий",
+      "seoH1_beauty": "Предметная ретушь косметики и ухода",
+      "seoH1_wear": "Предметная ретушь одежды",
+      "seoH1_kids-dress": "Предметная ретушь детской одежды",
+      "seoH1_underwear": "Предметная ретушь нижнего белья",
+      "seoH1_shoes-bags": "Предметная ретушь обуви и сумок"
     },
     "EN": {
       "menu": "MENU",
@@ -368,7 +399,38 @@
       "cat_electrical-equipment": "Electrical Equipment",
       "cat_electrical-equipment_desc": "Lighting components, switches and installation equipment",
       "detail_electrical-equipment": "Commercial photo retouching for electrical equipment manufacturers and distributors: LED bulbs, floodlights, protection and switching devices, installation boxes, power supplies and cable reels. Precise geometry, clean backgrounds, accurate materials and readable product details.",
-      "seoCat_electrical-equipment": "Electrical equipment photo retouching"
+      "seoCat_electrical-equipment": "Electrical equipment photo retouching",
+      "cat_food": "Food & Beverages",
+      "cat_food_desc": "Food, drinks, color and texture",
+      "detail_food": "Food and beverage photo retouching for brands, e-commerce, product catalogs and advertising. Desserts, bottled drinks and food products with natural textures, appetizing color and controlled glass reflections.",
+      "seoCat_food": "Food and beverage photo retouching",
+      "cat_decor-packaging": "Decor & Packaging",
+      "cat_decor-packaging_desc": "Decorative objects, gift boxes and packaging",
+      "detail_decor-packaging": "Commercial product photo retouching for decor and packaging brands, e-commerce and catalogues. Precise masking, controlled metallic reflections, accurate colours, clean backgrounds and consistent product presentation.",
+      "seoCat_decor-packaging": "Decor and packaging photo retouching",
+      "cat_tools": "Tools",
+      "cat_tools_desc": "Hand tools, equipment and technical details",
+      "detail_tools": "Commercial product photo retouching for hand tools and technical equipment. Clean backgrounds, accurate geometry, readable details and consistent material finishes.",
+      "seoCat_tools": "Tools and equipment photo retouching",
+      "cat_mechanical": "Industrial Components & Hardware",
+      "cat_mechanical_desc": "Machined metal, fittings and technical products",
+      "detail_mechanical": "Commercial product photo retouching for industrial component and hardware manufacturers, distributors and catalogues. Machined metal, plumbing fittings, heating products, door hardware and filters: controlled reflections, clean edges, accurate geometry and readable technical details.",
+      "seoCat_mechanical": "Industrial components and hardware photo retouching",
+      "seoH1_lighting": "Lighting & Chandelier Photo Retouching",
+      "seoH1_home-electricals": "Electrical Accessories Photo Retouching",
+      "seoH1_electrical-equipment": "Electrical Equipment Photo Retouching",
+      "seoH1_consumer-electronics": "Consumer Electronics Photo Retouching",
+      "seoH1_electronics": "Household Appliance Photo Retouching",
+      "seoH1_decor-packaging": "Decor & Packaging Photo Retouching",
+      "seoH1_tools": "Hand Tool & Equipment Photo Retouching",
+      "seoH1_mechanical": "Industrial Product & Hardware Photo Retouching",
+      "seoH1_food": "Food & Beverage Photo Retouching",
+      "seoH1_jewelry": "Jewellery Photo Retouching",
+      "seoH1_beauty": "Cosmetics & Beauty Product Photo Retouching",
+      "seoH1_wear": "Apparel & Fashion Photo Retouching",
+      "seoH1_kids-dress": "Kidswear Product Photo Retouching",
+      "seoH1_underwear": "Lingerie & Underwear Photo Retouching",
+      "seoH1_shoes-bags": "Footwear & Bag Photo Retouching"
     },
     "TH": {
       "menu": "เมนู",
@@ -520,7 +582,23 @@
       "cat_electrical-equipment": "อุปกรณ์ไฟฟ้า",
       "cat_electrical-equipment_desc": "หลอดไฟ อุปกรณ์สวิตชิ่ง และอุปกรณ์ติดตั้งไฟฟ้า",
       "detail_electrical-equipment": "รีทัชภาพสินค้าอุปกรณ์ไฟฟ้าสำหรับผู้ผลิตและผู้จัดจำหน่าย หลอดไฟ LED โคมไฟส่องสว่าง อุปกรณ์ป้องกันและสวิตชิ่ง กล่องติดตั้ง แหล่งจ่ายไฟ และปลั๊กพ่วง เน้นรูปทรง พื้นหลังสะอาด วัสดุและรายละเอียดที่ถูกต้อง",
-      "seoCat_electrical-equipment": "รีทัชภาพสินค้าอุปกรณ์ไฟฟ้า"
+      "seoCat_electrical-equipment": "รีทัชภาพสินค้าอุปกรณ์ไฟฟ้า",
+      "cat_food": "อาหารและเครื่องดื่ม",
+      "cat_food_desc": "อาหาร เครื่องดื่ม สีและพื้นผิว",
+      "detail_food": "รีทัชภาพอาหารและเครื่องดื่มสำหรับแบรนด์ ร้านค้าออนไลน์ แคตตาล็อก และโฆษณา",
+      "seoCat_food": "รีทัชภาพอาหารและเครื่องดื่ม",
+      "cat_decor-packaging": "ของตกแต่งและบรรจุภัณฑ์",
+      "cat_decor-packaging_desc": "ของตกแต่ง กล่องของขวัญ และบรรจุภัณฑ์",
+      "detail_decor-packaging": "รีทัชภาพสินค้าของตกแต่งและบรรจุภัณฑ์สำหรับแบรนด์ ร้านค้าออนไลน์ และแคตตาล็อก",
+      "seoCat_decor-packaging": "รีทัชภาพของตกแต่งและบรรจุภัณฑ์",
+      "cat_tools": "เครื่องมือ",
+      "cat_tools_desc": "เครื่องมือช่าง อุปกรณ์ และรายละเอียด",
+      "detail_tools": "รีทัชภาพเครื่องมือช่างและอุปกรณ์ เน้นรูปทรง วัสดุและรายละเอียดที่ชัดเจน",
+      "seoCat_tools": "รีทัชภาพเครื่องมือและอุปกรณ์",
+      "cat_mechanical": "ชิ้นส่วนอุตสาหกรรมและฮาร์ดแวร์",
+      "cat_mechanical_desc": "ชิ้นส่วนโลหะ ข้อต่อ และผลิตภัณฑ์ทางเทคนิค",
+      "detail_mechanical": "รีทัชภาพชิ้นส่วนอุตสาหกรรมและฮาร์ดแวร์ เน้นรูปทรงที่แม่นยำ พื้นผิวโลหะและรายละเอียด",
+      "seoCat_mechanical": "รีทัชภาพชิ้นส่วนอุตสาหกรรมและฮาร์ดแวร์"
     }
   },
   "galleries": {
@@ -2990,8 +3068,8 @@
       {
         "src": "/uploads/jewelry/J01.webp",
         "alt": {
-          "RU": "Ювелирные изделия — J01",
-          "EN": "Jewelry product photography retouching — image 1",
+          "RU": "Кольцо-дорожка из светлого металла с круглыми прозрачными камнями на светлом фоне",
+          "EN": "Silver-toned eternity ring with a row of round clear stones on a pale background",
           "TH": "เครื่องประดับ — J01"
         },
         "featured": false
@@ -2999,8 +3077,8 @@
       {
         "src": "/uploads/jewelry/J01_01.webp",
         "alt": {
-          "RU": "Ювелирные изделия — J01_01",
-          "EN": "Jewelry product photography retouching — image 2",
+          "RU": "Полированное кольцо-дорожка с круглыми прозрачными камнями на бирюзовом градиенте",
+          "EN": "Polished eternity ring with clear round stones on a teal gradient background",
           "TH": "เครื่องประดับ — J01_01"
         },
         "featured": true
@@ -3008,8 +3086,8 @@
       {
         "src": "/uploads/jewelry/J02.webp",
         "alt": {
-          "RU": "Ювелирные изделия — J02",
-          "EN": "Jewelry product photography retouching — image 3",
+          "RU": "Кольцо из металла розового оттенка с крупным прозрачным камнем на розоватом фоне",
+          "EN": "Rose-gold-toned solitaire ring with a clear faceted stone on a pale pink surface",
           "TH": "เครื่องประดับ — J02"
         },
         "featured": false
@@ -3017,8 +3095,8 @@
       {
         "src": "/uploads/jewelry/J02_01.webp",
         "alt": {
-          "RU": "Ювелирные изделия — J02_01",
-          "EN": "Jewelry product photography retouching — image 4",
+          "RU": "Кольцо из металла розового оттенка с проработанными отражениями на белом фоне",
+          "EN": "Rose-gold-toned solitaire ring with refined reflections on a clean white background",
           "TH": "เครื่องประดับ — J02_01"
         },
         "featured": false
@@ -3026,8 +3104,8 @@
       {
         "src": "/uploads/jewelry/J03.webp",
         "alt": {
-          "RU": "Ювелирные изделия — J03",
-          "EN": "Jewelry product photography retouching — image 5",
+          "RU": "Пара подвесных серёг с прямоугольными зелёными камнями на белых подставках",
+          "EN": "Pair of drop earrings with rectangular green stones on white display blocks",
           "TH": "เครื่องประดับ — J03"
         },
         "featured": false
@@ -3035,8 +3113,8 @@
       {
         "src": "/uploads/jewelry/J03_01.webp",
         "alt": {
-          "RU": "Ювелирные изделия — J03_01",
-          "EN": "Jewelry product photography retouching — image 6",
+          "RU": "Серьги с зелёными камнями и проработанной светлой оправой на нейтральной белой подставке",
+          "EN": "Retouched green gemstone drop earrings with bright metal settings and a neutral white display",
           "TH": "เครื่องประดับ — J03_01"
         },
         "featured": false
@@ -3044,8 +3122,8 @@
       {
         "src": "/uploads/jewelry/J04.webp",
         "alt": {
-          "RU": "Ювелирные изделия — J04",
-          "EN": "Jewelry product photography retouching — image 7",
+          "RU": "Серьги из светлого металла с россыпью круглых прозрачных камней и видимыми застёжками",
+          "EN": "Silver-toned cluster earrings with round clear stones and visible lever backs",
           "TH": "เครื่องประดับ — J04"
         },
         "featured": false
@@ -3053,8 +3131,8 @@
       {
         "src": "/uploads/jewelry/J04_01.webp",
         "alt": {
-          "RU": "Ювелирные изделия — J04_01",
-          "EN": "Jewelry product photography retouching — image 8",
+          "RU": "Пара круглых серёг с россыпью камней на белом фоне и полированной металлической поверхностью",
+          "EN": "Pair of round cluster earrings isolated on white with polished reflective metal",
           "TH": "เครื่องประดับ — J04_01"
         },
         "featured": false
@@ -3533,6 +3611,366 @@
         },
         "featured": false
       }
+    ],
+    "category/food": [
+      {
+        "src": "/uploads/food/F01.webp",
+        "width": 2172,
+        "height": 724,
+        "alt": {
+          "EN": "Ice cream desserts arranged on a yellow background",
+          "RU": "Ассорти десертов с мороженым на жёлтом фоне",
+          "TH": "ไอศกรีมหลากรสบนพื้นหลังสีเหลือง"
+        },
+        "featured": true
+      },
+      {
+        "src": "/uploads/food/F02.webp",
+        "width": 3000,
+        "height": 670,
+        "alt": {
+          "EN": "Ice cream desserts on a white background",
+          "RU": "Десерты с мороженым на белом фоне",
+          "TH": "ไอศกรีมบนพื้นหลังสีขาว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/food/F03_01.webp",
+        "width": 3000,
+        "height": 1181,
+        "alt": {
+          "EN": "Five wine bottles on a white background",
+          "RU": "Пять бутылок вина на белом фоне",
+          "TH": "ขวดไวน์ห้าขวดบนพื้นหลังสีขาว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/food/F03_04.webp",
+        "width": 3000,
+        "height": 1181,
+        "alt": {
+          "EN": "Wine bottle collection with soft shadows and reflections",
+          "RU": "Коллекция винных бутылок с мягкими тенями и отражениями",
+          "TH": "ขวดไวน์พร้อมเงาและภาพสะท้อน"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/food/F05.webp",
+        "width": 3000,
+        "height": 2054,
+        "alt": {
+          "EN": "Three glass beverage bottles with different liquids",
+          "RU": "Три стеклянные бутылки с напитками разного цвета",
+          "TH": "ขวดเครื่องดื่มแก้วสามขวด"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/food/F06.webp",
+        "width": 2251,
+        "height": 3000,
+        "alt": {
+          "EN": "Honey dripping from a wooden dipper into a glass jar",
+          "RU": "Мёд стекает с деревянной ложки в стеклянную банку",
+          "TH": "น้ำผึ้งไหลจากไม้ตักลงในขวดแก้ว"
+        },
+        "featured": false
+      }
+    ],
+    "category/decor-packaging": [
+      {
+        "src": "/uploads/decor-packaging/DC01.webp",
+        "width": 3000,
+        "height": 1997,
+        "alt": {
+          "EN": "Festive wreaths and Christmas decorations on dark backgrounds",
+          "RU": "Праздничные венки и новогодний декор на тёмном фоне",
+          "TH": "พวงหรีดและของตกแต่งคริสต์มาสบนพื้นหลังสีเข้ม"
+        },
+        "featured": true
+      },
+      {
+        "src": "/uploads/decor-packaging/DC02.webp",
+        "width": 3000,
+        "height": 1021,
+        "alt": {
+          "EN": "Three Christmas wreaths on a white background",
+          "RU": "Три рождественских венка на белом фоне",
+          "TH": "พวงหรีดคริสต์มาสสามแบบบนพื้นหลังสีขาว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/decor-packaging/DC03.webp",
+        "width": 3000,
+        "height": 691,
+        "alt": {
+          "EN": "Five decorative flower stems on white",
+          "RU": "Пять декоративных цветочных веток на белом фоне",
+          "TH": "ดอกไม้ประดับห้าก้านบนพื้นหลังสีขาว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/decor-packaging/DC04.webp",
+        "width": 3000,
+        "height": 1500,
+        "alt": {
+          "EN": "Christmas rocking horse ornaments and Santa figurine",
+          "RU": "Новогодние украшения в виде лошадок и фигурка Санты",
+          "TH": "ของตกแต่งรูปม้าโยกและซานตาคลอส"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/decor-packaging/DC05.webp",
+        "width": 2508,
+        "height": 2508,
+        "alt": {
+          "EN": "Polished silver-coloured candelabrum",
+          "RU": "Полированный серебристый канделябр",
+          "TH": "เชิงเทียนสีเงินเงา"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/decor-packaging/DC06.webp",
+        "width": 3000,
+        "height": 3000,
+        "alt": {
+          "EN": "White textured round planter",
+          "RU": "Белое круглое кашпо с фактурой",
+          "TH": "กระถางทรงกลมสีขาวมีพื้นผิว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/decor-packaging/DC07.webp",
+        "width": 3000,
+        "height": 2370,
+        "alt": {
+          "EN": "Two carved decorative sculptures",
+          "RU": "Две резные декоративные скульптуры",
+          "TH": "ประติมากรรมแกะสลักสองชิ้น"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/decor-packaging/DC08.webp",
+        "width": 3000,
+        "height": 2958,
+        "alt": {
+          "EN": "Colourful patterned round gift boxes",
+          "RU": "Круглые подарочные коробки с цветными узорами",
+          "TH": "กล่องของขวัญทรงกลมลวดลายสีสันสดใส"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/decor-packaging/DC09.webp",
+        "width": 2219,
+        "height": 2219,
+        "alt": {
+          "EN": "Black round packaging boxes with gold lids",
+          "RU": "Чёрные круглые коробки с золотистыми крышками",
+          "TH": "กล่องบรรจุภัณฑ์ทรงกลมสีดำฝาสีทอง"
+        },
+        "featured": false
+      }
+    ],
+    "category/tools": [
+      {
+        "src": "/uploads/tools/IN01.webp",
+        "width": 1672,
+        "height": 941,
+        "alt": {
+          "EN": "Soldering iron kit with accessories and detail views",
+          "RU": "Набор для пайки с аксессуарами и крупными деталями",
+          "TH": "ชุดหัวแร้งและอุปกรณ์"
+        },
+        "featured": true
+      },
+      {
+        "src": "/uploads/tools/IN02.webp",
+        "width": 3000,
+        "height": 1741,
+        "alt": {
+          "EN": "Black wheeled equipment with flexible hose",
+          "RU": "Чёрное оборудование на колёсах с гибким шлангом",
+          "TH": "อุปกรณ์สีดำพร้อมสายยาง"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/tools/IN03.webp",
+        "width": 3000,
+        "height": 2001,
+        "alt": {
+          "EN": "Three grey industrial components with red accents",
+          "RU": "Три серых промышленных компонента с красными деталями",
+          "TH": "ชิ้นส่วนอุตสาหกรรมสีเทาสามชิ้น"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/tools/IN04.webp",
+        "width": 3000,
+        "height": 739,
+        "alt": {
+          "EN": "Three handheld gas torches",
+          "RU": "Три ручные газовые горелки",
+          "TH": "หัวพ่นไฟสามแบบ"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/tools/IN05.webp",
+        "width": 3000,
+        "height": 1566,
+        "alt": {
+          "EN": "Two cutting tools with blue and black handles",
+          "RU": "Два режущих инструмента с сине-чёрными рукоятками",
+          "TH": "เครื่องมือตัดด้ามสีน้ำเงินและดำ"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/tools/IN06.webp",
+        "width": 1333,
+        "height": 3000,
+        "alt": {
+          "EN": "Hand tools including pliers, wrenches, saw and hammer",
+          "RU": "Ручные инструменты: клещи, ключи, пила и молоток",
+          "TH": "เครื่องมือช่าง คีม ประแจ เลื่อย และค้อน"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/tools/IN07.webp",
+        "width": 3000,
+        "height": 2073,
+        "alt": {
+          "EN": "Four screwdrivers with black and yellow handles",
+          "RU": "Четыре отвёртки с чёрно-жёлтыми рукоятками",
+          "TH": "ไขควงด้ามสีดำและเหลืองสี่อัน"
+        },
+        "featured": false
+      }
+    ],
+    "category/mechanical": [
+      {
+        "src": "/uploads/industrial-components/TECH01.webp",
+        "width": 2087,
+        "height": 2087,
+        "alt": {
+          "EN": "Metal ball valve with black butterfly handle",
+          "RU": "Металлический шаровой кран с чёрной ручкой",
+          "TH": "บอลวาล์วโลหะพร้อมด้ามสีดำ"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/industrial-components/TECH02.webp",
+        "width": 2188,
+        "height": 2188,
+        "alt": {
+          "EN": "Brass threaded tee fitting",
+          "RU": "Латунный резьбовой тройник",
+          "TH": "ข้อต่อสามทางทองเหลือง"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/industrial-components/TECH03.webp",
+        "width": 2213,
+        "height": 2213,
+        "alt": {
+          "EN": "White sectional heating radiator",
+          "RU": "Белый секционный радиатор отопления",
+          "TH": "หม้อน้ำทำความร้อนสีขาว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/industrial-components/TECH04.webp",
+        "width": 3000,
+        "height": 2113,
+        "alt": {
+          "EN": "Chrome and brass door handles and locks",
+          "RU": "Хромированная и латунная дверная фурнитура",
+          "TH": "มือจับประตูและชุดล็อกสีโครมและทองเหลือง"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/industrial-components/TECH05.webp",
+        "width": 2557,
+        "height": 2557,
+        "alt": {
+          "EN": "Pleated air filter with packaging",
+          "RU": "Воздушный фильтр с упаковкой",
+          "TH": "ไส้กรองอากาศพร้อมบรรจุภัณฑ์"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/industrial-components/TECH06_01.webp",
+        "width": 3000,
+        "height": 2000,
+        "alt": {
+          "EN": "Machined steel flanges on a dark background",
+          "RU": "Металлические фланцы на тёмном фоне",
+          "TH": "หน้าแปลนโลหะบนพื้นหลังสีเข้ม"
+        },
+        "featured": true
+      },
+      {
+        "src": "/uploads/industrial-components/TECH06_02.webp",
+        "width": 3000,
+        "height": 2000,
+        "alt": {
+          "EN": "Machined cylindrical metal components",
+          "RU": "Цилиндрические металлические детали",
+          "TH": "ชิ้นส่วนโลหะทรงกระบอก"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/industrial-components/TECH06_03.webp",
+        "width": 3000,
+        "height": 2001,
+        "alt": {
+          "EN": "Machined metal blocks with threaded openings",
+          "RU": "Металлические детали с резьбовыми отверстиями",
+          "TH": "ชิ้นส่วนโลหะพร้อมช่องเกลียว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/industrial-components/TECH06_04.webp",
+        "width": 3000,
+        "height": 1999,
+        "alt": {
+          "EN": "Two machined metal flanges",
+          "RU": "Два обработанных металлических фланца",
+          "TH": "หน้าแปลนโลหะสองชิ้น"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/industrial-components/TECH06_05.webp",
+        "width": 3000,
+        "height": 2001,
+        "alt": {
+          "EN": "Machined metal flange assembly",
+          "RU": "Узел из металлических фланцев",
+          "TH": "ชุดหน้าแปลนโลหะ"
+        },
+        "featured": false
+      }
     ]
   },
   "covers": {
@@ -3553,7 +3991,11 @@
     "category/jewelry": "/uploads/jewelry/J01_01.webp",
     "category/home-electricals": "/uploads/electric-house/EH01.webp",
     "category/consumer-electronics": "/uploads/electronics/ELE01_01.webp",
-    "category/electrical-equipment": "/uploads/electric/EL01.webp"
+    "category/electrical-equipment": "/uploads/electric/EL01.webp",
+    "category/food": "/uploads/food/F01.webp",
+    "category/decor-packaging": "/uploads/decor-packaging/DC01.webp",
+    "category/tools": "/uploads/tools/IN01.webp",
+    "category/mechanical": "/uploads/industrial-components/TECH06_01.webp"
   },
   "hero": {
     "intervalMs": 12000,
@@ -3979,6 +4421,94 @@
       [
         "EL13.webp",
         "EL14.webp"
+      ]
+    ],
+    "category/food": [
+      [
+        "F01.webp"
+      ],
+      [
+        "F02.webp"
+      ],
+      [
+        "F03_01.webp"
+      ],
+      [
+        "F03_04.webp"
+      ],
+      [
+        "F05.webp"
+      ],
+      [
+        "F06.webp"
+      ]
+    ],
+    "category/decor-packaging": [
+      [
+        "DC01.webp"
+      ],
+      [
+        "DC02.webp"
+      ],
+      [
+        "DC03.webp"
+      ],
+      [
+        "DC04.webp"
+      ],
+      [
+        "DC05.webp",
+        "DC06.webp"
+      ],
+      [
+        "DC07.webp",
+        "DC08.webp",
+        "DC09.webp"
+      ]
+    ],
+    "category/tools": [
+      [
+        "IN01.webp"
+      ],
+      [
+        "IN02.webp"
+      ],
+      [
+        "IN03.webp"
+      ],
+      [
+        "IN04.webp"
+      ],
+      [
+        "IN05.webp"
+      ],
+      [
+        "IN06.webp"
+      ],
+      [
+        "IN07.webp"
+      ]
+    ],
+    "category/mechanical": [
+      [
+        "TECH01.webp",
+        "TECH02.webp",
+        "TECH03.webp"
+      ],
+      [
+        "TECH04.webp",
+        "TECH05.webp"
+      ],
+      [
+        "TECH06_01.webp"
+      ],
+      [
+        "TECH06_02.webp",
+        "TECH06_03.webp"
+      ],
+      [
+        "TECH06_04.webp",
+        "TECH06_05.webp"
       ]
     ]
   },
