@@ -102,10 +102,10 @@ function mirrorDraft(form){
 
   const asset = (id, width = 1500) => `https://images.unsplash.com/${id}?w=${width}&q=85`;
   // Only galleries with original portfolio assets are public; draft galleries remain in site.json.
-  const names = ['lighting','home-electricals','kids-dress','underwear','shoes-bags','wear','jewelry','beauty','electronics'];
+  const names = ['lighting','home-electricals','electrical-equipment','kids-dress','underwear','shoes-bags','wear','jewelry','beauty','electronics','consumer-electronics'];
   // Service sample galleries are retained in the editable data but not publicly accessible.
   const services = [];
-  const slugs = {"lighting":"lighting-retouching","home-electricals":"home-electricals-retouching","kids-dress":"kidswear-retouching","underwear":"lingerie-retouching","shoes-bags":"shoes-bags-retouching","wear":"fashion-retouching","jewelry":"jewelry-retouching","beauty":"cosmetics-retouching","electronics":"electronics-retouching"};
+  const slugs = {"lighting":"lighting-retouching","home-electricals":"home-electricals-retouching","electrical-equipment":"electrical-equipment-retouching","kids-dress":"kidswear-retouching","underwear":"lingerie-retouching","shoes-bags":"shoes-bags-retouching","wear":"fashion-retouching","jewelry":"jewelry-retouching","beauty":"cosmetics-retouching","electronics":"electronics-retouching","consumer-electronics":"consumer-electronics-retouching"};
   const pageLanguage = document.body.dataset.language || 'EN';
   const categoryPath = (id,language=pageLanguage)=>""+(language==='RU'?'/ru/':slugs[id]?'/':'/en/')+(slugs[id]?slugs[id]+'/':'');
   const legacy = location.hash.match(/^#category\/([a-z-]+)$/);
@@ -214,7 +214,7 @@ function mirrorDraft(form){
   const scriptUrl=new URL(document.querySelector('script[src*="/site.js"]')?.src||'/site.js',location.href);
   const siteBase=scriptUrl.pathname.slice(0,scriptUrl.pathname.lastIndexOf('/'));
   let mediaManifest={};
-  try{const response=await fetch(new URL('content/media.json?v=11e006af618531fd',scriptUrl),{cache:'no-store'});if(response.ok)mediaManifest=await response.json();}catch(_){}
+  try{const response=await fetch(new URL('content/media.json?v=9a37472a36f3e7f1',scriptUrl),{cache:'no-store'});if(response.ok)mediaManifest=await response.json();}catch(_){}
   const originalKey=src=>{try{const p=decodeURIComponent(new URL(src,location.href).pathname),i=p.indexOf('/uploads/');return i<0?'':p.slice(i);}catch(_){return '';}};
   function bindOriginalFallback(img){
     if(!img||img.dataset.fallbackBound)return;
@@ -240,7 +240,7 @@ function mirrorDraft(form){
     delete img.dataset.originalTried;
     if(m&&m.variants?.length){
       img.width=m.width;img.height=m.height;
-      img.src=siteBase+m.variants.at(-1).src+'?v=11e006af618531fd';
+      img.src=siteBase+m.variants.at(-1).src+'?v=9a37472a36f3e7f1';
     }else img.src=src;
     bindOriginalFallback(img);
   }
@@ -254,6 +254,10 @@ function mirrorDraft(form){
   for(const code of ['RU','EN','TH'])Object.assign(I18N[code],profileLabels[code]);
   const electricalLabels={"RU":{"cat_home-electricals":"Электрика для дома","cat_home-electricals_desc":"Розетки, выключатели, трековое освещение и аксессуары","detail_home-electricals":"Предметная ретушь розеток, выключателей, электротехнических аксессуаров, трековых и встраиваемых светильников. Точная геометрия, отделка материалов, контролируемые отражения и реалистичное свечение.","seoCat_home-electricals":"Ретушь электротоваров для дома"},"EN":{"cat_home-electricals":"Home Electricals","cat_home-electricals_desc":"Switches, sockets, track lighting and accessories","detail_home-electricals":"Commercial product retouching for switches, sockets, electrical accessories, track and recessed lighting. Accurate geometry, material finishes, controlled reflections and realistic illumination.","seoCat_home-electricals":"Home electrical product photo retouching"},"TH":{"cat_home-electricals":"อุปกรณ์ไฟฟ้าภายในบ้าน","cat_home-electricals_desc":"สวิตช์ เต้ารับ ไฟราง และอุปกรณ์ไฟฟ้า","detail_home-electricals":"รีทัชภาพสินค้าอุปกรณ์ไฟฟ้า สวิตช์ เต้ารับ ไฟรางและโคมไฟฝังฝ้า เน้นรูปทรง พื้นผิว เงาสะท้อน และแสงที่สมจริง","seoCat_home-electricals":"รีทัชภาพสินค้าอุปกรณ์ไฟฟ้าภายในบ้าน"}};
   for(const code of ['RU','EN','TH']) Object.assign(I18N[code],electricalLabels[code]);
+  const consumerElectronicsLabels={"EN":{"cat_consumer-electronics":"Electronics","cat_consumer-electronics_desc":"Computers, audio, gadgets and personal devices","detail_consumer-electronics":"Commercial electronics product photo retouching for manufacturers, online stores and catalogs: computers, peripherals, audio, wearable technology and personal devices. Accurate geometry, materials, lighting and product detail.","seoCat_consumer-electronics":"Electronics product photo retouching"},"RU":{"cat_consumer-electronics":"Электроника","cat_consumer-electronics_desc":"Компьютеры, аудио, гаджеты и персональные устройства","detail_consumer-electronics":"Коммерческая предметная ретушь электроники для производителей, интернет-магазинов и каталогов: компьютеры, периферия, аудиотехника, носимые и персональные устройства. Точная геометрия, фактуры, подсветка и детали.","seoCat_consumer-electronics":"Предметная ретушь электроники"},"TH":{"cat_consumer-electronics":"อุปกรณ์อิเล็กทรอนิกส์","cat_consumer-electronics_desc":"คอมพิวเตอร์ เครื่องเสียง แกดเจ็ต และอุปกรณ์ส่วนบุคคล","detail_consumer-electronics":"รีทัชภาพสินค้าอิเล็กทรอนิกส์สำหรับแบรนด์ ผู้ผลิต และแคตตาล็อก คอมพิวเตอร์ อุปกรณ์ต่อพ่วง เครื่องเสียง และอุปกรณ์ส่วนบุคคล เน้นรูปทรง วัสดุ แสง และรายละเอียด","seoCat_consumer-electronics":"รีทัชภาพสินค้าอิเล็กทรอนิกส์"}};
+  for(const code of ['RU','EN','TH']) Object.assign(I18N[code],consumerElectronicsLabels[code]);
+  const equipmentLabels={"EN":{"cat_electrical-equipment":"Electrical Equipment","cat_electrical-equipment_desc":"Lighting components, switches and installation equipment","detail_electrical-equipment":"Commercial photo retouching for electrical equipment manufacturers and distributors: LED bulbs, floodlights, protection and switching devices, installation boxes, power supplies and cable reels. Precise geometry, clean backgrounds, accurate materials and readable product details.","seoCat_electrical-equipment":"Electrical equipment photo retouching"},"RU":{"cat_electrical-equipment":"Электрика","cat_electrical-equipment_desc":"Лампы, коммутационные устройства и электромонтаж","detail_electrical-equipment":"Предметная ретушь электротехнической продукции для производителей и поставщиков: светодиодные лампы, прожекторы, защитные и коммутационные устройства, монтажные коробки, блоки питания и удлинители. Точная геометрия, чистый фон, достоверные материалы и читаемые детали.","seoCat_electrical-equipment":"Предметная ретушь электротехнической продукции"},"TH":{"cat_electrical-equipment":"อุปกรณ์ไฟฟ้า","cat_electrical-equipment_desc":"หลอดไฟ อุปกรณ์สวิตชิ่ง และอุปกรณ์ติดตั้งไฟฟ้า","detail_electrical-equipment":"รีทัชภาพสินค้าอุปกรณ์ไฟฟ้าสำหรับผู้ผลิตและผู้จัดจำหน่าย หลอดไฟ LED โคมไฟส่องสว่าง อุปกรณ์ป้องกันและสวิตชิ่ง กล่องติดตั้ง แหล่งจ่ายไฟ และปลั๊กพ่วง เน้นรูปทรง พื้นหลังสะอาด วัสดุและรายละเอียดที่ถูกต้อง","seoCat_electrical-equipment":"รีทัชภาพสินค้าอุปกรณ์ไฟฟ้า"}};
+  for(const code of ['RU','EN','TH']) Object.assign(I18N[code],equipmentLabels[code]);
   if(editedContent?.translations){for(const code of ['RU','EN','TH'])Object.assign(I18N[code],editedContent.translations[code]||{});}
   // Hero source files come from the static build's dedicated folder.
   const hero = document.querySelector('.hero--slideshow');

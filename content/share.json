@@ -20,6 +20,13 @@
     "source": "/uploads/electric-house/EH01.webp",
     "bytes": 36298
   },
+  "EN/electrical-equipment": {
+    "src": "/social/electrical-equipment-en-f42f1b5899f5fdd2.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/electric/EL01.webp",
+    "bytes": 25543
+  },
   "EN/kids-dress": {
     "src": "/social/kids-dress-en-39ffb9cd34a16782.jpg",
     "width": 1200,
@@ -62,6 +69,13 @@
     "source": "/uploads/cosmetics/C04_01.webp",
     "bytes": 78054
   },
+  "EN/consumer-electronics": {
+    "src": "/social/consumer-electronics-en-26ae1062920dca35.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/electronics/ELE01_01.webp",
+    "bytes": 83879
+  },
   "EN/electronics": {
     "src": "/social/electronics-en-def1a10c0432f2ea.jpg",
     "width": 1200,
@@ -89,6 +103,13 @@
     "height": 630,
     "source": "/uploads/electric-house/EH01.webp",
     "bytes": 36298
+  },
+  "RU/electrical-equipment": {
+    "src": "/social/electrical-equipment-ru-f42f1b5899f5fdd2.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/electric/EL01.webp",
+    "bytes": 25543
   },
   "RU/kids-dress": {
     "src": "/social/kids-dress-ru-39ffb9cd34a16782.jpg",
@@ -131,6 +152,13 @@
     "height": 630,
     "source": "/uploads/cosmetics/C04_01.webp",
     "bytes": 78054
+  },
+  "RU/consumer-electronics": {
+    "src": "/social/consumer-electronics-ru-26ae1062920dca35.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/electronics/ELE01_01.webp",
+    "bytes": 83879
   },
   "RU/electronics": {
     "src": "/social/electronics-ru-def1a10c0432f2ea.jpg",

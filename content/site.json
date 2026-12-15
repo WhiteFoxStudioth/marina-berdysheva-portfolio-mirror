@@ -169,7 +169,15 @@
       "cat_home-electricals": "Электрика для дома",
       "cat_home-electricals_desc": "Розетки, выключатели, трековое освещение и аксессуары",
       "detail_home-electricals": "Предметная ретушь розеток, выключателей, электротехнических аксессуаров, трековых и встраиваемых светильников. Точная геометрия, отделка материалов, контролируемые отражения и реалистичное свечение.",
-      "seoCat_home-electricals": "Ретушь электротоваров для дома"
+      "seoCat_home-electricals": "Ретушь электротоваров для дома",
+      "cat_consumer-electronics": "Электроника",
+      "cat_consumer-electronics_desc": "Компьютеры, аудио, гаджеты и персональные устройства",
+      "detail_consumer-electronics": "Коммерческая предметная ретушь электроники для производителей, интернет-магазинов и каталогов: компьютеры, периферия, аудиотехника, носимые и персональные устройства. Точная геометрия, фактуры, подсветка и детали.",
+      "seoCat_consumer-electronics": "Предметная ретушь электроники",
+      "cat_electrical-equipment": "Электрика",
+      "cat_electrical-equipment_desc": "Лампы, коммутационные устройства и электромонтаж",
+      "detail_electrical-equipment": "Предметная ретушь электротехнической продукции для производителей и поставщиков: светодиодные лампы, прожекторы, защитные и коммутационные устройства, монтажные коробки, блоки питания и удлинители. Точная геометрия, чистый фон, достоверные материалы и читаемые детали.",
+      "seoCat_electrical-equipment": "Предметная ретушь электротехнической продукции"
     },
     "EN": {
       "menu": "MENU",
@@ -352,7 +360,15 @@
       "cat_home-electricals": "Home Electricals",
       "cat_home-electricals_desc": "Switches, sockets, track lighting and accessories",
       "detail_home-electricals": "Commercial product retouching for switches, sockets, electrical accessories, track and recessed lighting. Accurate geometry, material finishes, controlled reflections and realistic illumination.",
-      "seoCat_home-electricals": "Home electrical product photo retouching"
+      "seoCat_home-electricals": "Home electrical product photo retouching",
+      "cat_consumer-electronics": "Electronics",
+      "cat_consumer-electronics_desc": "Computers, audio, gadgets and personal devices",
+      "detail_consumer-electronics": "Commercial electronics product photo retouching for manufacturers, online stores and catalogs: computers, peripherals, audio, wearable technology and personal devices. Accurate geometry, materials, lighting and product detail.",
+      "seoCat_consumer-electronics": "Electronics product photo retouching",
+      "cat_electrical-equipment": "Electrical Equipment",
+      "cat_electrical-equipment_desc": "Lighting components, switches and installation equipment",
+      "detail_electrical-equipment": "Commercial photo retouching for electrical equipment manufacturers and distributors: LED bulbs, floodlights, protection and switching devices, installation boxes, power supplies and cable reels. Precise geometry, clean backgrounds, accurate materials and readable product details.",
+      "seoCat_electrical-equipment": "Electrical equipment photo retouching"
     },
     "TH": {
       "menu": "เมนู",
@@ -496,7 +512,15 @@
       "cat_home-electricals": "อุปกรณ์ไฟฟ้าภายในบ้าน",
       "cat_home-electricals_desc": "สวิตช์ เต้ารับ ไฟราง และอุปกรณ์ไฟฟ้า",
       "detail_home-electricals": "รีทัชภาพสินค้าอุปกรณ์ไฟฟ้า สวิตช์ เต้ารับ ไฟรางและโคมไฟฝังฝ้า เน้นรูปทรง พื้นผิว เงาสะท้อน และแสงที่สมจริง",
-      "seoCat_home-electricals": "รีทัชภาพสินค้าอุปกรณ์ไฟฟ้าภายในบ้าน"
+      "seoCat_home-electricals": "รีทัชภาพสินค้าอุปกรณ์ไฟฟ้าภายในบ้าน",
+      "cat_consumer-electronics": "อุปกรณ์อิเล็กทรอนิกส์",
+      "cat_consumer-electronics_desc": "คอมพิวเตอร์ เครื่องเสียง แกดเจ็ต และอุปกรณ์ส่วนบุคคล",
+      "detail_consumer-electronics": "รีทัชภาพสินค้าอิเล็กทรอนิกส์สำหรับแบรนด์ ผู้ผลิต และแคตตาล็อก คอมพิวเตอร์ อุปกรณ์ต่อพ่วง เครื่องเสียง และอุปกรณ์ส่วนบุคคล เน้นรูปทรง วัสดุ แสง และรายละเอียด",
+      "seoCat_consumer-electronics": "รีทัชภาพสินค้าอิเล็กทรอนิกส์",
+      "cat_electrical-equipment": "อุปกรณ์ไฟฟ้า",
+      "cat_electrical-equipment_desc": "หลอดไฟ อุปกรณ์สวิตชิ่ง และอุปกรณ์ติดตั้งไฟฟ้า",
+      "detail_electrical-equipment": "รีทัชภาพสินค้าอุปกรณ์ไฟฟ้าสำหรับผู้ผลิตและผู้จัดจำหน่าย หลอดไฟ LED โคมไฟส่องสว่าง อุปกรณ์ป้องกันและสวิตชิ่ง กล่องติดตั้ง แหล่งจ่ายไฟ และปลั๊กพ่วง เน้นรูปทรง พื้นหลังสะอาด วัสดุและรายละเอียดที่ถูกต้อง",
+      "seoCat_electrical-equipment": "รีทัชภาพสินค้าอุปกรณ์ไฟฟ้า"
     }
   },
   "galleries": {
@@ -3199,6 +3223,316 @@
         },
         "featured": false
       }
+    ],
+    "category/consumer-electronics": [
+      {
+        "src": "/uploads/electronics/ELE01_01.webp",
+        "alt": {
+          "EN": "RGB gaming computer and desktop setup",
+          "RU": "Игровой компьютер с RGB-подсветкой и рабочее место",
+          "TH": "คอมพิวเตอร์เกมมิ่งพร้อมไฟ RGB และชุดโต๊ะคอมพิวเตอร์"
+        },
+        "featured": true
+      },
+      {
+        "src": "/uploads/electronics/ELE01_02.webp",
+        "alt": {
+          "EN": "Gaming PC with illuminated cooling fans",
+          "RU": "Игровой ПК с подсветкой вентиляторов",
+          "TH": "พีซีเกมมิ่งพร้อมพัดลมไฟ RGB"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE01_03.webp",
+        "alt": {
+          "EN": "Black gaming PC tower with RGB lighting",
+          "RU": "Чёрный игровой системный блок с RGB-подсветкой",
+          "TH": "เคสพีซีเกมมิ่งสีดำพร้อมไฟ RGB"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE01_04.webp",
+        "alt": {
+          "EN": "Compact gaming PC tower on a dark background",
+          "RU": "Компактный игровой системный блок на тёмном фоне",
+          "TH": "เคสพีซีเกมมิ่งขนาดกะทัดรัดบนพื้นหลังสีเข้ม"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE02.webp",
+        "alt": {
+          "EN": "RGB backlit gaming keyboard",
+          "RU": "Игровая клавиатура с RGB-подсветкой",
+          "TH": "คีย์บอร์ดเกมมิ่งพร้อมไฟ RGB"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE03.webp",
+        "alt": {
+          "EN": "Black computer keyboard",
+          "RU": "Чёрная компьютерная клавиатура",
+          "TH": "คีย์บอร์ดคอมพิวเตอร์สีดำ"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE04.webp",
+        "alt": {
+          "EN": "Portable speaker from multiple angles with RGB illumination",
+          "RU": "Портативная колонка в разных ракурсах с RGB-подсветкой",
+          "TH": "ลำโพงพกพาหลายมุมพร้อมไฟ RGB"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE05.webp",
+        "alt": {
+          "EN": "Electric grooming kit with trimmer and attachments",
+          "RU": "Электрический набор для ухода с триммером и насадками",
+          "TH": "ชุดอุปกรณ์ดูแลตัวเองไฟฟ้าพร้อมหัวตัด"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE06.webp",
+        "alt": {
+          "EN": "Display screen and detailed product views",
+          "RU": "Экран и детальные ракурсы устройства",
+          "TH": "หน้าจอและภาพรายละเอียดสินค้า"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE07.webp",
+        "alt": {
+          "EN": "Red portable radio in product and lifestyle views",
+          "RU": "Красный переносной радиоприёмник в предметной и интерьерной съёмке",
+          "TH": "วิทยุพกพาสีแดงในภาพสินค้าและไลฟ์สไตล์"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE08.webp",
+        "alt": {
+          "EN": "Massage gun product and lifestyle series",
+          "RU": "Массажный пистолет в предметной и имиджевой серии",
+          "TH": "ปืนนวดในชุดภาพสินค้าและไลฟ์สไตล์"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE09.webp",
+        "alt": {
+          "EN": "Handheld beauty device in a lifestyle series",
+          "RU": "Портативный бьюти-прибор в имиджевой серии",
+          "TH": "อุปกรณ์ดูแลความงามแบบพกพาในภาพไลฟ์สไตล์"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE10.webp",
+        "alt": {
+          "EN": "Wearable electronic muscle stimulation device",
+          "RU": "Носимый электронный миостимулятор",
+          "TH": "อุปกรณ์กระตุ้นกล้ามเนื้อไฟฟ้าแบบสวมใส่"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE11.webp",
+        "alt": {
+          "EN": "Red electric massager and lifestyle images",
+          "RU": "Красный электрический массажёр и имиджевые кадры",
+          "TH": "เครื่องนวดไฟฟ้าสีแดงและภาพไลฟ์สไตล์"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE12.webp",
+        "alt": {
+          "EN": "Wireless earbuds and charging case",
+          "RU": "Беспроводные наушники и зарядный кейс",
+          "TH": "หูฟังไร้สายและเคสชาร์จ"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE13.webp",
+        "alt": {
+          "EN": "Hair dryer and lifestyle product series",
+          "RU": "Фен и имиджевая серия товара",
+          "TH": "ไดร์เป่าผมและชุดภาพไลฟ์สไตล์"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE14.webp",
+        "alt": {
+          "EN": "Fitness tracker and wearable technology lifestyle series",
+          "RU": "Фитнес-браслет в имиджевой серии",
+          "TH": "สายรัดข้อมือฟิตเนสในชุดภาพไลฟ์สไตล์"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE15.webp",
+        "alt": {
+          "EN": "Electric toothbrush and lifestyle images",
+          "RU": "Электрическая зубная щётка и имиджевые кадры",
+          "TH": "แปรงสีฟันไฟฟ้าและภาพไลฟ์สไตล์"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE16.webp",
+        "alt": {
+          "EN": "Floor cleaning device and product demonstration",
+          "RU": "Устройство для уборки пола и демонстрация товара",
+          "TH": "อุปกรณ์ทำความสะอาดพื้นและภาพสาธิตสินค้า"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electronics/ELE17.webp",
+        "alt": {
+          "EN": "Kitchen product lifestyle series",
+          "RU": "Имиджевая серия кухонного изделия",
+          "TH": "ชุดภาพไลฟ์สไตล์สินค้าในครัว"
+        },
+        "featured": false
+      }
+    ],
+    "category/electrical-equipment": [
+      {
+        "src": "/uploads/electric/EL01.webp",
+        "alt": {
+          "EN": "LED bulbs in five shapes",
+          "RU": "Светодиодные лампы пяти форм",
+          "TH": "หลอดไฟ LED ห้ารูปทรง"
+        },
+        "featured": true
+      },
+      {
+        "src": "/uploads/electric/EL02.webp",
+        "alt": {
+          "EN": "Assortment of portable work lights and flashlights",
+          "RU": "Ассортимент переносных рабочих светильников и фонарей",
+          "TH": "ไฟส่องสว่างสำหรับงานและไฟฉายแบบพกพาหลายรุ่น"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric/EL03.webp",
+        "alt": {
+          "EN": "Two rectangular LED floodlights",
+          "RU": "Два прямоугольных светодиодных прожектора",
+          "TH": "โคมไฟสปอร์ตไลท์ LED ทรงสี่เหลี่ยมสองรุ่น"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric/EL04.webp",
+        "alt": {
+          "EN": "Wireless doorbell and receiver",
+          "RU": "Беспроводной дверной звонок с приёмником",
+          "TH": "กริ่งประตูไร้สายและตัวรับสัญญาณ"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric/EL05.webp",
+        "alt": {
+          "EN": "Modular electrical protection devices",
+          "RU": "Модульные устройства электрозащиты",
+          "TH": "อุปกรณ์ป้องกันระบบไฟฟ้าแบบโมดูลาร์"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric/EL06.webp",
+        "alt": {
+          "EN": "Industrial electrical switching devices",
+          "RU": "Промышленные коммутационные устройства",
+          "TH": "อุปกรณ์สวิตชิ่งไฟฟ้าสำหรับงานอุตสาหกรรม"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric/EL07.webp",
+        "alt": {
+          "EN": "Brass electrical terminal busbar",
+          "RU": "Латунная клеммная шина",
+          "TH": "บัสบาร์ขั้วต่อไฟฟ้าทองเหลือง"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric/EL08.webp",
+        "alt": {
+          "EN": "Orange electrical junction boxes in multiple views",
+          "RU": "Оранжевые распределительные коробки в разных ракурсах",
+          "TH": "กล่องพักสายไฟสีส้มหลายมุมมอง"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric/EL09.webp",
+        "alt": {
+          "EN": "Blue electrical installation boxes",
+          "RU": "Синие электромонтажные коробки",
+          "TH": "กล่องติดตั้งอุปกรณ์ไฟฟ้าสีน้ำเงิน"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric/EL10.webp",
+        "alt": {
+          "EN": "Two electrical power supplies",
+          "RU": "Два блока питания",
+          "TH": "แหล่งจ่ายไฟสองรุ่น"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric/EL11.webp",
+        "alt": {
+          "EN": "Voltage regulation equipment with digital displays",
+          "RU": "Оборудование стабилизации напряжения с цифровыми дисплеями",
+          "TH": "อุปกรณ์ควบคุมแรงดันไฟฟ้าพร้อมจอแสดงผล"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric/EL12.webp",
+        "alt": {
+          "EN": "Electrical extension cable reels",
+          "RU": "Катушки с электрическими удлинителями",
+          "TH": "ปลั๊กพ่วงแบบม้วนสาย"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric/EL13.webp",
+        "alt": {
+          "EN": "Red protected power strip in three views",
+          "RU": "Красный удлинитель с защитными крышками в трёх ракурсах",
+          "TH": "ปลั๊กพ่วงสีแดงพร้อมฝาปิดสามมุมมอง"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric/EL14.webp",
+        "alt": {
+          "EN": "White protective hard hat",
+          "RU": "Белая защитная каска",
+          "TH": "หมวกนิรภัยสีขาว"
+        },
+        "featured": false
+      }
     ]
   },
   "covers": {
@@ -3217,7 +3551,9 @@
     "service/photoGeneration": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1300&q=78",
     "service/layout": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=1300&q=78",
     "category/jewelry": "/uploads/jewelry/J01_01.webp",
-    "category/home-electricals": "/uploads/electric-house/EH01.webp"
+    "category/home-electricals": "/uploads/electric-house/EH01.webp",
+    "category/consumer-electronics": "/uploads/electronics/ELE01_01.webp",
+    "category/electrical-equipment": "/uploads/electric/EL01.webp"
   },
   "hero": {
     "intervalMs": 12000,
@@ -3547,6 +3883,102 @@
       ],
       [
         "EH14.webp"
+      ]
+    ],
+    "category/consumer-electronics": [
+      [
+        "ELE01_01.webp"
+      ],
+      [
+        "ELE01_02.webp",
+        "ELE01_03.webp",
+        "ELE01_04.webp"
+      ],
+      [
+        "ELE02.webp",
+        "ELE03.webp"
+      ],
+      [
+        "ELE04.webp"
+      ],
+      [
+        "ELE05.webp"
+      ],
+      [
+        "ELE06.webp"
+      ],
+      [
+        "ELE07.webp"
+      ],
+      [
+        "ELE08.webp"
+      ],
+      [
+        "ELE09.webp"
+      ],
+      [
+        "ELE10.webp"
+      ],
+      [
+        "ELE11.webp"
+      ],
+      [
+        "ELE12.webp"
+      ],
+      [
+        "ELE13.webp"
+      ],
+      [
+        "ELE14.webp"
+      ],
+      [
+        "ELE15.webp"
+      ],
+      [
+        "ELE16.webp"
+      ],
+      [
+        "ELE17.webp"
+      ]
+    ],
+    "category/electrical-equipment": [
+      [
+        "EL01.webp"
+      ],
+      [
+        "EL02.webp"
+      ],
+      [
+        "EL03.webp"
+      ],
+      [
+        "EL04.webp",
+        "EL05.webp"
+      ],
+      [
+        "EL06.webp"
+      ],
+      [
+        "EL07.webp"
+      ],
+      [
+        "EL08.webp"
+      ],
+      [
+        "EL09.webp"
+      ],
+      [
+        "EL10.webp"
+      ],
+      [
+        "EL11.webp"
+      ],
+      [
+        "EL12.webp"
+      ],
+      [
+        "EL13.webp",
+        "EL14.webp"
       ]
     ]
   },
