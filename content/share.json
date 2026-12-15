@@ -13,6 +13,13 @@
     "source": "/uploads/lighting/LE01.webp.webp",
     "bytes": 85919
   },
+  "EN/home-electricals": {
+    "src": "/social/home-electricals-en-dc49cdc260c89410.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/electric-house/EH01.webp",
+    "bytes": 36298
+  },
   "EN/kids-dress": {
     "src": "/social/kids-dress-en-39ffb9cd34a16782.jpg",
     "width": 1200,
@@ -75,6 +82,13 @@
     "height": 630,
     "source": "/uploads/lighting/ru/01.webp",
     "bytes": 89457
+  },
+  "RU/home-electricals": {
+    "src": "/social/home-electricals-ru-dc49cdc260c89410.jpg",
+    "width": 1200,
+    "height": 630,
+    "source": "/uploads/electric-house/EH01.webp",
+    "bytes": 36298
   },
   "RU/kids-dress": {
     "src": "/social/kids-dress-ru-39ffb9cd34a16782.jpg",

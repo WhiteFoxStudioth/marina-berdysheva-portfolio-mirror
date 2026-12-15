@@ -102,10 +102,10 @@ function mirrorDraft(form){
 
   const asset = (id, width = 1500) => `https://images.unsplash.com/${id}?w=${width}&q=85`;
   // Only galleries with original portfolio assets are public; draft galleries remain in site.json.
-  const names = ['lighting','kids-dress','underwear','shoes-bags','wear','jewelry','beauty','electronics'];
+  const names = ['lighting','home-electricals','kids-dress','underwear','shoes-bags','wear','jewelry','beauty','electronics'];
   // Service sample galleries are retained in the editable data but not publicly accessible.
   const services = [];
-  const slugs = {"lighting":"lighting-retouching","kids-dress":"kidswear-retouching","underwear":"lingerie-retouching","shoes-bags":"shoes-bags-retouching","wear":"fashion-retouching","jewelry":"jewelry-retouching","beauty":"cosmetics-retouching","electronics":"electronics-retouching"};
+  const slugs = {"lighting":"lighting-retouching","home-electricals":"home-electricals-retouching","kids-dress":"kidswear-retouching","underwear":"lingerie-retouching","shoes-bags":"shoes-bags-retouching","wear":"fashion-retouching","jewelry":"jewelry-retouching","beauty":"cosmetics-retouching","electronics":"electronics-retouching"};
   const pageLanguage = document.body.dataset.language || 'EN';
   const categoryPath = (id,language=pageLanguage)=>""+(language==='RU'?'/ru/':slugs[id]?'/':'/en/')+(slugs[id]?slugs[id]+'/':'');
   const legacy = location.hash.match(/^#category\/([a-z-]+)$/);
@@ -214,7 +214,7 @@ function mirrorDraft(form){
   const scriptUrl=new URL(document.querySelector('script[src*="/site.js"]')?.src||'/site.js',location.href);
   const siteBase=scriptUrl.pathname.slice(0,scriptUrl.pathname.lastIndexOf('/'));
   let mediaManifest={};
-  try{const response=await fetch(new URL('content/media.json?v=89598fb61bd6a24d',scriptUrl),{cache:'no-store'});if(response.ok)mediaManifest=await response.json();}catch(_){}
+  try{const response=await fetch(new URL('content/media.json?v=11e006af618531fd',scriptUrl),{cache:'no-store'});if(response.ok)mediaManifest=await response.json();}catch(_){}
   const originalKey=src=>{try{const p=decodeURIComponent(new URL(src,location.href).pathname),i=p.indexOf('/uploads/');return i<0?'':p.slice(i);}catch(_){return '';}};
   function bindOriginalFallback(img){
     if(!img||img.dataset.fallbackBound)return;
@@ -240,7 +240,7 @@ function mirrorDraft(form){
     delete img.dataset.originalTried;
     if(m&&m.variants?.length){
       img.width=m.width;img.height=m.height;
-      img.src=siteBase+m.variants.at(-1).src+'?v=89598fb61bd6a24d';
+      img.src=siteBase+m.variants.at(-1).src+'?v=11e006af618531fd';
     }else img.src=src;
     bindOriginalFallback(img);
   }
@@ -252,6 +252,8 @@ function mirrorDraft(form){
   for(const code of ['RU','EN','TH']) Object.assign(I18N[code],heroLabels[code]);
   const profileLabels = {"EN":{"profileKicker":"ABOUT ME","profileName":"Marina Berdysheva","profileRole":"Commercial product retoucher","profileIntro":"I am a professional retoucher with over 20 years of experience in photography and retouching. I work with brands, manufacturers and production teams on commercial images — from catalogue series to advertising and interior photography.","profileSpecialty":"My particular area of expertise is lighting and chandeliers. For around eight years I have worked with complex glass, crystal, metal, reflections and light, adapting to evolving technical specifications and visual standards.","profileWorkflow":"I handle retouching and final quality control personally. When a project requires greater production capacity, my assistants help with clipping and other preparatory tasks. Every delivered image passes through my review.","profilePortrait":"Portrait","profileSocial":"Professional profiles","directContact":"Contact me directly","directEmail":"Email","footerContactLink":"CONTACT ME ↗"},"RU":{"profileKicker":"ОБО МНЕ","profileName":"Марина Бердышева","profileRole":"Ретушёр коммерческой предметной фотографии","profileIntro":"Я профессиональный ретушёр с опытом более 20 лет в фотографии и ретуши. Работаю с брендами, производителями и продакшнами: от серийных каталожных кадров до рекламных и интерьерных фотографий.","profileSpecialty":"Моя особая специализация — ретушь люстр и светильников. Около восьми лет работаю со сложным стеклом, хрусталём, металлом, отражениями и светом, адаптируясь к меняющимся техническим заданиям и визуальным стандартам.","profileWorkflow":"Ретушь и финальный контроль качества выполняю лично. При больших объёмах мои помощники подключаются к обтравке и подготовительным операциям. Каждая сдаваемая фотография проходит мою проверку.","profilePortrait":"Портрет","profileSocial":"Профессиональные профили","directContact":"Связаться напрямую","directEmail":"Почта","footerContactLink":"СВЯЗАТЬСЯ СО МНОЙ ↗"},"TH":{"profileKicker":"เกี่ยวกับฉัน","profileName":"Marina Berdysheva","profileRole":"ผู้เชี่ยวชาญด้านรีทัชภาพสินค้าเชิงพาณิชย์","profileIntro":"ฉันเป็นนักรีทัชมืออาชีพที่มีประสบการณ์ด้านการถ่ายภาพและรีทัชมากกว่า 20 ปี ทำงานร่วมกับแบรนด์ ผู้ผลิต และทีมโปรดักชัน ตั้งแต่ภาพแคตตาล็อกไปจนถึงภาพโฆษณาและภาพอินทีเรียร์","profileSpecialty":"ความเชี่ยวชาญเฉพาะทางของฉันคือการรีทัชโคมไฟและแชนเดอเลียร์ มีประสบการณ์ประมาณแปดปีในการทำงานกับแก้ว คริสตัล โลหะ แสงและเงาสะท้อน โดยปรับตามข้อกำหนดและมาตรฐานภาพของลูกค้า","profileWorkflow":"ฉันรีทัชและตรวจสอบคุณภาพขั้นสุดท้ายด้วยตนเอง สำหรับงานปริมาณมาก ผู้ช่วยจะช่วยตัดพื้นหลังและเตรียมไฟล์ ทุกภาพที่ส่งมอบผ่านการตรวจสอบของฉัน","profilePortrait":"ภาพถ่ายบุคคล","profileSocial":"โปรไฟล์มืออาชีพ","directContact":"ติดต่อโดยตรง","directEmail":"อีเมล","footerContactLink":"ติดต่อฉัน ↗"}};
   for(const code of ['RU','EN','TH'])Object.assign(I18N[code],profileLabels[code]);
+  const electricalLabels={"RU":{"cat_home-electricals":"Электрика для дома","cat_home-electricals_desc":"Розетки, выключатели, трековое освещение и аксессуары","detail_home-electricals":"Предметная ретушь розеток, выключателей, электротехнических аксессуаров, трековых и встраиваемых светильников. Точная геометрия, отделка материалов, контролируемые отражения и реалистичное свечение.","seoCat_home-electricals":"Ретушь электротоваров для дома"},"EN":{"cat_home-electricals":"Home Electricals","cat_home-electricals_desc":"Switches, sockets, track lighting and accessories","detail_home-electricals":"Commercial product retouching for switches, sockets, electrical accessories, track and recessed lighting. Accurate geometry, material finishes, controlled reflections and realistic illumination.","seoCat_home-electricals":"Home electrical product photo retouching"},"TH":{"cat_home-electricals":"อุปกรณ์ไฟฟ้าภายในบ้าน","cat_home-electricals_desc":"สวิตช์ เต้ารับ ไฟราง และอุปกรณ์ไฟฟ้า","detail_home-electricals":"รีทัชภาพสินค้าอุปกรณ์ไฟฟ้า สวิตช์ เต้ารับ ไฟรางและโคมไฟฝังฝ้า เน้นรูปทรง พื้นผิว เงาสะท้อน และแสงที่สมจริง","seoCat_home-electricals":"รีทัชภาพสินค้าอุปกรณ์ไฟฟ้าภายในบ้าน"}};
+  for(const code of ['RU','EN','TH']) Object.assign(I18N[code],electricalLabels[code]);
   if(editedContent?.translations){for(const code of ['RU','EN','TH'])Object.assign(I18N[code],editedContent.translations[code]||{});}
   // Hero source files come from the static build's dedicated folder.
   const hero = document.querySelector('.hero--slideshow');

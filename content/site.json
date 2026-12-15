@@ -165,7 +165,11 @@
       "gaDecline": "Отклонить",
       "gaSettings": "Настройки cookies",
       "gaPrivacy": "Необязательные cookies Google Analytics и собственные события аналитики включаются только с вашего согласия. Они помогают оценивать посещения, источники переходов, приблизительную страну и город (Google Analytics) и взаимодействия с сайтом. Согласие можно отозвать здесь в любое время. Базовые серверные журналы и журналы безопасности могут обрабатываться отдельно. При отправке заявки к ней могут добавляться приблизительные страна и город, доступный источник перехода, категория и язык. IP-адрес в таблице заявок не сохраняется. Геолокация может быть неточной, например при VPN.",
-      "gaPrivacyLink": "Конфиденциальность"
+      "gaPrivacyLink": "Конфиденциальность",
+      "cat_home-electricals": "Электрика для дома",
+      "cat_home-electricals_desc": "Розетки, выключатели, трековое освещение и аксессуары",
+      "detail_home-electricals": "Предметная ретушь розеток, выключателей, электротехнических аксессуаров, трековых и встраиваемых светильников. Точная геометрия, отделка материалов, контролируемые отражения и реалистичное свечение.",
+      "seoCat_home-electricals": "Ретушь электротоваров для дома"
     },
     "EN": {
       "menu": "MENU",
@@ -344,7 +348,11 @@
       "gaDecline": "Decline",
       "gaSettings": "Cookie preferences",
       "gaPrivacy": "Optional Google Analytics cookies and first-party usage events are enabled only with your consent. They measure visits, traffic sources, approximate country and city (Google Analytics), and interactions. You may withdraw consent at any time here. Basic server and security logs may be processed separately. When you submit an inquiry, approximate country and city, the available referral channel, category and language may be added to help understand its origin. The IP address itself is not stored in the inquiry table. Location may be inaccurate, for example with a VPN.",
-      "gaPrivacyLink": "Privacy"
+      "gaPrivacyLink": "Privacy",
+      "cat_home-electricals": "Home Electricals",
+      "cat_home-electricals_desc": "Switches, sockets, track lighting and accessories",
+      "detail_home-electricals": "Commercial product retouching for switches, sockets, electrical accessories, track and recessed lighting. Accurate geometry, material finishes, controlled reflections and realistic illumination.",
+      "seoCat_home-electricals": "Home electrical product photo retouching"
     },
     "TH": {
       "menu": "เมนู",
@@ -484,7 +492,11 @@
       "processStep3Text": "รีทัชภาพ รักษาความสม่ำเสมอของชุดภาพ และทำตามข้อกำหนด",
       "processStep4": "ส่งมอบงาน",
       "processStep4Text": "ตรวจสอบคุณภาพด้วยตนเองและส่งมอบไฟล์ที่เสร็จสมบูรณ์",
-      "portfolioInquiry": "พูดคุยเกี่ยวกับโปรเจกต์ของคุณ"
+      "portfolioInquiry": "พูดคุยเกี่ยวกับโปรเจกต์ของคุณ",
+      "cat_home-electricals": "อุปกรณ์ไฟฟ้าภายในบ้าน",
+      "cat_home-electricals_desc": "สวิตช์ เต้ารับ ไฟราง และอุปกรณ์ไฟฟ้า",
+      "detail_home-electricals": "รีทัชภาพสินค้าอุปกรณ์ไฟฟ้า สวิตช์ เต้ารับ ไฟรางและโคมไฟฝังฝ้า เน้นรูปทรง พื้นผิว เงาสะท้อน และแสงที่สมจริง",
+      "seoCat_home-electricals": "รีทัชภาพสินค้าอุปกรณ์ไฟฟ้าภายในบ้าน"
     }
   },
   "galleries": {
@@ -3023,6 +3035,170 @@
         },
         "featured": false
       }
+    ],
+    "category/home-electricals": [
+      {
+        "src": "/uploads/electric-house/EH01.webp",
+        "alt": {
+          "EN": "Plug adapters and USB charging accessories",
+          "RU": "Сетевые адаптеры и USB-зарядки",
+          "TH": "อะแดปเตอร์ปลั๊กไฟและอุปกรณ์ชาร์จ USB"
+        },
+        "featured": true
+      },
+      {
+        "src": "/uploads/electric-house/EH02.webp",
+        "alt": {
+          "EN": "Black track lighting with adjustable spotlights",
+          "RU": "Чёрная трековая система с поворотными спотами",
+          "TH": "ไฟรางสีดำพร้อมสปอตไลท์ปรับทิศทาง"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH03.webp",
+        "alt": {
+          "EN": "Black and white track spotlights",
+          "RU": "Чёрный и белый трековые светильники",
+          "TH": "สปอตไลท์ติดรางสีดำและสีขาว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH04_01.webp",
+        "alt": {
+          "EN": "Black and white cylindrical surface-mounted downlights",
+          "RU": "Чёрный и белый цилиндрические накладные светильники",
+          "TH": "โคมดาวน์ไลท์ติดลอยทรงกระบอกสีดำและสีขาว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH04_02.webp",
+        "alt": {
+          "EN": "Illuminated cylindrical downlights",
+          "RU": "Цилиндрические светильники во включённом состоянии",
+          "TH": "โคมดาวน์ไลท์ทรงกระบอกขณะเปิดไฟ"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH05.webp",
+        "alt": {
+          "EN": "Recessed spotlights with different metal finishes",
+          "RU": "Встраиваемые споты с различной отделкой металла",
+          "TH": "สปอตไลท์ฝังฝ้าแบบผิวโลหะหลายสี"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH06_01.webp",
+        "alt": {
+          "EN": "Switches and sockets in four finishes",
+          "RU": "Выключатели и розетки в четырёх вариантах отделки",
+          "TH": "สวิตช์และเต้ารับสี่แบบพื้นผิว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH06_02.webp",
+        "alt": {
+          "EN": "Decorative switches and sockets in interior compositions",
+          "RU": "Декоративные выключатели и розетки в интерьерных композициях",
+          "TH": "สวิตช์และเต้ารับตกแต่งในองค์ประกอบภาพภายในบ้าน"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH07_01.webp",
+        "alt": {
+          "EN": "Metal-finish switch and socket",
+          "RU": "Выключатель и розетка с металлической отделкой",
+          "TH": "สวิตช์และเต้ารับผิวโลหะ"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH07_02.webp",
+        "alt": {
+          "EN": "Square light switches with different finishes",
+          "RU": "Квадратные выключатели с различной отделкой",
+          "TH": "สวิตช์ไฟทรงสี่เหลี่ยมหลายแบบพื้นผิว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH08.webp",
+        "alt": {
+          "EN": "Switch and doorbell chime",
+          "RU": "Выключатель и дверной звонок",
+          "TH": "สวิตช์และอุปกรณ์กริ่งประตู"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH09.webp",
+        "alt": {
+          "EN": "Portable flashlights and spotlights",
+          "RU": "Переносные фонари и прожекторы",
+          "TH": "ไฟฉายและไฟส่องสว่างแบบพกพา"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH10.webp",
+        "alt": {
+          "EN": "Outdoor bollard light and garden setting",
+          "RU": "Уличный светильник-столбик и пример освещения дорожки",
+          "TH": "โคมไฟสนามทรงเสาและตัวอย่างการส่องสว่างทางเดิน"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH11.webp",
+        "alt": {
+          "EN": "Decorative illuminated star",
+          "RU": "Декоративная светящаяся звезда",
+          "TH": "ไฟตกแต่งรูปดาว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH12_01.webp",
+        "alt": {
+          "EN": "Power strips with switches on a light background",
+          "RU": "Сетевые удлинители с выключателями на светлом фоне",
+          "TH": "ปลั๊กพ่วงพร้อมสวิตช์บนพื้นหลังสีอ่อน"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH12_02.webp",
+        "alt": {
+          "EN": "Power strips with switches on white",
+          "RU": "Сетевые удлинители с выключателями на белом фоне",
+          "TH": "ปลั๊กพ่วงพร้อมสวิตช์บนพื้นหลังสีขาว"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH13.webp",
+        "alt": {
+          "EN": "Decorative string lights with warm and cool illumination",
+          "RU": "Декоративная гирлянда с тёплым и холодным свечением",
+          "TH": "ไฟประดับแบบสายแสงโทนอุ่นและโทนเย็น"
+        },
+        "featured": false
+      },
+      {
+        "src": "/uploads/electric-house/EH14.webp",
+        "alt": {
+          "EN": "USB chargers and plug adapters",
+          "RU": "USB-зарядки и сетевые переходники",
+          "TH": "อุปกรณ์ชาร์จ USB และอะแดปเตอร์ปลั๊กไฟ"
+        },
+        "featured": false
+      }
     ]
   },
   "covers": {
@@ -3040,7 +3216,8 @@
     "service/infographics": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1000&q=78",
     "service/photoGeneration": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1300&q=78",
     "service/layout": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=1300&q=78",
-    "category/jewelry": "/uploads/jewelry/J01_01.webp"
+    "category/jewelry": "/uploads/jewelry/J01_01.webp",
+    "category/home-electricals": "/uploads/electric-house/EH01.webp"
   },
   "hero": {
     "intervalMs": 12000,
@@ -3322,6 +3499,54 @@
       ],
       [
         "HA09_03.webp"
+      ]
+    ],
+    "category/home-electricals": [
+      [
+        "EH01.webp"
+      ],
+      [
+        "EH02.webp"
+      ],
+      [
+        "EH03.webp"
+      ],
+      [
+        "EH04_01.webp",
+        "EH04_02.webp"
+      ],
+      [
+        "EH05.webp"
+      ],
+      [
+        "EH06_01.webp",
+        "EH06_02.webp"
+      ],
+      [
+        "EH07_01.webp",
+        "EH07_02.webp"
+      ],
+      [
+        "EH08.webp"
+      ],
+      [
+        "EH09.webp"
+      ],
+      [
+        "EH10.webp"
+      ],
+      [
+        "EH11.webp"
+      ],
+      [
+        "EH12_01.webp",
+        "EH12_02.webp"
+      ],
+      [
+        "EH13.webp"
+      ],
+      [
+        "EH14.webp"
       ]
     ]
   },
